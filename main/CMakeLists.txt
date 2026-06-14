@@ -19,5 +19,5 @@ idf_component_register(
         esp_wifi
         esp_netif
         mqtt 
-        SensorVL53L0
+        #SensorVL53L0
 )                       
