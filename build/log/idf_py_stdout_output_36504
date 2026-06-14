@@ -1,0 +1,1421 @@
+K�trans�ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875720,len:0x1804
+load:0x4086c110,len:0xe2c
+load:0x4086e610,len:0x2e5c
+entry 0x4086c11a
+[0;32mI (23) boot: ESP-IDF v5.3.1-dirty 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Nov 18 2025 02:34:20[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (27) boot.esp32c6: SPI Speed      : 80MHz[0m
+[0;32mI (32) boot.esp32c6: SPI Mode       : DIO[0m
+[0;32mI (36) boot.esp32c6: SPI Flash Size : 2MB[0m
+[0;32mI (41) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (50) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (57) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (65) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (72) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (80) boot: End of partition table[0m
+[0;32mI (84) esp_image: segment 0: paddr=00010020 vaddr=420b8020 size=29974h (170356) map[0m
+[0;32mI (128) esp_image: segment 1: paddr=0003999c vaddr=40800000 size=0667ch ( 26236) load[0m
+[0;32mI (135) esp_image: segment 2: paddr=00040020 vaddr=42000020 size=b10e4h (725220) map[0m
+[0;32mI (285) esp_image: segment 3: paddr=000f110c vaddr=4080667c size=1370ch ( 79628) load[0m
+[0;32mI (304) esp_image: segment 4: paddr=00104820 vaddr=40819d90 size=03b90h ( 15248) load[0m
+[0;32mI (315) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (315) boot: Disabling RNG early entropy source...[0m
+[0;32mI (327) cpu_start: Unicore app[0m
+[0;32mI (335) cpu_start: Pro cpu start user code[0m
+[0;32mI (336) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (336) app_init: Application information:[0m
+[0;32mI (338) app_init: Project name:     app-template[0m
+[0;32mI (344) app_init: App version:      1[0m
+[0;32mI (348) app_init: Compile time:     Nov 18 2025 02:33:53[0m
+[0;32mI (354) app_init: ELF file SHA256:  cded09e51...[0m
+[0;32mI (359) app_init: ESP-IDF:          v5.3.1-dirty[0m
+[0;32mI (365) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (369) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (374) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (379) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (386) heap_init: At 40823300 len 00059310 (356 KiB): RAM[0m
+[0;32mI (393) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM[0m
+[0;32mI (399) heap_init: At 50000000 len 00003FE8 (15 KiB): RTCRAM[0m
+[0;32mI (406) spi_flash: detected chip: generic[0m
+[0;32mI (410) spi_flash: flash io: dio[0m
+[0;33mW (414) spi_flash: Detected size(16384k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;33mW (427) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (438) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (444) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (451) coexist: coex firmware version: 4482466[0m
+[0;32mI (457) coexist: coexist rom version 5b8dcfa[0m
+[0;32mI (462) main_task: Started on CPU0[0m
+[0;32mI (462) main_task: Calling app_main()[0m
+[0;32mI (472) pp: pp rom version: 5b8dcfa[0m
+[0;32mI (482) net80211: net80211 rom version: 5b8dcfa[0m
+[0;32mI (492) wifi:wifi driver task: 4082c370, prio:23, stack:6656, core=0[0m
+[0;32mI (492) wifi:wifi firmware version: ccaebfa[0m
+[0;32mI (492) wifi:wifi certification version: v7.0[0m
+[0;32mI (492) wifi:config NVS flash: enabled[0m
+[0;32mI (492) wifi:config nano formating: disabled[0m
+[0;32mI (502) wifi:mac_version:HAL_MAC_ESP32AX_761,ut_version:N, band:0x1[0m
+[0;32mI (502) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (512) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (512) wifi:Init management short buffer num: 32[0m
+[0;32mI (522) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (522) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (522) wifi:Init static rx buffer size: 1700 (rxctrl:92, csi:512)[0m
+[0;32mI (532) wifi:Init static rx buffer num: 10[0m
+[0;32mI (532) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (542) wifi_init: rx ba win: 6[0m
+[0;32mI (542) wifi_init: accept mbox: 6[0m
+[0;32mI (552) wifi_init: tcpip mbox: 32[0m
+[0;32mI (552) wifi_init: udp mbox: 6[0m
+[0;32mI (552) wifi_init: tcp mbox: 6[0m
+[0;32mI (562) wifi_init: tcp tx win: 5760[0m
+[0;32mI (562) wifi_init: tcp rx win: 5760[0m
+[0;32mI (562) wifi_init: tcp mss: 1440[0m
+[0;32mI (572) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (572) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (582) wifi_init: WiFi SLP IRAM OP enabled[0m
+[0;32mI (592) phy_init: phy_version 310,dde1ba9,Jun  4 2024,16:38:11[0m
+[0;33mW (672) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (672) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (682) wifi:(agc)0x600a7128:0xd2023a0c, min.avgNF:0xce->0xd2(dB), RCalCount:0x23, min.RRssi:0xa0c(-95.25)[0m
+[0;33mW (692) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (692) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (702) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (702) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (702) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (712) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (712) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (712) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (722) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (722) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (722) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (732) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (732) wifi:11ax coex: WDEVAX_PTI0(0x55777555), WDEVAX_PTI1(0x00003377).[0m
+
+[0;33mW (742) wifi:(he)attach, station, phymode:11ax[0m
+[0;32mI (742) wifi:mode : sta (58:8c:81:30:19:d0)[0m
+[0;32mI (742) wifi:enable tsf[0m
+[0;31mE (752) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1052) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1052) mqtt_client: Error transport connect[0m
+[0;33mW (1052) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (1062) mqtt_client: Client force reconnect requested[0m
+[0;32mI (1062) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (1072) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x1[0m
+[0;32mI (1082) wifi:state: init -> auth (0xb0)[0m
+[0;31mE (1092) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;32mI (1092) wifi:state: auth -> assoc (0x0)[0m
+[0;31mE (1102) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1102) mqtt_client: Error transport connect[0m
+[0;33mW (1112) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (1122) mqtt_client: Client force reconnect requested[0m
+[0;32mI (1102) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (1132) wifi:(trc)phytype:CBW20-SGI, snr:43, maxRate:144, highestRateIdx:0[0m
+[0;33mW (1132) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14[0m
+[0;32mI (1142) wifi:(trc)band:2G, rate(S-MCS7, rateIdx:0), ampdu(rate:S-MCS7, schedIdx(0, stop:8)), snr:43, ampduState:wait operational[0m
+[0;32mI (1152) wifi:ifidx:0, rssi:-53, nf:-96, phytype(0x3, CBW20-SGI), phymode(0x3, 11bgn), max_rate:144, he:0, vht:0, ht:1[0m
+[0;32mI (1162) wifi:(ht)max.RxAMPDULenExponent:3(65535 bytes), MMSS:0(no restriction)[0m
+[0;31mE (1172) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1182) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1182) mqtt_client: Error transport connect[0m
+[0;33mW (1192) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (1202) mqtt_client: Client force reconnect requested[0m
+[0;32mI (1182) wifi:connected with PROJETO, aid = 3, channel 6, BW20, bssid = 64:66:b3:41:6e:3e[0m
+[0;32mI (1212) wifi:cipher(pairwise:0x3, group:0x1), pmf:0, security:WPA2-PSK, phy:11bgn, rssi:-53[0m
+[0;31mE (1222) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1222) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1232) mqtt_client: Error transport connect[0m
+[0;33mW (1242) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (1242) mqtt_client: Client force reconnect requested[0m
+[0;32mI (1232) wifi:pm start, type: 1, twt_start:0[0m
+
+[0;32mI (1252) wifi:pm start, type:1, aid:0x3, trans-BSSID:64:66:b3:41:6e:3e, BSSID[5]:0x3e, mbssid(max-indicator:0, index:0), he:0[0m
+[0;32mI (1272) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (1272) wifi:set rx beacon pti, rx_bcn_pti: 10, bcn_timeout: 25000, mt_pti: 10, mt_time: 10000[0m
+[0;32mI (1282) wifi:[ADDBA]TX addba request, tid:0, dialogtoken:1, bufsize:64, A-MSDU:0(not supported), policy:1(IMR), ssn:0(0x0)[0m
+[0;32mI (1292) wifi:[ADDBA]TX addba request, tid:7, dialogtoken:2, bufsize:64, A-MSDU:0(not supported), policy:1(IMR), ssn:0(0x20)[0m
+[0;32mI (1302) wifi:[ADDBA]TX addba request, tid:5, dialogtoken:3, bufsize:64, A-MSDU:0(not supported), policy:1(IMR), ssn:0(0x0)[0m
+[0;32mI (1312) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (1322) wifi:[ADDBA]RX addba response, status:0, tid:0/tb:1(0xa1), bufsize:64, batimeout:0, txa_wnd:64[0m
+[0;32mI (1332) wifi:[ADDBA]RX addba response, status:0, tid:7/tb:1(0xa1), bufsize:64, batimeout:0, txa_wnd:64[0m
+[0;32mI (1342) wifi:[ADDBA]RX addba response, status:0, tid:5/tb:1(0xa1), bufsize:64, batimeout:0, txa_wnd:64[0m
+[0;31mE (1352) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;33mW (1352) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:0x1003e6e, TALO:0x41b36664, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005[0m
+[0;31mE (1362) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1372) mqtt_client: Error transport connect[0m
+[0;33mW (1382) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (1382) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1392) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1402) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1402) mqtt_client: Error transport connect[0m
+[0;33mW (1412) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (1422) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1422) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1432) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1442) mqtt_client: Error transport connect[0m
+[0;33mW (1442) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (1452) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1462) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1462) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1472) mqtt_client: Error transport connect[0m
+[0;33mW (1472) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (1482) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1492) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1492) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1502) mqtt_client: Error transport connect[0m
+[0;33mW (1512) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (1512) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1522) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1532) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1532) mqtt_client: Error transport connect[0m
+[0;33mW (1542) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (1552) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1552) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1562) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1572) mqtt_client: Error transport connect[0m
+[0;33mW (1572) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (1582) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1592) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1592) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1602) mqtt_client: Error transport connect[0m
+[0;33mW (1602) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (1612) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1622) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1622) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1632) mqtt_client: Error transport connect[0m
+[0;33mW (1642) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (1642) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1652) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1662) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1662) mqtt_client: Error transport connect[0m
+[0;33mW (1672) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (1682) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1682) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1692) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1702) mqtt_client: Error transport connect[0m
+[0;33mW (1702) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (1712) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1722) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1722) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1732) mqtt_client: Error transport connect[0m
+[0;33mW (1732) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (1742) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1752) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1752) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1762) mqtt_client: Error transport connect[0m
+[0;33mW (1772) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (1772) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1782) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1792) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1792) mqtt_client: Error transport connect[0m
+[0;33mW (1802) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (1812) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1812) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1822) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1832) mqtt_client: Error transport connect[0m
+[0;33mW (1832) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (1842) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1852) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1852) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1862) mqtt_client: Error transport connect[0m
+[0;33mW (1862) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (1872) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1882) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1882) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1892) mqtt_client: Error transport connect[0m
+[0;33mW (1902) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (1902) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1912) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1922) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1922) mqtt_client: Error transport connect[0m
+[0;33mW (1932) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (1942) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1942) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1952) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1962) mqtt_client: Error transport connect[0m
+[0;33mW (1962) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (1972) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1972) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1982) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1992) mqtt_client: Error transport connect[0m
+[0;33mW (1992) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (2002) mqtt_client: Client force reconnect requested[0m
+[0;31mE (2012) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (2012) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (2022) mqtt_client: Error transport connect[0m
+[0;33mW (2032) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (2032) mqtt_client: Client force reconnect requested[0m
+[0;31mE (2042) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (2052) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (2052) mqtt_client: Error transport connect[0m
+[0;33mW (2062) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (2072) mqtt_client: Client force reconnect requested[0m
+[0;31mE (2072) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (2082) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (2092) mqtt_client: Error transport connect[0m
+[0;33mW (2092) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (2102) mqtt_client: Client force reconnect requested[0m
+[0;31mE (2102) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (2112) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (2122) mqtt_client: Error transport connect[0m
+[0;33mW (2122) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (2132) mqtt_client: Client force reconnect requested[0m
+[0;31mE (2142) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (2142) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (2152) mqtt_client: Error transport connect[0m
+[0;33mW (2162) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (2162) mqtt_client: Client force reconnect requested[0m
+[0;31mE (2172) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (2182) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (2182) mqtt_client: Error transport connect[0m
+[0;33mW (2192) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (2202) mqtt_client: Client force reconnect requested[0m
+[0;31mE (2202) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (2212) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (2212) mqtt_client: Error transport connect[0m
+[0;33mW (2222) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (2232) mqtt_client: Client force reconnect requested[0m
+[0;31mE (2232) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (2242) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (2252) mqtt_client: Error transport connect[0m
+[0;33mW (2252) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (2262) mqtt_client: Client force reconnect requested[0m
+[0;31mE (2272) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (2272) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (2282) mqtt_client: Error transport connect[0m
+[0;33mW (2282) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (2292) mqtt_client: Client force reconnect requested[0m
+[0;31mE (2302) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (2312) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (2312) mqtt_client: Error transport connect[0m
+[0;33mW (2322) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (2332) mqtt_client: Client force reconnect requested[0m
+[0;31mE (2332) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (2342) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (2342) mqtt_client: Error transport connect[0m
+[0;33mW (2352) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (2362) mqtt_client: Client force reconnect requested[0m
+[0;32mI (2352) esp_netif_handlers: sta ip: 192.168.0.102, mask: 255.255.255.0, gw: 192.168.0.1[0m
+[0;32mI (2372) SENSORES_MQTT: ✅ Conectado à rede Wi-Fi[0m
+[0;31mE (2382) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (2392) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (2392) mqtt_client: Error transport connect[0m
+[0;33mW (2402) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (2412) mqtt_client: Client force reconnect requested[0m
+[0;31mE (2412) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (2422) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (2432) mqtt_client: Error transport connect[0m
+[0;33mW (2432) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (2442) mqtt_client: Client force reconnect requested[0m
+[0;31mE (2452) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (2452) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (2462) mqtt_client: Error transport connect[0m
+[0;33mW (2462) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (2472) mqtt_client: Client force reconnect requested[0m
+[0;31mE (2482) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (2492) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (2492) mqtt_client: Error transport connect[0m
+[0;33mW (2502) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (2512) mqtt_client: Client force reconnect requested[0m
+[0;31mE (2512) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (2522) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (2532) mqtt_client: Error transport connect[0m
+[0;33mW (2532) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (2542) mqtt_client: Client force reconnect requested[0m
+[0;31mE (2552) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (2552) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (2562) mqtt_client: Error transport connect[0m
+[0;33mW (2562) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (2572) mqtt_client: Client force reconnect requested[0m
+[0;31mE (2582) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (2592) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (2592) mqtt_client: Error transport connect[0m
+[0;33mW (2602) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (2612) mqtt_client: Client force reconnect requested[0m
+[0;31mE (2612) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (2622) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (2632) mqtt_client: Error transport connect[0m
+[0;33mW (2632) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (2642) mqtt_client: Client force reconnect requested[0m
+[0;31mE (2652) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (2652) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (2662) mqtt_client: Error transport connect[0m
+[0;33mW (2662) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (2672) mqtt_client: Client force reconnect requested[0m
+[0;31mE (2682) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (2692) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (2692) mqtt_client: Error transport connect[0m
+[0;33mW (2702) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (2712) mqtt_client: Client force reconnect requested[0m
+[0;31mE (2712) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (2722) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (2732) mqtt_client: Error transport connect[0m
+[0;33mW (2732) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (2742) mqtt_client: Client force reconnect requested[0m
+[0;31mE (2752) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (2752) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (2762) mqtt_client: Error transport connect[0m
+[0;33mW (2772) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (2772) mqtt_client: Client force reconnect requested[0m
+[0;31mE (2782) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (2792) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (2792) mqtt_client: Error transport connect[0m
+[0;33mW (2802) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (2812) mqtt_client: Client force reconnect requested[0m
+[0;31mE (2812) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (2822) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (2832) mqtt_client: Error transport connect[0m
+[0;33mW (2832) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (2842) mqtt_client: Client force reconnect requested[0m
+[0;31mE (2852) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (2852) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (2862) mqtt_client: Error transport connect[0m
+[0;33mW (2872) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (2872) mqtt_client: Client force reconnect requested[0m
+[0;31mE (2882) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (2892) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (2892) mqtt_client: Error transport connect[0m
+[0;33mW (2902) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (2912) mqtt_client: Client force reconnect requested[0m
+[0;31mE (2912) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (2922) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (2932) mqtt_client: Error transport connect[0m
+[0;33mW (2932) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (2942) mqtt_client: Client force reconnect requested[0m
+[0;31mE (2952) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (2952) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (2962) mqtt_client: Error transport connect[0m
+[0;33mW (2972) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (2972) mqtt_client: Client force reconnect requested[0m
+[0;31mE (2982) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (2992) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (2992) mqtt_client: Error transport connect[0m
+[0;33mW (3002) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (3012) mqtt_client: Client force reconnect requested[0m
+[0;31mE (3022) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (3022) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (3032) mqtt_client: Error transport connect[0m
+[0;33mW (3032) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (3042) mqtt_client: Client force reconnect requested[0m
+[0;31mE (3052) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (3052) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (3062) mqtt_client: Error transport connect[0m
+[0;33mW (3072) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (3072) mqtt_client: Client force reconnect requested[0m
+[0;31mE (3082) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (3092) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (3092) mqtt_client: Error transport connect[0m
+[0;33mW (3102) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (3112) mqtt_client: Client force reconnect requested[0m
+[0;31mE (3122) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (3122) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (3132) mqtt_client: Error transport connect[0m
+[0;33mW (3132) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (3142) mqtt_client: Client force reconnect requested[0m
+[0;31mE (3152) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (3152) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (3162) mqtt_client: Error transport connect[0m
+[0;33mW (3172) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (3172) mqtt_client: Client force reconnect requested[0m
+[0;31mE (3182) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (3192) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (3192) mqtt_client: Error transport connect[0m
+[0;33mW (3202) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (3212) mqtt_client: Client force reconnect requested[0m
+[0;31mE (3222) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (3222) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (3232) mqtt_client: Error transport connect[0m
+[0;33mW (3232) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (3242) mqtt_client: Client force reconnect requested[0m
+[0;31mE (3252) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (3252) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (3262) mqtt_client: Error transport connect[0m
+[0;33mW (3272) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (3272) mqtt_client: Client force reconnect requested[0m
+[0;31mE (3282) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (3292) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (3292) mqtt_client: Error transport connect[0m
+[0;33mW (3302) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (3312) mqtt_client: Client force reconnect requested[0m
+[0;31mE (3322) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (3322) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (3332) mqtt_client: Error transport connect[0m
+[0;33mW (3332) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (3342) mqtt_client: Client force reconnect requested[0m
+[0;31mE (3352) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (3362) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (3362) mqtt_client: Error transport connect[0m
+[0;33mW (3372) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (3382) mqtt_client: Client force reconnect requested[0m
+[0;31mE (3382) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (3392) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (3402) mqtt_client: Error transport connect[0m
+[0;33mW (3402) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (3412) mqtt_client: Client force reconnect requested[0m
+[0;31mE (3422) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (3422) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (3432) mqtt_client: Error transport connect[0m
+[0;33mW (3432) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (3442) mqtt_client: Client force reconnect requested[0m
+[0;31mE (3452) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (3462) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (3462) mqtt_client: Error transport connect[0m
+[0;33mW (3472) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (3482) mqtt_client: Client force reconnect requested[0m
+[0;31mE (3482) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (3492) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (3502) mqtt_client: Error transport connect[0m
+[0;33mW (3502) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (3512) mqtt_client: Client force reconnect requested[0m
+[0;31mE (3522) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (3522) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (3532) mqtt_client: Error transport connect[0m
+[0;33mW (3532) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (3542) mqtt_client: Client force reconnect requested[0m
+[0;31mE (3552) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (3562) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (3562) mqtt_client: Error transport connect[0m
+[0;33mW (3572) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (3582) mqtt_client: Client force reconnect requested[0m
+[0;31mE (3582) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (3592) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (3602) mqtt_client: Error transport connect[0m
+[0;33mW (3602) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (3612) mqtt_client: Client force reconnect requested[0m
+[0;31mE (3622) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (3622) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (3632) mqtt_client: Error transport connect[0m
+[0;33mW (3632) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (3642) mqtt_client: Client force reconnect requested[0m
+[0;31mE (3652) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (3662) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (3662) mqtt_client: Error transport connect[0m
+[0;33mW (3672) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (3682) mqtt_client: Client force reconnect requested[0m
+[0;31mE (3682) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (3692) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (3702) mqtt_client: Error transport connect[0m
+[0;33mW (3702) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (3712) mqtt_client: Client force reconnect requested[0m
+[0;31mE (3722) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (3722) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (3732) mqtt_client: Error transport connect[0m
+[0;33mW (3732) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (3742) mqtt_client: Client force reconnect requested[0m
+[0;31mE (3752) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (3762) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (3762) mqtt_client: Error transport connect[0m
+[0;33mW (3772) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (3782) mqtt_client: Client force reconnect requested[0m
+[0;31mE (3782) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (3792) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (3802) mqtt_client: Error transport connect[0m
+[0;33mW (3802) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (3812) mqtt_client: Client force reconnect requested[0m
+[0;31mE (3822) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (3822) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (3832) mqtt_client: Error transport connect[0m
+[0;33mW (3832) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (3842) mqtt_client: Client force reconnect requested[0m
+[0;31mE (3852) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (3862) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (3862) mqtt_client: Error transport connect[0m
+[0;33mW (3872) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (3882) mqtt_client: Client force reconnect requested[0m
+[0;31mE (3882) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (3892) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (3902) mqtt_client: Error transport connect[0m
+[0;33mW (3902) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (3912) mqtt_client: Client force reconnect requested[0m
+[0;31mE (3922) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (3922) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (3932) mqtt_client: Error transport connect[0m
+[0;33mW (3932) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (3942) mqtt_client: Client force reconnect requested[0m
+[0;31mE (3952) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (3962) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (3962) mqtt_client: Error transport connect[0m
+[0;33mW (3972) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (3982) mqtt_client: Client force reconnect requested[0m
+[0;31mE (3982) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (3992) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (4002) mqtt_client: Error transport connect[0m
+[0;33mW (4002) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (4012) mqtt_client: Client force reconnect requested[0m
+[0;31mE (4022) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (4022) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (4032) mqtt_client: Error transport connect[0m
+[0;33mW (4042) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (4042) mqtt_client: Client force reconnect requested[0m
+[0;31mE (4052) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (4062) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (4062) mqtt_client: Error transport connect[0m
+[0;33mW (4072) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (4082) mqtt_client: Client force reconnect requested[0m
+[0;31mE (4082) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (4092) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (4102) mqtt_client: Error transport connect[0m
+[0;33mW (4102) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (4112) mqtt_client: Client force reconnect requested[0m
+[0;31mE (4122) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (4122) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (4132) mqtt_client: Error transport connect[0m
+[0;33mW (4142) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (4142) mqtt_client: Client force reconnect requested[0m
+[0;31mE (4152) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (4162) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (4162) mqtt_client: Error transport connect[0m
+[0;33mW (4172) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (4182) mqtt_client: Client force reconnect requested[0m
+[0;31mE (4182) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (4192) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (4202) mqtt_client: Error transport connect[0m
+[0;33mW (4202) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (4212) mqtt_client: Client force reconnect requested[0m
+[0;31mE (4222) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (4222) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (4232) mqtt_client: Error transport connect[0m
+[0;33mW (4242) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (4242) mqtt_client: Client force reconnect requested[0m
+[0;31mE (4252) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (4262) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (4262) mqtt_client: Error transport connect[0m
+[0;33mW (4272) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (4282) mqtt_client: Client force reconnect requested[0m
+[0;31mE (4282) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (4292) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (4302) mqtt_client: Error transport connect[0m
+[0;33mW (4302) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (4312) mqtt_client: Client force reconnect requested[0m
+[0;31mE (4322) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (4322) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (4332) mqtt_client: Error transport connect[0m
+[0;33mW (4342) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (4342) mqtt_client: Client force reconnect requested[0m
+[0;31mE (4352) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (4362) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (4362) mqtt_client: Error transport connect[0m
+[0;33mW (4372) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (4382) mqtt_client: Client force reconnect requested[0m
+[0;31mE (4392) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (4392) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (4402) mqtt_client: Error transport connect[0m
+[0;33mW (4402) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (4412) mqtt_client: Client force reconnect requested[0m
+[0;31mE (4422) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (4422) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (4432) mqtt_client: Error transport connect[0m
+[0;33mW (4442) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (4442) mqtt_client: Client force reconnect requested[0m
+[0;31mE (4452) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (4462) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (4462) mqtt_client: Error transport connect[0m
+[0;33mW (4472) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (4482) mqtt_client: Client force reconnect requested[0m
+[0;31mE (4492) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (4492) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (4502) mqtt_client: Error transport connect[0m
+[0;33mW (4502) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (4512) mqtt_client: Client force reconnect requested[0m
+[0;31mE (4522) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (4522) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (4532) mqtt_client: Error transport connect[0m
+[0;33mW (4542) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (4542) mqtt_client: Client force reconnect requested[0m
+[0;31mE (4552) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (4562) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (4562) mqtt_client: Error transport connect[0m
+[0;33mW (4572) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (4582) mqtt_client: Client force reconnect requested[0m
+[0;31mE (4592) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (4592) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (4602) mqtt_client: Error transport connect[0m
+[0;33mW (4602) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (4612) mqtt_client: Client force reconnect requested[0m
+[0;31mE (4622) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (4632) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (4632) mqtt_client: Error transport connect[0m
+[0;33mW (4642) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (4642) mqtt_client: Client force reconnect requested[0m
+[0;31mE (4652) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (4662) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (4662) mqtt_client: Error transport connect[0m
+[0;33mW (4672) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (4682) mqtt_client: Client force reconnect requested[0m
+[0;31mE (4692) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (4692) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (4702) mqtt_client: Error transport connect[0m
+[0;33mW (4702) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (4712) mqtt_client: Client force reconnect requested[0m
+[0;31mE (4722) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (4732) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (4732) mqtt_client: Error transport connect[0m
+[0;33mW (4742) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (4752) mqtt_client: Client force reconnect requested[0m
+[0;31mE (4752) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (4762) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (4772) mqtt_client: Error transport connect[0m
+[0;33mW (4772) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (4782) mqtt_client: Client force reconnect requested[0m
+[0;31mE (4792) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (4792) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (4802) mqtt_client: Error transport connect[0m
+[0;33mW (4802) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (4812) mqtt_client: Client force reconnect requested[0m
+[0;31mE (4822) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (4832) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (4832) mqtt_client: Error transport connect[0m
+[0;33mW (4842) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (4852) mqtt_client: Client force reconnect requested[0m
+[0;31mE (4852) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (4862) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (4872) mqtt_client: Error transport connect[0m
+[0;33mW (4872) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (4882) mqtt_client: Client force reconnect requested[0m
+[0;31mE (4892) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (4892) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (4902) mqtt_client: Error transport connect[0m
+[0;33mW (4902) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (4912) mqtt_client: Client force reconnect requested[0m
+[0;31mE (4922) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (4932) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (4932) mqtt_client: Error transport connect[0m
+[0;33mW (4942) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (4952) mqtt_client: Client force reconnect requested[0m
+[0;31mE (4952) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (4962) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (4972) mqtt_client: Error transport connect[0m
+[0;33mW (4972) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (4982) mqtt_client: Client force reconnect requested[0m
+[0;31mE (4992) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (4992) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (5002) mqtt_client: Error transport connect[0m
+[0;33mW (5002) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (5012) mqtt_client: Client force reconnect requested[0m
+[0;31mE (5022) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (5032) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (5032) mqtt_client: Error transport connect[0m
+[0;33mW (5042) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (5052) mqtt_client: Client force reconnect requested[0m
+[0;31mE (5062) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (5062) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (5072) mqtt_client: Error transport connect[0m
+[0;33mW (5072) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (5082) mqtt_client: Client force reconnect requested[0m
+[0;31mE (5092) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (5092) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (5102) mqtt_client: Error transport connect[0m
+[0;33mW (5102) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (5112) mqtt_client: Client force reconnect requested[0m
+[0;31mE (5122) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (5132) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (5132) mqtt_client: Error transport connect[0m
+[0;33mW (5142) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (5152) mqtt_client: Client force reconnect requested[0m
+[0;31mE (5152) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (5162) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (5172) mqtt_client: Error transport connect[0m
+[0;33mW (5172) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (5182) mqtt_client: Client force reconnect requested[0m
+[0;31mE (5192) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (5192) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (5202) mqtt_client: Error transport connect[0m
+[0;33mW (5202) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (5212) mqtt_client: Client force reconnect requested[0m
+[0;31mE (5222) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (5232) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (5232) mqtt_client: Error transport connect[0m
+[0;33mW (5242) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (5252) mqtt_client: Client force reconnect requested[0m
+[0;31mE (5252) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (5262) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (5272) mqtt_client: Error transport connect[0m
+[0;33mW (5272) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (5282) mqtt_client: Client force reconnect requested[0m
+[0;31mE (5292) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (5292) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (5302) mqtt_client: Error transport connect[0m
+[0;33mW (5302) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (5312) mqtt_client: Client force reconnect requested[0m
+[0;31mE (5322) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (5332) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (5332) mqtt_client: Error transport connect[0m
+[0;33mW (5342) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (5352) mqtt_client: Client force reconnect requested[0m
+[0;31mE (5352) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (5362) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (5372) mqtt_client: Error transport connect[0m
+[0;33mW (5372) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (5382) mqtt_client: Client force reconnect requested[0m
+[0;31mE (5392) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (5392) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (5402) mqtt_client: Error transport connect[0m
+[0;33mW (5412) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (5412) mqtt_client: Client force reconnect requested[0m
+[0;31mE (5422) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (5432) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (5432) mqtt_client: Error transport connect[0m
+[0;33mW (5442) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (5452) mqtt_client: Client force reconnect requested[0m
+[0;31mE (5452) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (5462) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (5472) mqtt_client: Error transport connect[0m
+[0;33mW (5472) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (5482) mqtt_client: Client force reconnect requested[0m
+[0;31mE (5492) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (5492) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (5502) mqtt_client: Error transport connect[0m
+[0;33mW (5512) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (5512) mqtt_client: Client force reconnect requested[0m
+[0;31mE (5522) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (5532) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (5532) mqtt_client: Error transport connect[0m
+[0;33mW (5542) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (5552) mqtt_client: Client force reconnect requested[0m
+[0;31mE (5552) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (5562) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (5572) mqtt_client: Error transport connect[0m
+[0;33mW (5572) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (5582) mqtt_client: Client force reco[0;31mE (5582) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (5582) task_wdt:  - IDLE (CPU 0)[0m
+[0;31mE (5582) task_wdt: Tasks currently running:[0m
+[0;31mE (5582) task_wdt: CPU 0: mqtt_task[0m
+[0;31mE (5582) task_wdt: Print CPU 0 (current core) backtrace[0m
+Print CPU 0 (current core) registers
+Core  0 register dump:
+MEPC    : 0x42008410  RA      : 0x42009542  SP      : 0x408354c0  GP      : 0x4081a594  
+TP      : 0x40835b80  T0      : 0x40028140  T1      : 0x50000000  T2      : 0x00000002  
+S0/FP   : 0x0000002e  S1      : 0x00000000  A0      : 0x00000000  A1      : 0x0000006e  
+A2      : 0x00000000  A3      : 0x00000001  A4      : 0x60000000  A5      : 0x600b1400  
+A6      : 0x420094ce  A7      : 0x0000000a  S2      : 0x0000006e  S3      : 0x00000042  
+S4      : 0x408253d8  S5      : 0x408356a0  S6      : 0x420bc3f9  S7      : 0x00000000  
+S8      : 0x00000027  S9      : 0x00000000  S10     : 0x408356b4  S11     : 0x0000000b  
+T3      : 0x00000000  T4      : 0x000013c5  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x0000005f  MTVEC   : 0x0000000a  MCAUSE  : 0x0000005f  MTVAL   : 0x6e009502  
+MHARTID : 0x40835b80  
+nnect requested[0m
+[0;31mE (5732) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (5742) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (5752) mqtt_client: Error transport connect[0m
+[0;33mW (5752) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (5762) mqtt_client: Client force reconnect requested[0m
+[0;31mE (5772) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (5772) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (5782) mqtt_client: Error transport connect[0m
+[0;33mW (5792) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (5792) mqtt_client: Client force reconnect requested[0m
+[0;31mE (5802) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (5812) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (5812) mqtt_client: Error transport connect[0m
+[0;33mW (5822) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (5832) mqtt_client: Client force reconnect requested[0m
+[0;31mE (5832) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (5842) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (5852) mqtt_client: Error transport connect[0m
+[0;33mW (5852) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (5862) mqtt_client: Client force reconnect requested[0m
+[0;31mE (5872) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (5872) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (5882) mqtt_client: Error transport connect[0m
+[0;33mW (5892) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (5892) mqtt_client: Client force reconnect requested[0m
+[0;31mE (5902) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (5912) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (5912) mqtt_client: Error transport connect[0m
+[0;33mW (5922) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (5932) mqtt_client: Client force reconnect requested[0m
+[0;31mE (5932) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (5942) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (5952) mqtt_client: Error transport connect[0m
+[0;33mW (5952) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (5962) mqtt_client: Client force reconnect requested[0m
+[0;31mE (5972) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (5972) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (5982) mqtt_client: Error transport connect[0m
+[0;33mW (5992) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (5992) mqtt_client: Client force reconnect requested[0m
+[0;31mE (6002) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (6012) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (6012) mqtt_client: Error transport connect[0m
+[0;33mW (6022) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (6032) mqtt_client: Client force reconnect requested[0m
+[0;31mE (6042) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (6042) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (6052) mqtt_client: Error transport connect[0m
+[0;33mW (6052) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (6062) mqtt_client: Client force reconnect requested[0m
+[0;31mE (6072) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (6072) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (6082) mqtt_client: Error transport connect[0m
+[0;33mW (6092) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (6092) mqtt_client: Client force reconnect requested[0m
+[0;31mE (6102) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (6112) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (6112) mqtt_client: Error transport connect[0m
+[0;33mW (6122) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (6132) mqtt_client: Client force reconnect requested[0m
+[0;31mE (6142) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (6142) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (6152) mqtt_client: Error transport connect[0m
+[0;33mW (6152) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (6162) mqtt_client: Client force reconnect requested[0m
+[0;31mE (6172) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (6172) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (6182) mqtt_client: Error transport connect[0m
+[0;33mW (6192) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (6192) mqtt_client: Client force reconnect requested[0m
+[0;31mE (6202) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (6212) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (6212) mqtt_client: Error transport connect[0m
+[0;33mW (6222) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (6232) mqtt_client: Client force reconnect requested[0m
+[0;31mE (6242) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (6242) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (6252) mqtt_client: Error transport connect[0m
+[0;33mW (6252) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (6262) mqtt_client: Client force reconnect requested[0m
+[0;31mE (6272) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (6282) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (6282) mqtt_client: Error transport connect[0m
+[0;33mW (6292) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (6302) mqtt_client: Client force reconnect requested[0m
+[0;31mE (6302) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (6312) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (6312) mqtt_client: Error transport connect[0m
+[0;33mW (6322) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (6332) mqtt_client: Client force reconnect requested[0m
+[0;31mE (6342) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (6342) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (6352) mqtt_client: Error transport connect[0m
+[0;33mW (6352) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (6362) mqtt_client: Client force reconnect requested[0m
+[0;31mE (6372) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (6382) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (6382) mqtt_client: Error transport connect[0m
+[0;33mW (6392) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (6402) mqtt_client: Client force reconnect requested[0m
+[0;31mE (6402) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (6412) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (6422) mqtt_client: Error transport connect[0m
+[0;33mW (6422) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (6432) mqtt_client: Client force reconnect requested[0m
+[0;31mE (6442) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (6442) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (6452) mqtt_client: Error transport connect[0m
+[0;33mW (6452) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (6462) mqtt_client: Client force reconnect requested[0m
+[0;31mE (6472) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (6482) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (6482) mqtt_client: Error transport connect[0m
+[0;33mW (6492) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (6502) mqtt_client: Client force reconnect requested[0m
+[0;31mE (6502) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (6512) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (6522) mqtt_client: Error transport connect[0m
+[0;33mW (6522) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (6532) mqtt_client: Client force reconnect requested[0m
+[0;31mE (6542) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (6542) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (6552) mqtt_client: Error transport connect[0m
+[0;33mW (6552) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (6562) mqtt_client: Client force reconnect requested[0m
+[0;31mE (6572) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (6582) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (6582) mqtt_client: Error transport connect[0m
+[0;33mW (6592) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (6602) mqtt_client: Client force reconnect requested[0m
+[0;31mE (6602) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (6612) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (6622) mqtt_client: Error transport connect[0m
+[0;33mW (6622) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (6632) mqtt_client: Client force reconnect requested[0m
+[0;31mE (6642) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (6642) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (6652) mqtt_client: Error transport connect[0m
+[0;33mW (6652) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (6662) mqtt_client: Client force reconnect requested[0m
+[0;31mE (6672) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (6682) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (6682) mqtt_client: Error transport connect[0m
+[0;33mW (6692) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (6702) mqtt_client: Client force reconnect requested[0m
+[0;31mE (6702) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (6712) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (6722) mqtt_client: Error transport connect[0m
+[0;33mW (6722) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (6732) mqtt_client: Client force reconnect requested[0m
+[0;31mE (6742) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (6742) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (6752) mqtt_client: Error transport connect[0m
+[0;33mW (6752) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (6762) mqtt_client: Client force reconnect requested[0m
+[0;31mE (6772) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (6782) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (6782) mqtt_client: Error transport connect[0m
+[0;33mW (6792) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (6802) mqtt_client: Client force reconnect requested[0m
+[0;31mE (6802) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (6812) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (6822) mqtt_client: Error transport connect[0m
+[0;33mW (6822) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (6832) mqtt_client: Client force reconnect requested[0m
+[0;31mE (6842) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (6842) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (6852) mqtt_client: Error transport connect[0m
+[0;33mW (6852) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (6862) mqtt_client: Client force reconnect requested[0m
+[0;31mE (6872) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (6882) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (6882) mqtt_client: Error transport connect[0m
+[0;33mW (6892) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (6902) mqtt_client: Client force reconnect requested[0m
+[0;31mE (6902) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (6912) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (6922) mqtt_client: Error transport connect[0m
+[0;33mW (6922) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (6932) mqtt_client: Client force reconnect requested[0m
+[0;31mE (6942) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (6942) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (6952) mqtt_client: Error transport connect[0m
+[0;33mW (6952) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (6962) mqtt_client: Client force reconnect requested[0m
+[0;31mE (6972) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (6982) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (6982) mqtt_client: Error transport connect[0m
+[0;33mW (6992) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (7002) mqtt_client: Client force reconnect requested[0m
+[0;31mE (7002) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (7012) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (7022) mqtt_client: Error transport connect[0m
+[0;33mW (7022) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (7032) mqtt_client: Client force reconnect requested[0m
+[0;31mE (7042) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (7042) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (7052) mqtt_client: Error transport connect[0m
+[0;33mW (7062) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (7062) mqtt_client: Client force reconnect requested[0m
+[0;31mE (7072) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (7082) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (7082) mqtt_client: Error transport connect[0m
+[0;33mW (7092) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (7102) mqtt_client: Client force reconnect requested[0m
+[0;31mE (7102) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (7112) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (7122) mqtt_client: Error transport connect[0m
+[0;33mW (7122) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (7132) mqtt_client: Client force reconnect requested[0m
+[0;31mE (7142) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (7142) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (7152) mqtt_client: Error transport connect[0m
+[0;33mW (7162) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (7162) mqtt_client: Client force reconnect requested[0m
+[0;31mE (7172) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (7182) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (7182) mqtt_client: Error transport connect[0m
+[0;33mW (7192) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (7202) mqtt_client: Client force reconnect requested[0m
+[0;31mE (7202) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (7212) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (7222) mqtt_client: Error transport connect[0m
+[0;33mW (7222) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (7232) mqtt_client: Client force reconnect requested[0m
+[0;31mE (7242) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (7242) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (7252) mqtt_client: Error transport connect[0m
+[0;33mW (7262) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (7262) mqtt_client: Client force reconnect requested[0m
+[0;31mE (7272) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (7282) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (7282) mqtt_client: Error transport connect[0m
+[0;33mW (7292) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (7302) mqtt_client: Client force reconnect requested[0m
+[0;31mE (7312) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (7312) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (7322) mqtt_client: Error transport connect[0m
+[0;33mW (7322) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (7332) mqtt_client: Client force reconnect requested[0m
+[0;31mE (7342) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (7342) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (7352) mqtt_client: Error transport connect[0m
+[0;33mW (7362) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (7362) mqtt_client: Client force reconnect requested[0m
+[0;31mE (7372) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (7382) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (7382) mqtt_client: Error transport connect[0m
+[0;33mW (7392) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (7402) mqtt_client: Client force reconnect requested[0m
+[0;31mE (7412) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (7412) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (7422) mqtt_client: Error transport connect[0m
+[0;33mW (7422) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (7432) mqtt_client: Client force reconnect requested[0m
+[0;31mE (7442) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (7442) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (7452) mqtt_client: Error transport connect[0m
+[0;33mW (7462) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (7462) mqtt_client: Client force reconnect requested[0m
+[0;31mE (7472) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (7482) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (7482) mqtt_client: Error transport connect[0m
+[0;33mW (7492) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (7502) mqtt_client: Client force reconnect requested[0m
+[0;31mE (7512) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (7512) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (7522) mqtt_client: Error transport connect[0m
+[0;33mW (7522) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (7532) mqtt_client: Client force reconnect requested[0m
+[0;31mE (7542) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (7542) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (7552) mqtt_client: Error transport connect[0m
+[0;33mW (7562) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (7562) mqtt_client: Client force reconnect requested[0m
+[0;31mE (7572) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (7582) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (7582) mqtt_client: Error transport connect[0m
+[0;33mW (7592) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (7602) mqtt_client: Client force reconnect requested[0m
+[0;31mE (7612) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (7612) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (7622) mqtt_client: Error transport connect[0m
+[0;33mW (7622) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (7632) mqtt_client: Client force reconnect requested[0m
+[0;31mE (7642) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (7652) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (7652) mqtt_client: Error transport connect[0m
+[0;33mW (7662) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (7672) mqtt_client: Client force reconnect requested[0m
+[0;31mE (7672) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (7682) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (7682) mqtt_client: Error transport connect[0m
+[0;33mW (7692) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (7702) mqtt_client: Client force reconnect requested[0m
+[0;31mE (7712) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (7712) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (7722) mqtt_client: Error transport connect[0m
+[0;33mW (7722) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (7732) mqtt_client: Client force reconnect requested[0m
+[0;31mE (7742) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (7752) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (7752) mqtt_client: Error transport connect[0m
+[0;33mW (7762) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (7772) mqtt_client: Client force reconnect requested[0m
+[0;31mE (7772) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (7782) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (7792) mqtt_client: Error transport connect[0m
+[0;33mW (7792) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (7802) mqtt_client: Client force reconnect requested[0m
+[0;31mE (7812) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (7812) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (7822) mqtt_client: Error transport connect[0m
+[0;33mW (7822) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (7832) mqtt_client: Client force reconnect requested[0m
+[0;31mE (7842) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (7852) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (7852) mqtt_client: Error transport connect[0m
+[0;33mW (7862) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (7872) mqtt_client: Client force reconnect requested[0m
+[0;31mE (7872) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (7882) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (7892) mqtt_client: Error transport connect[0m
+[0;33mW (7892) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (7902) mqtt_client: Client force reconnect requested[0m
+[0;31mE (7912) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (7912) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (7922) mqtt_client: Error transport connect[0m
+[0;33mW (7922) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (7932) mqtt_client: Client force reconnect requested[0m
+[0;31mE (7942) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (7952) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (7952) mqtt_client: Error transport connect[0m
+[0;33mW (7962) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (7972) mqtt_client: Client force reconnect requested[0m
+[0;31mE (7972) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (7982) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (7992) mqtt_client: Error transport connect[0m
+[0;33mW (7992) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (8002) mqtt_client: Client force reconnect requested[0m
+[0;31mE (8012) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (8012) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (8022) mqtt_client: Error transport connect[0m
+[0;33mW (8022) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (8032) mqtt_client: Client force reconnect requested[0m
+[0;31mE (8042) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (8052) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (8052) mqtt_client: Error transport connect[0m
+[0;33mW (8062) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (8072) mqtt_client: Client force reconnect requested[0m
+[0;31mE (8072) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (8082) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (8092) mqtt_client: Error transport connect[0m
+[0;33mW (8092) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (8102) mqtt_client: Client force reconnect requested[0m
+[0;31mE (8112) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (8112) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (8122) mqtt_client: Error transport connect[0m
+[0;33mW (8122) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (8132) mqtt_client: Client force reconnect requested[0m
+[0;31mE (8142) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (8152) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (8152) mqtt_client: Error transport connect[0m
+[0;33mW (8162) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (8172) mqtt_client: Client force reconnect requested[0m
+[0;31mE (8172) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (8182) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (8192) mqtt_client: Error transport connect[0m
+[0;33mW (8192) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (8202) mqtt_client: Client force reconnect requested[0m
+[0;31mE (8212) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (8212) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (8222) mqtt_client: Error transport connect[0m
+[0;33mW (8222) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (8232) mqtt_client: Client force reconnect requested[0m
+[0;31mE (8242) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (8252) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (8252) mqtt_client: Error transport connect[0m
+[0;33mW (8262) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (8272) mqtt_client: Client force reconnect requested[0m
+[0;31mE (8272) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (8282) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (8292) mqtt_client: Error transport connect[0m
+[0;33mW (8292) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (8302) mqtt_client: Client force reconnect requested[0m
+[0;31mE (8312) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (8312) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (8322) mqtt_client: Error transport connect[0m
+[0;33mW (8322) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (8332) mqtt_client: Client force reconnect requested[0m
+[0;31mE (8342) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (8352) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (8352) mqtt_client: Error transport connect[0m
+[0;33mW (8362) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (8372) mqtt_client: Client force reconnect requested[0m
+[0;31mE (8372) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (8382) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (8392) mqtt_client: Error transport connect[0m
+[0;33mW (8392) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (8402) mqtt_client: Client force reconnect requested[0m
+[0;31mE (8412) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (8412) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (8422) mqtt_client: Error transport connect[0m
+[0;33mW (8432) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (8432) mqtt_client: Client force reconnect requested[0m
+[0;31mE (8442) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (8452) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (8452) mqtt_client: Error transport connect[0m
+[0;33mW (8462) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (8472) mqtt_client: Client force reconnect requested[0m
+[0;31mE (8472) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (8482) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (8492) mqtt_client: Error transport connect[0m
+[0;33mW (8492) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (8502) mqtt_client: Client force reconnect requested[0m
+[0;31mE (8512) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (8512) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (8522) mqtt_client: Error transport connect[0m
+[0;33mW (8532) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (8532) mqtt_client: Client force reconnect requested[0m
+[0;31mE (8542) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (8552) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (8552) mqtt_client: Error transport connect[0m
+[0;33mW (8562) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (8572) mqtt_client: Client force reconnect requested[0m
+[0;31mE (8572) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (8582) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (8592) mqtt_client: Error transport connect[0m
+[0;33mW (8592) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (8602) mqtt_client: Client force reconnect requested[0m
+[0;31mE (8612) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (8612) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (8622) mqtt_client: Error transport connect[0m
+[0;33mW (8632) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (8632) mqtt_client: Client force reconnect requested[0m
+[0;31mE (8642) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (8652) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (8652) mqtt_client: Error transport connect[0m
+[0;33mW (8662) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (8672) mqtt_client: Client force reconnect requested[0m
+[0;31mE (8682) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (8682) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (8692) mqtt_client: Error transport connect[0m
+[0;33mW (8692) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (8702) mqtt_client: Client force reconnect requested[0m
+[0;31mE (8712) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (8712) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (8722) mqtt_client: Error transport connect[0m
+[0;33mW (8732) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (8732) mqtt_client: Client force reconnect requested[0m
+[0;31mE (8742) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (8752) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (8752) mqtt_client: Error transport connect[0m
+[0;33mW (8762) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (8772) mqtt_client: Client force reconnect requested[0m
+[0;31mE (8782) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (8782) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (8792) mqtt_client: Error transport connect[0m
+[0;33mW (8792) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (8802) mqtt_client: Client force reconnect requested[0m
+[0;31mE (8812) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (8812) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (8822) mqtt_client: Error transport connect[0m
+[0;33mW (8832) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (8832) mqtt_client: Client force reconnect requested[0m
+[0;31mE (8842) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (8852) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (8852) mqtt_client: Error transport connect[0m
+[0;33mW (8862) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (8872) mqtt_client: Client force reconnect requested[0m
+[0;31mE (8882) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (8882) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (8892) mqtt_client: Error transport connect[0m
+[0;33mW (8892) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (8902) mqtt_client: Client force reconnect requested[0m
+[0;31mE (8912) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (8912) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (8922) mqtt_client: Error transport connect[0m
+[0;33mW (8932) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (8932) mqtt_client: Client force reconnect requested[0m
+[0;31mE (8942) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (8952) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (8952) mqtt_client: Error transport connect[0m
+[0;33mW (8962) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (8972) mqtt_client: Client force reconnect requested[0m
+[0;31mE (8982) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (8982) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (8992) mqtt_client: Error transport connect[0m
+[0;33mW (8992) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (9002) mqtt_client: Client force reconnect requested[0m
+[0;31mE (9012) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (9022) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (9022) mqtt_client: Error transport connect[0m
+[0;33mW (9032) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (9042) mqtt_client: Client force reconnect requested[0m
+[0;31mE (9042) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (9052) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (9062) mqtt_client: Error transport connect[0m
+[0;33mW (9062) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (9072) mqtt_client: Client force reconnect requested[0m
+[0;31mE (9082) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (9082) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (9092) mqtt_client: Error transport connect[0m
+[0;33mW (9092) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (9102) mqtt_client: Client force reconnect requested[0m
+[0;31mE (9112) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (9122) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (9122) mqtt_client: Error transport connect[0m
+[0;33mW (9132) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (9142) mqtt_client: Client force reconnect requested[0m
+[0;31mE (9142) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (9152) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (9162) mqtt_client: Error transport connect[0m
+[0;33mW (9162) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (9172) mqtt_client: Client force reconnect requested[0m
+[0;31mE (9182) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (9182) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (9192) mqtt_client: Error transport connect[0m
+[0;33mW (9192) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (9202) mqtt_client: Client force reconnect requested[0m
+[0;31mE (9212) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (9222) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (9222) mqtt_client: Error transport connect[0m
+[0;33mW (9232) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (9242) mqtt_client: Client force reconnect requested[0m
+[0;31mE (9242) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (9252) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (9262) mqtt_client: Error transport connect[0m
+[0;33mW (9262) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (9272) mqtt_client: Client force reconnect requested[0m
+[0;31mE (9282) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (9282) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (9292) mqtt_client: Error transport connect[0m
+[0;33mW (9292) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (9302) mqtt_client: Client force reconnect requested[0m
+[0;31mE (9312) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (9322) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (9322) mqtt_client: Error transport connect[0m
+[0;33mW (9332) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (9342) mqtt_client: Client force reconnect requested[0m
+[0;31mE (9342) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (9352) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (9362) mqtt_client: Error transport connect[0m
+[0;33mW (9362) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (9372) mqtt_client: Client force reconnect requested[0m
+[0;31mE (9382) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (9382) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (9392) mqtt_client: Error transport connect[0m
+[0;33mW (9392) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (9402) mqtt_client: Client force reconnect requested[0m
+[0;31mE (9412) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (9422) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (9422) mqtt_client: Error transport connect[0m
+[0;33mW (9432) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (9442) mqtt_client: Client force reconnect requested[0m
+[0;31mE (9442) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (9452) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (9462) mqtt_client: Error transport connect[0m
+[0;33mW (9462) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (9472) mqtt_client: Client force reconnect requested[0m
+[0;31mE (9482) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (9482) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (9492) mqtt_client: Error transport connect[0m
+[0;33mW (9492) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (9502) mqtt_client: Client force reconnect requested[0m
+[0;31mE (9512) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (9522) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (9522) mqtt_client: Error transport connect[0m
+[0;33mW (9532) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (9542) mqtt_client: Client force reconnect requested[0m
+[0;31mE (9542) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (9552) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (9562) mqtt_client: Error transport connect[0m
+[0;33mW (9562) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (9572) mqtt_client: Client force reconnect requested[0m
+[0;31mE (9582) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (9582) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (9592) mqtt_client: Error transport connect[0m
+[0;33mW (9592) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (9602) mqtt_client: Client force reconnect requested[0m
+[0;31mE (9612) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (9622) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (9622) mqtt_client: Error transport connect[0m
+[0;33mW (9632) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (9642) mqtt_client: Client force reconnect requested[0m
+[0;31mE (9642) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (9652) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (9662) mqtt_client: Error transport connect[0m
+[0;33mW (9662) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (9672) mqtt_client: Client force reconnect requested[0m
+[0;31mE (9682) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (9682) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (9692) mqtt_client: Error transport connect[0m
+[0;33mW (9702) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (9702) mqtt_client: Client force reconnect requested[0m
+[0;31mE (9712) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (9722) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (9722) mqtt_client: Error transport connect[0m
+[0;33mW (9732) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (9742) mqtt_client: Client force reconnect requested[0m
+[0;31mE (9742) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (9752) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (9762) mqtt_client: Error transport connect[0m
+[0;33mW (9762) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (9772) mqtt_client: Client force reconnect requested[0m
+[0;31mE (9782) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (9782) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (9792) mqtt_client: Error transport connect[0m
+[0;33mW (9802) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (9802) mqtt_client: Client force reconnect requested[0m
+[0;31mE (9812) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (9822) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (9822) mqtt_client: Error transport connect[0m
+[0;33mW (9832) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (9842) mqtt_client: Client force reconnect requested[0m
+[0;31mE (9842) esp-tls: [sock=54] delayed connect error: Connection reset by peer[0m
+[0;31mE (9852) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (9862) mqtt_client: Error transport connect[0m
+[0;33mW (9862) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m

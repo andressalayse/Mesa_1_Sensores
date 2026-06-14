@@ -1,0 +1,1437 @@
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0x1 (POWERON),boot:0x2c (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875720,len:0x1804
+load:0x4086c110,len:0xe2c
+load:0x4086e610,len:0x2e5c
+entry 0x4086c11a
+[0;32mI (23) boot: ESP-IDF v5.3.1-dirty 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Apr 26 2026 02:10:53[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (27) boot.esp32c6: SPI Speed      : 80MHz[0m
+[0;32mI (32) boot.esp32c6: SPI Mode       : DIO[0m
+[0;32mI (36) boot.esp32c6: SPI Flash Size : 2MB[0m
+[0;32mI (41) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (50) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (57) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (65) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (72) boot:  2 factory          factory app      00 00 00010000 00177000[0m
+[0;32mI (80) boot: End of partition table[0m
+[0;32mI (84) esp_image: segment 0: paddr=00010020 vaddr=420b8020 size=3f5a4h (259492) map[0m
+[0;32mI (146) esp_image: segment 1: paddr=0004f5cc vaddr=40800000 size=00a4ch (  2636) load[0m
+[0;32mI (148) esp_image: segment 2: paddr=00050020 vaddr=42000020 size=b19ach (727468) map[0m
+[0;32mI (302) esp_image: segment 3: paddr=001019d4 vaddr=40800a4c size=1933ch (103228) load[0m
+[0;32mI (327) esp_image: segment 4: paddr=0011ad18 vaddr=40819d90 size=03b90h ( 15248) load[0m
+[0;32mI (337) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (338) boot: Disabling RNG early entropy source...[0m
+[0;32mI (349) cpu_start: Unicore app[0m
+[0;32mI (358) cpu_start: Pro cpu start user code[0m
+[0;32mI (358) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (358) app_init: Application information:[0m
+[0;32mI (361) app_init: Project name:     app-template[0m
+[0;32mI (366) app_init: App version:      1[0m
+[0;32mI (371) app_init: Compile time:     Apr 26 2026 02:09:34[0m
+[0;32mI (377) app_init: ELF file SHA256:  160c1e064...[0m
+[0;32mI (382) app_init: ESP-IDF:          v5.3.1-dirty[0m
+[0;32mI (387) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (392) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (397) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (402) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (409) heap_init: At 40824860 len 00057DB0 (351 KiB): RAM[0m
+[0;32mI (415) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM[0m
+[0;32mI (421) heap_init: At 50000000 len 00003FE8 (15 KiB): RTCRAM[0m
+[0;32mI (428) spi_flash: detected chip: generic[0m
+[0;32mI (432) spi_flash: flash io: dio[0m
+[0;33mW (436) spi_flash: Detected size(16384k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;33mW (449) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (460) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (467) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (474) coexist: coex firmware version: 4482466[0m
+[0;32mI (479) coexist: coexist rom version 5b8dcfa[0m
+[0;32mI (484) main_task: Started on CPU0[0m
+[0;32mI (484) main_task: Calling app_main()[0m
+[0;32mI (504) pp: pp rom version: 5b8dcfa[0m
+[0;32mI (504) net80211: net80211 rom version: 5b8dcfa[0m
+[0;32mI (514) wifi:wifi driver task: 4082ead0, prio:23, stack:6656, core=0[0m
+[0;32mI (514) wifi:wifi firmware version: ccaebfa[0m
+[0;32mI (514) wifi:wifi certification version: v7.0[0m
+[0;32mI (514) wifi:config NVS flash: enabled[0m
+[0;32mI (514) wifi:config nano formating: disabled[0m
+[0;32mI (524) wifi:mac_version:HAL_MAC_ESP32AX_761,ut_version:N, band:0x1[0m
+[0;32mI (524) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (534) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (534) wifi:Init management short buffer num: 32[0m
+[0;32mI (544) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (544) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (554) wifi:Init static rx buffer size: 1700 (rxctrl:92, csi:512)[0m
+[0;32mI (554) wifi:Init static rx buffer num: 10[0m
+[0;32mI (564) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (564) wifi_init: rx ba win: 6[0m
+[0;32mI (564) wifi_init: accept mbox: 6[0m
+[0;32mI (574) wifi_init: tcpip mbox: 32[0m
+[0;32mI (574) wifi_init: udp mbox: 6[0m
+[0;32mI (574) wifi_init: tcp mbox: 6[0m
+[0;32mI (584) wifi_init: tcp tx win: 5760[0m
+[0;32mI (584) wifi_init: tcp rx win: 5760[0m
+[0;32mI (594) wifi_init: tcp mss: 1440[0m
+[0;32mI (594) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (594) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (604) wifi_init: WiFi SLP IRAM OP enabled[0m
+[0;32mI (634) phy_init: phy_version 310,dde1ba9,Jun  4 2024,16:38:11[0m
+[0;33mW (714) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (714) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (714) wifi:(agc)0x600a7128:0xd2051a04, min.avgNF:0xce->0xd2(dB), RCalCount:0x51, min.RRssi:0xa04(-95.75)[0m
+[0;33mW (724) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (724) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (734) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (734) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (734) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (744) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (744) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (744) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (754) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (754) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (754) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (764) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (764) wifi:11ax coex: WDEVAX_PTI0(0x55777555), WDEVAX_PTI1(0x00003377).[0m
+
+[0;33mW (774) wifi:(he)attach, station, phymode:11ax[0m
+[0;32mI (774) wifi:mode : sta (58:8c:81:30:19:d0)[0m
+[0;32mI (784) wifi:enable tsf[0m
+[0;31mE (784) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (784) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1084) mqtt_client: Error transport connect[0m
+[0;33mW (1084) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (1094) mqtt_client: Client force reconnect requested[0m
+[0;32mI (1094) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (1104) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3[0m
+[0;32mI (1114) wifi:state: init -> auth (0xb0)[0m
+[0;31mE (1124) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;32mI (1124) wifi:state: auth -> assoc (0x0)[0m
+[0;31mE (1124) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1134) mqtt_client: Error transport connect[0m
+[0;33mW (1144) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (1144) mqtt_client: Client force reconnect requested[0m
+[0;32mI (1134) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (1154) wifi:(trc)phytype:CBW20-LGI, snr:31, maxRate:130, highestRateIdx:1[0m
+[0;33mW (1164) wifi:(trc)band:2G, phymode:3, highestRateIdx:1, lowestRateIdx:11, dataSchedTableSize:14[0m
+[0;32mI (1174) wifi:(trc)band:2G, rate(L-MCS6, rateIdx:2), ampdu(rate:L-MCS6, schedIdx(2, stop:8)), snr:31, ampduState:wait operational[0m
+[0;32mI (1184) wifi:ifidx:0, rssi:-65, nf:-96, phytype(0x2, CBW20-LGI), phymode(0x3, 11bgn), max_rate:130, he:0, vht:0, ht:1[0m
+[0;32mI (1194) wifi:(ht)max.RxAMPDULenExponent:3(65535 bytes), MMSS:0(no restriction)[0m
+[0;31mE (1204) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1204) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1214) mqtt_client: Error transport connect[0m
+[0;33mW (1224) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (1224) mqtt_client: Client force reconnect requested[0m
+[0;32mI (1214) wifi:connected with PROJETO, aid = 1, channel 1, BW20, bssid = 64:66:b3:41:6e:3e[0m
+[0;32mI (1244) wifi:cipher(pairwise:0x3, group:0x3), pmf:0, security:WPA2-PSK, phy:11bgn, rssi:-65[0m
+[0;31mE (1254) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1254) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1264) mqtt_client: Error transport connect[0m
+[0;33mW (1264) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (1274) mqtt_client: Client force reconnect requested[0m
+[0;32mI (1264) wifi:pm start, type: 1, twt_start:0[0m
+
+[0;32mI (1284) wifi:pm start, type:1, aid:0x1, trans-BSSID:64:66:b3:41:6e:3e, BSSID[5]:0x3e, mbssid(max-indicator:0, index:0), he:0[0m
+[0;32mI (1294) wifi:set rx beacon pti, rx_bcn_pti: 10, bcn_timeout: 25000, mt_pti: 10, mt_time: 10000[0m
+[0;32mI (1304) wifi:[ADDBA]TX addba request, tid:0, dialogtoken:1, bufsize:64, A-MSDU:0(not supported), policy:1(IMR), ssn:0(0x0)[0m
+[0;32mI (1314) wifi:[ADDBA]TX addba request, tid:7, dialogtoken:2, bufsize:64, A-MSDU:0(not supported), policy:1(IMR), ssn:0(0x20)[0m
+[0;32mI (1324) wifi:[ADDBA]TX addba request, tid:5, dialogtoken:3, bufsize:64, A-MSDU:0(not supported), policy:1(IMR), ssn:0(0x0)[0m
+[0;32mI (1344) wifi:AP's beacon interval = 204800 us, DTIM period = 3[0m
+[0;32mI (1344) wifi:[ADDBA]RX addba response, status:0, tid:0/tb:1(0xa1), bufsize:64, batimeout:0, txa_wnd:64[0m
+[0;32mI (1354) wifi:[ADDBA]RX addba response, status:0, tid:7/tb:1(0xa1), bufsize:64, batimeout:0, txa_wnd:64[0m
+[0;32mI (1364) wifi:[ADDBA]RX addba response, status:0, tid:5/tb:1(0xa1), bufsize:64, batimeout:0, txa_wnd:64[0m
+[0;31mE (1374) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;33mW (1374) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:0x1003e6e, TALO:0x41b36664, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005[0m
+[0;31mE (1394) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1394) mqtt_client: Error transport connect[0m
+[0;33mW (1404) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (1404) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1414) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1424) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1424) mqtt_client: Error transport connect[0m
+[0;33mW (1434) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (1444) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1444) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1454) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1464) mqtt_client: Error transport connect[0m
+[0;33mW (1464) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (1474) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1484) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1484) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1494) mqtt_client: Error transport connect[0m
+[0;33mW (1494) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (1504) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1514) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1514) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1524) mqtt_client: Error transport connect[0m
+[0;33mW (1534) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (1534) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1544) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1554) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1554) mqtt_client: Error transport connect[0m
+[0;33mW (1564) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (1574) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1574) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1584) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1594) mqtt_client: Error transport connect[0m
+[0;33mW (1594) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (1604) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1614) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1614) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1624) mqtt_client: Error transport connect[0m
+[0;33mW (1624) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (1634) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1644) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1644) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1654) mqtt_client: Error transport connect[0m
+[0;33mW (1664) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (1664) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1674) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1684) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1684) mqtt_client: Error transport connect[0m
+[0;33mW (1694) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (1704) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1704) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1714) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1724) mqtt_client: Error transport connect[0m
+[0;33mW (1724) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (1734) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1744) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1744) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1754) mqtt_client: Error transport connect[0m
+[0;33mW (1754) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (1764) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1774) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1774) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1784) mqtt_client: Error transport connect[0m
+[0;33mW (1794) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (1794) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1804) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1814) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1814) mqtt_client: Error transport connect[0m
+[0;33mW (1824) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (1834) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1834) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1844) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1854) mqtt_client: Error transport connect[0m
+[0;33mW (1854) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (1864) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1874) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1874) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1884) mqtt_client: Error transport connect[0m
+[0;33mW (1884) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (1894) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1904) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1904) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1914) mqtt_client: Error transport connect[0m
+[0;33mW (1924) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (1924) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1934) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1944) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1944) mqtt_client: Error transport connect[0m
+[0;33mW (1954) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (1964) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1964) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1974) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1984) mqtt_client: Error transport connect[0m
+[0;33mW (1984) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (1994) mqtt_client: Client force reconnect requested[0m
+[0;31mE (2004) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (2004) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (2014) mqtt_client: Error transport connect[0m
+[0;33mW (2014) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (2024) mqtt_client: Client force reconnect requested[0m
+[0;31mE (2034) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (2034) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (2044) mqtt_client: Error transport connect[0m
+[0;33mW (2054) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (2054) mqtt_client: Client force reconnect requested[0m
+[0;31mE (2064) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (2074) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (2074) mqtt_client: Error transport connect[0m
+[0;33mW (2084) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (2094) mqtt_client: Client force reconnect requested[0m
+[0;31mE (2094) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (2104) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (2114) mqtt_client: Error transport connect[0m
+[0;33mW (2114) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (2124) mqtt_client: Client force reconnect requested[0m
+[0;31mE (2134) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (2134) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (2144) mqtt_client: Error transport connect[0m
+[0;33mW (2144) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (2154) mqtt_client: Client force reconnect requested[0m
+[0;31mE (2164) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (2164) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (2174) mqtt_client: Error transport connect[0m
+[0;33mW (2184) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (2184) mqtt_client: Client force reconnect requested[0m
+[0;31mE (2194) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (2204) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (2204) mqtt_client: Error transport connect[0m
+[0;33mW (2214) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (2224) mqtt_client: Client force reconnect requested[0m
+[0;31mE (2224) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (2234) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (2244) mqtt_client: Error transport connect[0m
+[0;33mW (2244) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (2254) mqtt_client: Client force reconnect requested[0m
+[0;31mE (2264) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (2264) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (2274) mqtt_client: Error transport connect[0m
+[0;33mW (2274) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (2284) mqtt_client: Client force reconnect requested[0m
+[0;31mE (2294) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (2294) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (2304) mqtt_client: Error transport connect[0m
+[0;33mW (2314) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (2314) mqtt_client: Client force reconnect requested[0m
+[0;31mE (2324) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (2334) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (2334) mqtt_client: Error transport connect[0m
+[0;33mW (2344) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (2354) mqtt_client: Client force reconnect requested[0m
+[0;31mE (2354) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (2364) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (2374) mqtt_client: Error transport connect[0m
+[0;33mW (2374) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (2384) mqtt_client: Client force reconnect requested[0m
+[0;32mI (2374) esp_netif_handlers: sta ip: 192.168.0.100, mask: 255.255.255.0, gw: 192.168.0.1[0m
+[0;32mI (2394) SENSORES_MQTT: ✅ Conectado à rede Wi-Fi[0m
+[0;32mI (2404) gpio: GPIO[8]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 0| Pulldown: 1| Intr:0 [0m
+[0;32mI (2424) SENSORES_MQTT: Canal 0: carregando firmware VL53L5CX (~2-3 s)...[0m
+[0;32mI (4944) SENSORES_MQTT: ✅ Canal 0: VL53L5CX pronto (4×4, 2 Hz, contínuo)[0m
+[0;32mI (4954) SENSORES_MQTT: Canal 2: carregando firmware VL53L5CX (~2-3 s)...[0m
+[0;31mE (9494) SENSORES_MQTT: Canal 2: start_ranging falhou (255)[0m
+[0;32mI (9514) SENSORES_MQTT: === Inicialização concluída ===[0m
+[0;32mI (9514) SENSORES_MQTT:   Mesa 1 VL53L5CX: OK[0m
+[0;32mI (9514) SENSORES_MQTT:   Mesa 2 VL53L5CX: FALHA[0m
+[0;32mI (9514) SENSORES_MQTT:   Altura sensor configurada: 1600 mm[0m
+[0;32mI (9524) SENSORES_MQTT:   Limiar de presença: < 1550 mm | Min zonas: 1[0m
+[0;32mI (9584) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (9584) SENSORES_MQTT:   row5: 1600 1572  492  476 | row6:  472  470  463  455 | row7:  409  435  446  445[0m
+[0;32mI (9604) SENSORES_MQTT: Mesa1 → Lux: 229.46 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (9604) SENSORES_MQTT: Mesa2 → Lux: 411.26 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (9604) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (9614) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (10174) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (10174) SENSORES_MQTT:   row5: 1595  501  486  474 | row6:  460  469  461  456 | row7:  403  438  450  444[0m
+[0;32mI (10194) SENSORES_MQTT: Mesa1 → Lux: 230.85 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (10194) SENSORES_MQTT: Mesa2 → Lux: 411.26 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (10194) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (10204) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (10764) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (10764) SENSORES_MQTT:   row5: 1595  505  489  475 | row6:  462  464  460  456 | row7:  403  441  450  446[0m
+[0;32mI (10784) SENSORES_MQTT: Mesa1 → Lux: 230.85 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (10784) SENSORES_MQTT: Mesa2 → Lux: 411.26 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (10784) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (10794) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (11354) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (11354) SENSORES_MQTT:   row5: 1596 1585  487  471 | row6:  459  471  461  456 | row7:  402  439  452  445[0m
+[0;32mI (11374) SENSORES_MQTT: Mesa1 → Lux: 228.07 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (11374) SENSORES_MQTT: Mesa2 → Lux: 411.26 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (11374) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (11384) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (11944) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (11944) SENSORES_MQTT:   row5: 1592  493  486  473 | row6:  451  466  459  454 | row7:  401  442  449  446[0m
+[0;32mI (11964) SENSORES_MQTT: Mesa1 → Lux: 229.46 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (11964) SENSORES_MQTT: Mesa2 → Lux: 411.26 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (11964) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (11974) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;31mE (12414) esp-tls: [sock=54] select() timeout[0m
+[0;31mE (12414) transport_base: Failed to open a new connection: 32774[0m
+[0;31mE (12414) mqtt_client: Error transport connect[0m
+[0;33mW (12414) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (12424) mqtt_client: Client force reconnect requested[0m
+[0;32mI (12534) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (12534) SENSORES_MQTT:   row5: 1584 1561  487  474 | row6:  454  470  461  455 | row7:  398  438  451  446[0m
+[0;32mI (12554) SENSORES_MQTT: Mesa1 → Lux: 230.85 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (12554) SENSORES_MQTT: Mesa2 → Lux: 409.92 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (12554) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (12564) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (13134) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (13134) SENSORES_MQTT:   row5: 1590  496  487  475 | row6:  449  465  464  456 | row7:  400  445  452  445[0m
+[0;32mI (13154) SENSORES_MQTT: Mesa1 → Lux: 229.46 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (13154) SENSORES_MQTT: Mesa2 → Lux: 411.26 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (13154) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (13164) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (13724) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (13724) SENSORES_MQTT:   row5: 1597  502  486  474 | row6:  455  468  462  455 | row7:  404  449  454  447[0m
+[0;32mI (13744) SENSORES_MQTT: Mesa1 → Lux: 229.46 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (13744) SENSORES_MQTT: Mesa2 → Lux: 411.26 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (13744) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (13754) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (14314) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (14314) SENSORES_MQTT:   row5: 1588  499  483  474 | row6:  455  463  460  455 | row7:  411  452  454  446[0m
+[0;32mI (14334) SENSORES_MQTT: Mesa1 → Lux: 228.07 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (14334) SENSORES_MQTT: Mesa2 → Lux: 411.26 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (14334) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (14344) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (14904) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (14904) SENSORES_MQTT:   row5: 1590 1582  484  475 | row6:  458  467  465  455 | row7:  413  450  455  447[0m
+[0;32mI (14924) SENSORES_MQTT: Mesa1 → Lux: 229.46 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (14924) SENSORES_MQTT: Mesa2 → Lux: 409.92 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (14924) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (14934) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (15494) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (15494) SENSORES_MQTT:   row5: 1599  496  484  474 | row6:  460  469  464  457 | row7:  413  448  453  445[0m
+[0;32mI (15514) SENSORES_MQTT: Mesa1 → Lux: 228.07 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (15514) SENSORES_MQTT: Mesa2 → Lux: 411.26 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (15514) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (15524) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (16084) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (16084) SENSORES_MQTT:   row5: 1598  500  484  471 | row6:  451  471  459  452 | row7:  403  440  451  444[0m
+[0;32mI (16104) SENSORES_MQTT: Mesa1 → Lux: 228.07 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (16104) SENSORES_MQTT: Mesa2 → Lux: 409.92 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (16104) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (16114) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (16674) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (16674) SENSORES_MQTT:   row5: 1601  495  487  472 | row6:  453  465  460  455 | row7:  398  437  449  444[0m
+[0;32mI (16694) SENSORES_MQTT: Mesa1 → Lux: 228.07 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (16694) SENSORES_MQTT: Mesa2 → Lux: 409.92 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (16694) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (16704) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (17264) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (17264) SENSORES_MQTT:   row5: 1601  492  489  475 | row6:  452  462  461  453 | row7:  398  436  449  445[0m
+[0;32mI (17284) SENSORES_MQTT: Mesa1 → Lux: 229.46 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (17284) SENSORES_MQTT: Mesa2 → Lux: 409.92 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (17284) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (17294) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (17854) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (17854) SENSORES_MQTT:   row5: 1603  498  489  475 | row6: 1618  464  462  456 | row7:  398  442  451  446[0m
+[0;32mI (17874) SENSORES_MQTT: Mesa1 → Lux: 228.07 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (17874) SENSORES_MQTT: Mesa2 → Lux: 409.92 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (17874) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (17884) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (18444) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (18444) SENSORES_MQTT:   row5: 1603 1602  489  476 | row6:  461  464  463  457 | row7:  401  438  453  445[0m
+[0;32mI (18464) SENSORES_MQTT: Mesa1 → Lux: 226.68 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (18464) SENSORES_MQTT: Mesa2 → Lux: 409.92 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (18464) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (18474) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (19034) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (19034) SENSORES_MQTT:   row5: 1599 1575  489  473 | row6:  454  469  462  455 | row7:  398  436  449  444[0m
+[0;32mI (19054) SENSORES_MQTT: Mesa1 → Lux: 230.85 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (19054) SENSORES_MQTT: Mesa2 → Lux: 409.92 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (19054) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (19064) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (19624) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (19624) SENSORES_MQTT:   row5: 1591 1596  490  468 | row6: 1577  470  461  455 | row7:  398  425  450  437[0m
+[0;32mI (19644) SENSORES_MQTT: Mesa1 → Lux: 236.41 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (19644) SENSORES_MQTT: Mesa2 → Lux: 409.92 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (19644) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (19654) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (20214) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (20214) SENSORES_MQTT:   row5: 1590 1596  478  439 | row6: 1575  462  440  432 | row7:  398 1553  429  390[0m
+[0;32mI (20234) SENSORES_MQTT: Mesa1 → Lux: 261.45 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (20234) SENSORES_MQTT: Mesa2 → Lux: 409.92 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (20234) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (20244) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (20804) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (20804) SENSORES_MQTT:   row5: 1597 1598 1599  438 | row6:  642 1599  438  409 | row7: 1549  393  395  382[0m
+[0;32mI (20824) SENSORES_MQTT: Mesa1 → Lux: 282.31 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (20824) SENSORES_MQTT: Mesa2 → Lux: 409.92 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (20824) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (20834) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (21394) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (21394) SENSORES_MQTT:   row5: 1603 1593 1592  434 | row6: 1603 1604  412  411 | row7: 1585  363  381  358[0m
+[0;32mI (21414) SENSORES_MQTT: Mesa1 → Lux: 240.59 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (21414) SENSORES_MQTT: Mesa2 → Lux: 409.92 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (21414) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (21424) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (21984) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (21984) SENSORES_MQTT:   row5: 1603 1599 1586  481 | row6: 1606 1597  453  410 | row7:  365  447  366  413[0m
+[0;32mI (22004) SENSORES_MQTT: Mesa1 → Lux: 294.82 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (22004) SENSORES_MQTT: Mesa2 → Lux: 409.92 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (22004) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (22014) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;31mE (22444) esp-tls: [sock=54] select() timeout[0m
+[0;31mE (22444) transport_base: Failed to open a new connection: 32774[0m
+[0;31mE (22444) mqtt_client: Error transport connect[0m
+[0;33mW (22444) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (22454) mqtt_client: Client force reconnect requested[0m
+[0;32mI (22574) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (22574) SENSORES_MQTT:   row5: 1602 1600 1599 1178 | row6: 1597 1601 1589 1085 | row7: 1614  488  506  535[0m
+[0;32mI (22594) SENSORES_MQTT: Mesa1 → Lux: 283.70 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (22594) SENSORES_MQTT: Mesa2 → Lux: 409.92 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (22594) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (22604) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (23164) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (23164) SENSORES_MQTT:   row5: 1601 1598 1592 1165 | row6: 1603 1604 1591 1016 | row7: 1605  491  487  510[0m
+[0;32mI (23184) SENSORES_MQTT: Mesa1 → Lux: 286.48 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (23184) SENSORES_MQTT: Mesa2 → Lux: 411.26 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (23184) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (23194) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (23754) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (23754) SENSORES_MQTT:   row5: 1600 1605 1594 1191 | row6: 1605 1608 1590  968 | row7: 1598  495  494  545[0m
+[0;32mI (23774) SENSORES_MQTT: Mesa1 → Lux: 286.48 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (23774) SENSORES_MQTT: Mesa2 → Lux: 411.26 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (23774) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (23784) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (24344) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (24344) SENSORES_MQTT:   row5: 1599 1599 1598 1186 | row6: 1603 1601 1591 1033 | row7: 1596  496  496  522[0m
+[0;32mI (24364) SENSORES_MQTT: Mesa1 → Lux: 282.31 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (24364) SENSORES_MQTT: Mesa2 → Lux: 411.26 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (24364) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (24374) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (24934) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (24934) SENSORES_MQTT:   row5: 1605 1606 1596 1169 | row6: 1603 1604 1601 1031 | row7: 1602  497  493  514[0m
+[0;32mI (24954) SENSORES_MQTT: Mesa1 → Lux: 283.70 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (24954) SENSORES_MQTT: Mesa2 → Lux: 411.26 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (24954) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (24964) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (25524) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (25524) SENSORES_MQTT:   row5: 1604 1600 1595  461 | row6: 1601 1602 1589 1092 | row7: 1602  500  495  512[0m
+[0;32mI (25544) SENSORES_MQTT: Mesa1 → Lux: 285.09 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (25544) SENSORES_MQTT: Mesa2 → Lux: 411.26 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (25544) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (25554) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (26114) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (26114) SENSORES_MQTT:   row5: 1592 1603 1593 1213 | row6: 1604 1604 1590 1103 | row7: 1610  500  497  510[0m
+[0;32mI (26134) SENSORES_MQTT: Mesa1 → Lux: 282.31 lx | Pessoa: 1 (1 zonas)[0m
+[0;32mI (26134) SENSORES_MQTT: Mesa2 → Lux: 411.26 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (26134) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (26144) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (26704) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (26704) SENSORES_MQTT:   row5: 1602 1599 1595 1226 | row6: 1609 1607 1593 1030 | row7: 1604  501  496  512[0m
+[0;32mI (26724) SENSORES_MQTT: Mesa1 → Lux: 286.48 lx | Pessoa: 1 (1 zonas)[0m
+[0;32mI (26724) SENSORES_MQTT: Mesa2 → Lux: 411.26 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (26724) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (26734) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (27294) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (27294) SENSORES_MQTT:   row5: 1597 1603 1596 1196 | row6: 1601 1603 1591 1066 | row7: 1603  500  495  513[0m
+[0;32mI (27314) SENSORES_MQTT: Mesa1 → Lux: 282.31 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (27314) SENSORES_MQTT: Mesa2 → Lux: 411.26 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (27314) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (27324) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (27884) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (27884) SENSORES_MQTT:   row5: 1597 1604 1594 1189 | row6: 1602 1610 1591 1072 | row7: 1596  498  492  509[0m
+[0;32mI (27904) SENSORES_MQTT: Mesa1 → Lux: 286.48 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (27904) SENSORES_MQTT: Mesa2 → Lux: 411.26 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (27904) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (27914) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (28474) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (28474) SENSORES_MQTT:   row5: 1598 1602 1596 1198 | row6: 1604 1601 1588 1084 | row7: 1599  500  495  504[0m
+[0;32mI (28494) SENSORES_MQTT: Mesa1 → Lux: 319.85 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (28494) SENSORES_MQTT: Mesa2 → Lux: 411.26 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (28494) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (28504) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (29064) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (29064) SENSORES_MQTT:   row5: 1603 1598 1596 1171 | row6: 1605 1603 1596 1039 | row7: 1600 1601 1590 1560[0m
+[0;32mI (29084) SENSORES_MQTT: Mesa1 → Lux: 287.87 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (29084) SENSORES_MQTT: Mesa2 → Lux: 409.92 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (29084) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (29094) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (29654) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (29654) SENSORES_MQTT:   row5: 1596 1603 1598  380 | row6: 1599 1604 1595 1265 | row7: 1619 1600 1589  409[0m
+[0;32mI (29674) SENSORES_MQTT: Mesa1 → Lux: 239.19 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (29674) SENSORES_MQTT: Mesa2 → Lux: 408.58 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (29674) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (29684) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (30244) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (30244) SENSORES_MQTT:   row5: 1603 1600 1599 1589 | row6: 1605 1603 1600 1588 | row7: 1606 1598 1590  408[0m
+[0;32mI (30264) SENSORES_MQTT: Mesa1 → Lux: 241.98 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (30264) SENSORES_MQTT: Mesa2 → Lux: 408.58 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (30264) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (30274) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (30834) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (30834) SENSORES_MQTT:   row5: 1606 1603 1602 1589 | row6: 1605 1604 1599 1596 | row7: 1611 1601 1597  804[0m
+[0;32mI (30854) SENSORES_MQTT: Mesa1 → Lux: 241.98 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (30854) SENSORES_MQTT: Mesa2 → Lux: 407.23 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (30854) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (30864) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (31424) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (31424) SENSORES_MQTT:   row5: 1605 1599  418 1591 | row6: 1607 1607 1601 1581 | row7: 1611 1600 1587  670[0m
+[0;32mI (31444) SENSORES_MQTT: Mesa1 → Lux: 260.05 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (31444) SENSORES_MQTT: Mesa2 → Lux: 408.58 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (31444) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (31454) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (32014) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (32014) SENSORES_MQTT:   row5: 1599 1602 1598 1590 | row6: 1602 1605 1599  920 | row7: 1614  451 1600  755[0m
+[0;32mI (32034) SENSORES_MQTT: Mesa1 → Lux: 255.88 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (32034) SENSORES_MQTT: Mesa2 → Lux: 408.58 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (32034) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (32044) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;31mE (32474) esp-tls: [sock=54] select() timeout[0m
+[0;31mE (32474) transport_base: Failed to open a new connection: 32774[0m
+[0;31mE (32474) mqtt_client: Error transport connect[0m
+[0;33mW (32474) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (32484) mqtt_client: Client force reconnect requested[0m
+[0;32mI (32604) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (32604) SENSORES_MQTT:   row5: 1600 1598 1601  447 | row6: 1605 1606 1600  895 | row7: 1619 1604 1601  793[0m
+[0;32mI (32624) SENSORES_MQTT: Mesa1 → Lux: 273.96 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (32624) SENSORES_MQTT: Mesa2 → Lux: 408.58 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (32624) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (32634) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (33194) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (33194) SENSORES_MQTT:   row5: 1605 1605 1601  448 | row6: 1606 1603 1599  941 | row7: 1612 1601 1603  811[0m
+[0;32mI (33214) SENSORES_MQTT: Mesa1 → Lux: 261.45 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (33214) SENSORES_MQTT: Mesa2 → Lux: 408.58 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (33214) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (33224) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (33784) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (33784) SENSORES_MQTT:   row5: 1603 1603 1602 1588 | row6: 1602  470 1588  965 | row7: 1604 1602 1598  748[0m
+[0;32mI (33804) SENSORES_MQTT: Mesa1 → Lux: 265.62 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (33804) SENSORES_MQTT: Mesa2 → Lux: 408.58 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (33804) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (33814) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (34374) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (34374) SENSORES_MQTT:   row5: 1602 1599 1600  481 | row6: 1606 1602 1594  773 | row7: 1608  440 1592  704[0m
+[0;32mI (34394) SENSORES_MQTT: Mesa1 → Lux: 262.84 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (34394) SENSORES_MQTT: Mesa2 → Lux: 408.58 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (34394) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (34404) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (34964) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (34964) SENSORES_MQTT:   row5: 1600 1604 1600 1596 | row6: 1608 1605 1596 1592 | row7: 1610 1600 1599  712[0m
+[0;32mI (34984) SENSORES_MQTT: Mesa1 → Lux: 268.40 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (34984) SENSORES_MQTT: Mesa2 → Lux: 408.58 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (34984) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (34994) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (35554) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (35554) SENSORES_MQTT:   row5: 1601 1600 1600 1590 | row6: 1599 1604 1597 1583 | row7: 1616 1597 1599  691[0m
+[0;32mI (35574) SENSORES_MQTT: Mesa1 → Lux: 254.49 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (35574) SENSORES_MQTT: Mesa2 → Lux: 407.23 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (35574) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (35584) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (36144) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (36144) SENSORES_MQTT:   row5: 1603 1601 1600 1592 | row6: 1603 1607 1594  788 | row7: 1615 1604 1594  747[0m
+[0;32mI (36164) SENSORES_MQTT: Mesa1 → Lux: 247.54 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (36164) SENSORES_MQTT: Mesa2 → Lux: 407.23 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (36164) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (36174) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (36734) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (36734) SENSORES_MQTT:   row5: 1601 1592 1600  580 | row6: 1606 1579 1597  834 | row7: 1606 1603 1582  436[0m
+[0;32mI (36754) SENSORES_MQTT: Mesa1 → Lux: 214.16 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (36754) SENSORES_MQTT: Mesa2 → Lux: 411.26 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (36754) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (36764) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (37324) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (37324) SENSORES_MQTT:   row5: 1599  535  497  530 | row6: 1604  137  412  400 | row7: 1614  349  393  339[0m
+[0;32mI (37344) SENSORES_MQTT: Mesa1 → Lux: 182.18 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (37344) SENSORES_MQTT: Mesa2 → Lux: 413.95 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (37344) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (37354) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (37914) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (37914) SENSORES_MQTT:   row5:  572  370  516  359 | row6:  327  350  346  345 | row7:  332  274  347  273[0m
+[0;32mI (37934) SENSORES_MQTT: Mesa1 → Lux: 176.61 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (37934) SENSORES_MQTT: Mesa2 → Lux: 413.95 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (37934) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (37944) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (38504) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (38504) SENSORES_MQTT:   row5:  359  372  371  364 | row6:  327  340  347  332 | row7:  301  311  241  302[0m
+[0;32mI (38524) SENSORES_MQTT: Mesa1 → Lux: 178.01 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (38524) SENSORES_MQTT: Mesa2 → Lux: 413.95 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (38524) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (38534) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (39094) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (39094) SENSORES_MQTT:   row5:  367  375  377  366 | row6:  327  341  346  337 | row7:  303  314  322  310[0m
+[0;32mI (39114) SENSORES_MQTT: Mesa1 → Lux: 175.22 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (39114) SENSORES_MQTT: Mesa2 → Lux: 413.95 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (39114) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (39124) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (39684) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (39684) SENSORES_MQTT:   row5:  367  365  374  353 | row6:  326  340  343  332 | row7:  306  310  322  303[0m
+[0;32mI (39704) SENSORES_MQTT: Mesa1 → Lux: 172.44 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (39704) SENSORES_MQTT: Mesa2 → Lux: 413.95 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (39704) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (39714) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (40274) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (40274) SENSORES_MQTT:   row5:  355  361  363  349 | row6:  323  333  340  327 | row7:  299  306  301  300[0m
+[0;32mI (40294) SENSORES_MQTT: Mesa1 → Lux: 169.66 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (40294) SENSORES_MQTT: Mesa2 → Lux: 415.30 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (40294) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (40304) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (40864) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (40864) SENSORES_MQTT:   row5:  352  362  361  356 | row6:  323  331  340  328 | row7:  299  309  299  306[0m
+[0;32mI (40884) SENSORES_MQTT: Mesa1 → Lux: 175.22 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (40884) SENSORES_MQTT: Mesa2 → Lux: 413.95 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (40884) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (40894) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (41454) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (41454) SENSORES_MQTT:   row5:  364  493  373  451 | row6:  347  343  359  344 | row7:  304  339  325  335[0m
+[0;32mI (41474) SENSORES_MQTT: Mesa1 → Lux: 176.61 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (41474) SENSORES_MQTT: Mesa2 → Lux: 413.95 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (41474) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (41484) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (42044) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (42044) SENSORES_MQTT:   row5: 1621  559  458  355 | row6: 1624  359  331  350 | row7:  322  303  333  283[0m
+[0;32mI (42064) SENSORES_MQTT: Mesa1 → Lux: 182.18 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (42064) SENSORES_MQTT: Mesa2 → Lux: 413.95 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (42064) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (42074) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;31mE (42504) esp-tls: [sock=54] select() timeout[0m
+[0;31mE (42504) transport_base: Failed to open a new connection: 32774[0m
+[0;31mE (42504) mqtt_client: Error transport connect[0m
+[0;33mW (42504) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (42514) mqtt_client: Client force reconnect requested[0m
+[0;32mI (42634) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (42634) SENSORES_MQTT:   row5: 1609  678  381  293 | row6: 1612 1616  364  298 | row7:  130 1574  282   66[0m
+[0;32mI (42654) SENSORES_MQTT: Mesa1 → Lux: 212.77 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (42654) SENSORES_MQTT: Mesa2 → Lux: 413.95 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (42654) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (42664) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (43224) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (43224) SENSORES_MQTT:   row5: 1609   47  372   30 | row6:   69  472   38   38 | row7:   81   66   65   52[0m
+[0;32mI (43244) SENSORES_MQTT: Mesa1 → Lux: 209.99 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (43244) SENSORES_MQTT: Mesa2 → Lux: 413.95 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (43244) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (43254) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (43814) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (43814) SENSORES_MQTT:   row5: 1614   38    0   30 | row6:   62 1457   38   38 | row7:   75   40 1273   30[0m
+[0;32mI (43834) SENSORES_MQTT: Mesa1 → Lux: 214.16 lx | Pessoa: 1 (1 zonas)[0m
+[0;32mI (43834) SENSORES_MQTT: Mesa2 → Lux: 413.95 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (43834) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (43844) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (44404) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (44404) SENSORES_MQTT:   row5:   53   37   34   27 | row6: 1310   56   36   37 | row7: 1036   35   39   28[0m
+[0;32mI (44424) SENSORES_MQTT: Mesa1 → Lux: 214.16 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (44424) SENSORES_MQTT: Mesa2 → Lux: 413.95 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (44424) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (44434) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (44994) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (44994) SENSORES_MQTT:   row5: 1602  692  564  192 | row6: 1596   80  452  312 | row7:  176 1613  444  277[0m
+[0;32mI (45014) SENSORES_MQTT: Mesa1 → Lux: 209.99 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (45014) SENSORES_MQTT: Mesa2 → Lux: 412.61 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (45014) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (45024) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (45584) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (45584) SENSORES_MQTT:   row5: 1605  712  585  438 | row6:   18  641  599  345 | row7: 1614 1600   94  316[0m
+[0;32mI (45604) SENSORES_MQTT: Mesa1 → Lux: 222.51 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (45604) SENSORES_MQTT: Mesa2 → Lux: 412.61 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (45604) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (45614) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (46174) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (46174) SENSORES_MQTT:   row5:   55  448  641  540 | row6: 1615  122  708  477 | row7:   91 1609  557  584[0m
+[0;32mI (46194) SENSORES_MQTT: Mesa1 → Lux: 237.80 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (46194) SENSORES_MQTT: Mesa2 → Lux: 407.23 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (46194) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (46204) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (46764) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (46764) SENSORES_MQTT:   row5: 1604 1606  440  549 | row6: 1613 1608  950  724 | row7: 1605 1605  734  310[0m
+[0;32mI (46784) SENSORES_MQTT: Mesa1 → Lux: 239.19 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (46784) SENSORES_MQTT: Mesa2 → Lux: 408.58 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (46784) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (46794) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (47354) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (47354) SENSORES_MQTT:   row5: 1603 1598  671  661 | row6: 1605 1603  454  399 | row7: 1615  469  851  461[0m
+[0;32mI (47374) SENSORES_MQTT: Mesa1 → Lux: 178.01 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (47374) SENSORES_MQTT: Mesa2 → Lux: 409.92 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (47374) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (47384) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (47944) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (47944) SENSORES_MQTT:   row5: 1607  712  597  729 | row6:  621  571  607  577 | row7:  514  634  504  627[0m
+[0;32mI (47964) SENSORES_MQTT: Mesa1 → Lux: 214.16 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (47964) SENSORES_MQTT: Mesa2 → Lux: 415.30 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (47964) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (47974) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (48534) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (48534) SENSORES_MQTT:   row5:  908  862  893  887 | row6:  833  837  846  865 | row7:  874 1609  908 1019[0m
+[0;32mI (48554) SENSORES_MQTT: Mesa1 → Lux: 102.91 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (48554) SENSORES_MQTT: Mesa2 → Lux: 415.30 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (48554) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (48564) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (49124) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (49124) SENSORES_MQTT:   row5:  862  880  874  971 | row6:  846  850  920  936 | row7:  865 1527 1604 1098[0m
+[0;32mI (49144) SENSORES_MQTT: Mesa1 → Lux: 226.68 lx | Pessoa: 1 (1 zonas)[0m
+[0;32mI (49144) SENSORES_MQTT: Mesa2 → Lux: 415.30 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (49144) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (49154) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (49714) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (49714) SENSORES_MQTT:   row5:  896  966  952 1296 | row6:  890  882  930 1202 | row7:  868 1605 1570 1174[0m
+[0;32mI (49734) SENSORES_MQTT: Mesa1 → Lux: 418.59 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (49734) SENSORES_MQTT: Mesa2 → Lux: 415.30 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (49734) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (49744) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (50304) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (50304) SENSORES_MQTT:   row5:  982 1063 1039 1349 | row6:  987  988  399 1233 | row7: 1631 1521 1490 1250[0m
+[0;32mI (50324) SENSORES_MQTT: Mesa1 → Lux: 470.05 lx | Pessoa: 1 (5 zonas)[0m
+[0;32mI (50324) SENSORES_MQTT: Mesa2 → Lux: 416.64 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (50324) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (50334) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (50894) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (50894) SENSORES_MQTT:   row5: 1044 1102 1209 1380 | row6:  991 1009 1101 1327 | row7: 1630  390 1304 1430[0m
+[0;32mI (50914) SENSORES_MQTT: Mesa1 → Lux: 465.87 lx | Pessoa: 1 (5 zonas)[0m
+[0;32mI (50914) SENSORES_MQTT: Mesa2 → Lux: 415.30 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (50914) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (50924) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (51484) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (51484) SENSORES_MQTT:   row5: 1609 1606 1345  414 | row6: 1611 1613 1213 1167 | row7: 1631 1611  997 1012[0m
+[0;32mI (51504) SENSORES_MQTT: Mesa1 → Lux: 511.77 lx | Pessoa: 1 (1 zonas)[0m
+[0;32mI (51504) SENSORES_MQTT: Mesa2 → Lux: 415.30 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (51504) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (51514) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (52074) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (52074) SENSORES_MQTT:   row5: 1612 1605 1599 1591 | row6: 1613 1124 1128 1215 | row7: 1635  420 1001 1014[0m
+[0;32mI (52094) SENSORES_MQTT: Mesa1 → Lux: 497.86 lx | Pessoa: 1 (1 zonas)[0m
+[0;32mI (52094) SENSORES_MQTT: Mesa2 → Lux: 416.64 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (52094) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (52104) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;31mE (52534) esp-tls: [sock=54] select() timeout[0m
+[0;31mE (52534) transport_base: Failed to open a new connection: 32774[0m
+[0;31mE (52534) mqtt_client: Error transport connect[0m
+[0;33mW (52534) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (52544) mqtt_client: Client force reconnect requested[0m
+[0;32mI (52664) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (52664) SENSORES_MQTT:   row5: 1608 1605 1606 1598 | row6: 1609 1096 1124 1119 | row7: 1614 1613  970 1035[0m
+[0;32mI (52684) SENSORES_MQTT: Mesa1 → Lux: 514.55 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (52684) SENSORES_MQTT: Mesa2 → Lux: 416.64 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (52684) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (52694) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (53254) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (53254) SENSORES_MQTT:   row5: 1605 1602 1598 1591 | row6: 1615 1612 1402 1592 | row7: 1638 1617 1020 1411[0m
+[0;32mI (53274) SENSORES_MQTT: Mesa1 → Lux: 524.28 lx | Pessoa: 1 (1 zonas)[0m
+[0;32mI (53274) SENSORES_MQTT: Mesa2 → Lux: 417.98 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (53274) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (53284) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (53844) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (53844) SENSORES_MQTT:   row5: 1607 1611 1597 1593 | row6: 1611 1609  387 1604 | row7: 1618 1610 1242 1596[0m
+[0;32mI (53864) SENSORES_MQTT: Mesa1 → Lux: 518.72 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (53864) SENSORES_MQTT: Mesa2 → Lux: 417.98 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (53864) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (53874) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (54434) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (54434) SENSORES_MQTT:   row5: 1597 1596 1601 1592 | row6: 1613 1608 1518 1597 | row7: 1630 1611 1344 1592[0m
+[0;32mI (54454) SENSORES_MQTT: Mesa1 → Lux: 520.11 lx | Pessoa: 1 (1 zonas)[0m
+[0;32mI (54454) SENSORES_MQTT: Mesa2 → Lux: 417.98 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (54454) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (54464) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (55024) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (55024) SENSORES_MQTT:   row5: 1604 1599 1596 1594 | row6: 1610 1600 1590 1599 | row7: 1620 1601 1578 1592[0m
+[0;32mI (55044) SENSORES_MQTT: Mesa1 → Lux: 524.28 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (55044) SENSORES_MQTT: Mesa2 → Lux: 419.33 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (55044) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (55054) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (55614) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (55614) SENSORES_MQTT:   row5: 1603 1602 1600 1595 | row6: 1611 1611 1600 1594 | row7: 1602 1613 1570 1591[0m
+[0;32mI (55634) SENSORES_MQTT: Mesa1 → Lux: 532.63 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (55634) SENSORES_MQTT: Mesa2 → Lux: 420.67 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (55634) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (55644) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (56204) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (56204) SENSORES_MQTT:   row5: 1612 1604 1604 1596 | row6: 1611 1605 1604 1598 | row7: 1641 1619 1602 1591[0m
+[0;32mI (56224) SENSORES_MQTT: Mesa1 → Lux: 534.02 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (56224) SENSORES_MQTT: Mesa2 → Lux: 420.67 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (56224) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (56234) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (56794) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (56794) SENSORES_MQTT:   row5: 1607 1606 1602 1591 | row6: 1611 1607 1603 1601 | row7: 1630 1605 1601 1594[0m
+[0;32mI (56814) SENSORES_MQTT: Mesa1 → Lux: 532.63 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (56814) SENSORES_MQTT: Mesa2 → Lux: 420.67 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (56814) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (56824) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (57384) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (57384) SENSORES_MQTT:   row5: 1607 1604 1597 1596 | row6: 1614 1606 1606 1598 | row7: 1618 1605 1587 1592[0m
+[0;32mI (57404) SENSORES_MQTT: Mesa1 → Lux: 534.02 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (57404) SENSORES_MQTT: Mesa2 → Lux: 420.67 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (57404) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (57414) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (57974) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (57974) SENSORES_MQTT:   row5: 1605 1600 1601 1596 | row6: 1613 1611 1605 1596 | row7: 1624 1598 1601 1599[0m
+[0;32mI (57994) SENSORES_MQTT: Mesa1 → Lux: 534.02 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (57994) SENSORES_MQTT: Mesa2 → Lux: 419.33 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (57994) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (58004) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (58564) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (58564) SENSORES_MQTT:   row5: 1605 1601 1596 1594 | row6: 1618 1605 1610 1598 | row7: 1623 1610 1593 1599[0m
+[0;32mI (58584) SENSORES_MQTT: Mesa1 → Lux: 534.02 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (58584) SENSORES_MQTT: Mesa2 → Lux: 419.33 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (58584) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (58594) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (59154) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (59154) SENSORES_MQTT:   row5: 1606 1601 1603 1590 | row6: 1612 1605 1606 1596 | row7: 1619 1614 1599 1585[0m
+[0;32mI (59174) SENSORES_MQTT: Mesa1 → Lux: 531.23 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (59174) SENSORES_MQTT: Mesa2 → Lux: 419.33 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (59174) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (59184) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (59744) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (59744) SENSORES_MQTT:   row5: 1607 1603 1601 1596 | row6: 1469 1603 1437 1593 | row7: 1609 1604 1589 1550[0m
+[0;32mI (59764) SENSORES_MQTT: Mesa1 → Lux: 531.23 lx | Pessoa: 1 (3 zonas)[0m
+[0;32mI (59764) SENSORES_MQTT: Mesa2 → Lux: 419.33 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (59764) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (59774) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (60334) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (60334) SENSORES_MQTT:   row5: 1600 1598 1600 1593 | row6: 1585 1604 1386 1589 | row7: 1583 1602 1600 1549[0m
+[0;32mI (60354) SENSORES_MQTT: Mesa1 → Lux: 532.63 lx | Pessoa: 1 (2 zonas)[0m
+[0;32mI (60354) SENSORES_MQTT: Mesa2 → Lux: 417.98 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (60354) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (60364) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (60924) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (60924) SENSORES_MQTT:   row5: 1611 1604 1600 1595 | row6: 1608 1583 1589 1581 | row7: 1599 1594 1562 1555[0m
+[0;32mI (60944) SENSORES_MQTT: Mesa1 → Lux: 532.63 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (60944) SENSORES_MQTT: Mesa2 → Lux: 419.33 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (60944) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (60954) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (61514) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (61514) SENSORES_MQTT:   row5: 1603 1601 1602 1595 | row6: 1611 1601 1596 1592 | row7: 1601 1590 1441 1582[0m
+[0;32mI (61534) SENSORES_MQTT: Mesa1 → Lux: 532.63 lx | Pessoa: 1 (1 zonas)[0m
+[0;32mI (61534) SENSORES_MQTT: Mesa2 → Lux: 417.98 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (61534) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (61544) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (62104) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (62104) SENSORES_MQTT:   row5: 1610 1603 1600 1591 | row6: 1610 1600 1606 1598 | row7: 1586  390 1552 1587[0m
+[0;32mI (62124) SENSORES_MQTT: Mesa1 → Lux: 528.45 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (62124) SENSORES_MQTT: Mesa2 → Lux: 417.98 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (62124) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (62134) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;31mE (62564) esp-tls: [sock=54] select() timeout[0m
+[0;31mE (62564) transport_base: Failed to open a new connection: 32774[0m
+[0;31mE (62564) mqtt_client: Error transport connect[0m
+[0;33mW (62564) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (62574) mqtt_client: Client force reconnect requested[0m
+[0;32mI (62694) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (62694) SENSORES_MQTT:   row5: 1609 1602 1601 1595 | row6: 1611 1603 1606 1598 | row7: 1396  398 1504 1589[0m
+[0;32mI (62714) SENSORES_MQTT: Mesa1 → Lux: 529.84 lx | Pessoa: 1 (2 zonas)[0m
+[0;32mI (62714) SENSORES_MQTT: Mesa2 → Lux: 417.98 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (62714) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (62724) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (63284) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (63284) SENSORES_MQTT:   row5: 1601 1609 1603 1590 | row6: 1610 1602 1603 1597 | row7: 1590 1576 1510 1587[0m
+[0;32mI (63304) SENSORES_MQTT: Mesa1 → Lux: 529.84 lx | Pessoa: 1 (1 zonas)[0m
+[0;32mI (63304) SENSORES_MQTT: Mesa2 → Lux: 417.98 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (63304) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (63314) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (63874) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (63874) SENSORES_MQTT:   row5: 1603 1604 1602 1592 | row6: 1614 1603 1604 1602 | row7: 1582  355 1537 1590[0m
+[0;32mI (63894) SENSORES_MQTT: Mesa1 → Lux: 529.84 lx | Pessoa: 1 (1 zonas)[0m
+[0;32mI (63894) SENSORES_MQTT: Mesa2 → Lux: 419.33 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (63894) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (63904) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (64464) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (64464) SENSORES_MQTT:   row5: 1604 1606 1599 1595 | row6: 1611 1609 1602 1596 | row7: 1594 1586 1557 1587[0m
+[0;32mI (64484) SENSORES_MQTT: Mesa1 → Lux: 532.63 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (64484) SENSORES_MQTT: Mesa2 → Lux: 419.33 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (64484) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (64494) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (65054) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (65054) SENSORES_MQTT:   row5: 1609 1602 1600 1591 | row6: 1610 1606 1601 1595 | row7: 1595 1620 1601 1581[0m
+[0;32mI (65074) SENSORES_MQTT: Mesa1 → Lux: 529.84 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (65074) SENSORES_MQTT: Mesa2 → Lux: 420.67 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (65074) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (65084) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (65644) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (65644) SENSORES_MQTT:   row5: 1615 1601 1602 1596 | row6: 1614 1609 1598 1602 | row7: 1629 1624 1576 1595[0m
+[0;32mI (65664) SENSORES_MQTT: Mesa1 → Lux: 534.02 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (65664) SENSORES_MQTT: Mesa2 → Lux: 420.67 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (65664) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (65674) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (66234) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (66234) SENSORES_MQTT:   row5: 1609 1603 1602 1594 | row6: 1612 1605 1607 1596 | row7: 1629 1616 1608 1592[0m
+[0;32mI (66254) SENSORES_MQTT: Mesa1 → Lux: 534.02 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (66254) SENSORES_MQTT: Mesa2 → Lux: 420.67 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (66254) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (66264) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (66824) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (66824) SENSORES_MQTT:   row5: 1605 1601 1601 1591 | row6: 1613 1614 1604 1596 | row7: 1633 1622 1601 1590[0m
+[0;32mI (66844) SENSORES_MQTT: Mesa1 → Lux: 525.67 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (66844) SENSORES_MQTT: Mesa2 → Lux: 419.33 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (66844) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (66854) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (67414) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (67414) SENSORES_MQTT:   row5: 1604 1606 1605 1594 | row6: 1613 1609 1609 1592 | row7: 1638 1612 1619 1592[0m
+[0;32mI (67434) SENSORES_MQTT: Mesa1 → Lux: 528.45 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (67434) SENSORES_MQTT: Mesa2 → Lux: 420.67 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (67434) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (67444) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (68004) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (68004) SENSORES_MQTT:   row5: 1600 1604 1605 1594 | row6: 1611 1609 1602 1598 | row7: 1626 1619 1611 1598[0m
+[0;32mI (68024) SENSORES_MQTT: Mesa1 → Lux: 528.45 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (68024) SENSORES_MQTT: Mesa2 → Lux: 419.33 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (68024) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (68034) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (68594) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (68594) SENSORES_MQTT:   row5: 1610 1605 1597 1595 | row6: 1611 1610 1610 1599 | row7: 1622 1619 1602 1597[0m
+[0;32mI (68614) SENSORES_MQTT: Mesa1 → Lux: 532.63 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (68614) SENSORES_MQTT: Mesa2 → Lux: 419.33 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (68614) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (68624) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (69184) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (69184) SENSORES_MQTT:   row5: 1606 1603 1599 1590 | row6: 1611 1612 1606 1598 | row7: 1617 1618 1609 1594[0m
+[0;32mI (69204) SENSORES_MQTT: Mesa1 → Lux: 534.02 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (69204) SENSORES_MQTT: Mesa2 → Lux: 419.33 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (69204) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (69214) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (69774) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (69774) SENSORES_MQTT:   row5: 1608 1606 1599 1595 | row6: 1614 1609 1602 1594 | row7: 1616 1608 1607 1580[0m
+[0;32mI (69794) SENSORES_MQTT: Mesa1 → Lux: 528.45 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (69794) SENSORES_MQTT: Mesa2 → Lux: 419.33 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (69794) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (69804) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (70364) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (70364) SENSORES_MQTT:   row5: 1605 1600 1597 1594 | row6: 1613 1606 1595 1600 | row7: 1619 1576 1563 1595[0m
+[0;32mI (70384) SENSORES_MQTT: Mesa1 → Lux: 529.84 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (70384) SENSORES_MQTT: Mesa2 → Lux: 419.33 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (70384) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (70394) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (70954) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (70954) SENSORES_MQTT:   row5: 1606 1603 1602 1593 | row6: 1610 1611 1603 1599 | row7: 1627 1618 1602 1592[0m
+[0;32mI (70974) SENSORES_MQTT: Mesa1 → Lux: 534.02 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (70974) SENSORES_MQTT: Mesa2 → Lux: 420.67 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (70974) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (70984) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (71544) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (71544) SENSORES_MQTT:   row5: 1608 1603 1597 1593 | row6: 1602 1605 1605 1599 | row7: 1636 1586 1590 1592[0m
+[0;32mI (71564) SENSORES_MQTT: Mesa1 → Lux: 527.06 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (71564) SENSORES_MQTT: Mesa2 → Lux: 419.33 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (71564) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (71574) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (72134) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (72134) SENSORES_MQTT:   row5: 1606 1602 1595 1595 | row6: 1612 1603 1603 1596 | row7: 1604 1610 1607 1585[0m
+[0;32mI (72154) SENSORES_MQTT: Mesa1 → Lux: 527.06 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (72154) SENSORES_MQTT: Mesa2 → Lux: 419.33 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (72154) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (72164) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;31mE (72594) esp-tls: [sock=54] select() timeout[0m
+[0;31mE (72594) transport_base: Failed to open a new connection: 32774[0m
+[0;31mE (72594) mqtt_client: Error transport connect[0m
+[0;33mW (72594) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (72604) mqtt_client: Client force reconnect requested[0m
+[0;32mI (72724) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (72724) SENSORES_MQTT:   row5: 1602 1607 1601 1590 | row6: 1617 1615 1603 1596 | row7: 1577 1624 1594 1593[0m
+[0;32mI (72744) SENSORES_MQTT: Mesa1 → Lux: 532.63 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (72744) SENSORES_MQTT: Mesa2 → Lux: 419.33 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (72744) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (72754) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (73314) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (73314) SENSORES_MQTT:   row5: 1610 1600 1596 1591 | row6: 1600 1606 1600 1595 | row7: 1563 1581 1598 1590[0m
+[0;32mI (73334) SENSORES_MQTT: Mesa1 → Lux: 534.02 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (73334) SENSORES_MQTT: Mesa2 → Lux: 419.33 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (73334) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (73344) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (73904) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (73904) SENSORES_MQTT:   row5: 1604  562 1595 1592 | row6: 1606 1600 1606 1592 | row7: 1617 1561 1596 1589[0m
+[0;32mI (73924) SENSORES_MQTT: Mesa1 → Lux: 532.63 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (73924) SENSORES_MQTT: Mesa2 → Lux: 417.98 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (73924) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (73934) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (74494) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (74494) SENSORES_MQTT:   row5: 1605 1603 1597 1592 | row6: 1572 1612 1601 1593 | row7: 1439 1617 1598 1596[0m
+[0;32mI (74514) SENSORES_MQTT: Mesa1 → Lux: 532.63 lx | Pessoa: 1 (1 zonas)[0m
+[0;32mI (74514) SENSORES_MQTT: Mesa2 → Lux: 417.98 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (74514) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (74524) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (75084) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (75084) SENSORES_MQTT:   row5: 1591 1604 1602 1595 | row6: 1604 1598 1599 1600 | row7: 1482 1592 1600 1597[0m
+[0;32mI (75104) SENSORES_MQTT: Mesa1 → Lux: 532.63 lx | Pessoa: 1 (1 zonas)[0m
+[0;32mI (75104) SENSORES_MQTT: Mesa2 → Lux: 417.98 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (75104) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (75114) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (75674) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (75674) SENSORES_MQTT:   row5: 1605 1598 1604 1589 | row6: 1605 1585 1602 1599 | row7: 1463 1587 1604 1593[0m
+[0;32mI (75694) SENSORES_MQTT: Mesa1 → Lux: 532.63 lx | Pessoa: 1 (1 zonas)[0m
+[0;32mI (75694) SENSORES_MQTT: Mesa2 → Lux: 417.98 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (75694) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (75704) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (76264) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (76264) SENSORES_MQTT:   row5: 1605 1606 1597 1595 | row6: 1601 1593 1605 1593 | row7: 1533 1579 1598 1594[0m
+[0;32mI (76284) SENSORES_MQTT: Mesa1 → Lux: 532.63 lx | Pessoa: 1 (1 zonas)[0m
+[0;32mI (76284) SENSORES_MQTT: Mesa2 → Lux: 417.98 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (76284) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (76294) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (76854) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (76854) SENSORES_MQTT:   row5: 1604 1606 1601 1594 | row6: 1603 1601 1602 1594 | row7: 1586 1581 1603 1592[0m
+[0;32mI (76874) SENSORES_MQTT: Mesa1 → Lux: 534.02 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (76874) SENSORES_MQTT: Mesa2 → Lux: 419.33 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (76874) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (76884) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (77444) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (77444) SENSORES_MQTT:   row5: 1599 1598 1603 1591 | row6: 1606 1603 1606 1598 | row7: 1622 1591 1596 1594[0m
+[0;32mI (77464) SENSORES_MQTT: Mesa1 → Lux: 527.06 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (77464) SENSORES_MQTT: Mesa2 → Lux: 419.33 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (77464) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (77474) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (78034) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (78034) SENSORES_MQTT:   row5: 1606 1601 1599 1592 | row6: 1600 1600 1601 1594 | row7: 1617 1597 1603 1600[0m
+[0;32mI (78054) SENSORES_MQTT: Mesa1 → Lux: 525.67 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (78054) SENSORES_MQTT: Mesa2 → Lux: 417.98 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (78054) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (78064) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (78624) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (78624) SENSORES_MQTT:   row5: 1601 1605 1597 1589 | row6: 1601 1610 1603 1597 | row7: 1599 1599 1607 1592[0m
+[0;32mI (78644) SENSORES_MQTT: Mesa1 → Lux: 531.23 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (78644) SENSORES_MQTT: Mesa2 → Lux: 419.33 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (78644) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (78654) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (79214) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (79214) SENSORES_MQTT:   row5: 1604 1609 1596 1594 | row6: 1596 1606 1602 1598 | row7: 1582 1607 1604 1593[0m
+[0;32mI (79234) SENSORES_MQTT: Mesa1 → Lux: 535.41 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (79234) SENSORES_MQTT: Mesa2 → Lux: 419.33 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (79234) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (79244) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (79804) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (79804) SENSORES_MQTT:   row5: 1602 1599 1599 1595 | row6: 1609 1611 1602 1588 | row7: 1621 1610 1604 1590[0m
+[0;32mI (79824) SENSORES_MQTT: Mesa1 → Lux: 535.41 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (79824) SENSORES_MQTT: Mesa2 → Lux: 419.33 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (79824) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (79834) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (80394) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (80394) SENSORES_MQTT:   row5: 1605 1607 1599 1598 | row6: 1613 1612 1606 1600 | row7: 1609 1605 1604 1595[0m
+[0;32mI (80414) SENSORES_MQTT: Mesa1 → Lux: 528.45 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (80414) SENSORES_MQTT: Mesa2 → Lux: 419.33 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (80414) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (80424) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (80984) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (80984) SENSORES_MQTT:   row5: 1603 1603 1598 1594 | row6: 1610 1611 1605 1596 | row7: 1605 1609 1591 1592[0m
+[0;32mI (81004) SENSORES_MQTT: Mesa1 → Lux: 527.06 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (81004) SENSORES_MQTT: Mesa2 → Lux: 419.33 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (81004) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (81014) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (81574) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (81574) SENSORES_MQTT:   row5: 1601 1602 1600 1594 | row6: 1616 1602 1603 1600 | row7: 1628 1612 1596 1598[0m
+[0;32mI (81594) SENSORES_MQTT: Mesa1 → Lux: 531.23 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (81594) SENSORES_MQTT: Mesa2 → Lux: 419.33 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (81594) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (81604) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (82164) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (82164) SENSORES_MQTT:   row5: 1612 1601 1599 1590 | row6: 1614 1610 1608 1592 | row7: 1608 1612 1600 1598[0m
+[0;32mI (82184) SENSORES_MQTT: Mesa1 → Lux: 527.06 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (82184) SENSORES_MQTT: Mesa2 → Lux: 419.33 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (82184) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (82194) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;31mE (82624) esp-tls: [sock=54] select() timeout[0m
+[0;31mE (82624) transport_base: Failed to open a new connection: 32774[0m
+[0;31mE (82624) mqtt_client: Error transport connect[0m
+[0;33mW (82624) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (82634) mqtt_client: Client force reconnect requested[0m
+[0;32mI (82754) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (82754) SENSORES_MQTT:   row5: 1604 1606 1598 1593 | row6: 1614 1610 1606 1598 | row7: 1618 1603 1603 1594[0m
+[0;32mI (82774) SENSORES_MQTT: Mesa1 → Lux: 528.45 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (82774) SENSORES_MQTT: Mesa2 → Lux: 417.98 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (82774) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (82784) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (83344) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (83344) SENSORES_MQTT:   row5: 1605 1608 1601 1595 | row6: 1618 1614 1606 1595 | row7: 1624 1607 1605 1590[0m
+[0;32mI (83364) SENSORES_MQTT: Mesa1 → Lux: 531.23 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (83364) SENSORES_MQTT: Mesa2 → Lux: 417.98 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (83364) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (83374) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (83934) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (83934) SENSORES_MQTT:   row5: 1601 1600 1603 1595 | row6: 1616 1608 1605 1598 | row7: 1615 1620 1612 1596[0m
+[0;32mI (83954) SENSORES_MQTT: Mesa1 → Lux: 532.63 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (83954) SENSORES_MQTT: Mesa2 → Lux: 417.98 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (83954) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (83964) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (84524) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (84524) SENSORES_MQTT:   row5: 1604 1603 1599 1592 | row6: 1617 1606 1607 1598 | row7: 1609 1616 1606 1599[0m
+[0;32mI (84544) SENSORES_MQTT: Mesa1 → Lux: 532.63 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (84544) SENSORES_MQTT: Mesa2 → Lux: 417.98 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (84544) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (84554) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (85114) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (85114) SENSORES_MQTT:   row5: 1598 1597 1596 1592 | row6: 1610 1607 1604 1599 | row7: 1603 1616 1617 1594[0m
+[0;32mI (85134) SENSORES_MQTT: Mesa1 → Lux: 529.84 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (85134) SENSORES_MQTT: Mesa2 → Lux: 417.98 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (85134) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (85144) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (85704) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (85704) SENSORES_MQTT:   row5: 1609 1603 1600 1596 | row6: 1616 1612 1609 1602 | row7: 1599 1601 1621 1605[0m
+[0;32mI (85724) SENSORES_MQTT: Mesa1 → Lux: 531.23 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (85724) SENSORES_MQTT: Mesa2 → Lux: 416.64 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (85724) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (85734) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (86294) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (86294) SENSORES_MQTT:   row5: 1615 1611 1602 1592 | row6: 1614 1605 1607 1598 | row7: 1600 1604 1612 1606[0m
+[0;32mI (86314) SENSORES_MQTT: Mesa1 → Lux: 532.63 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (86314) SENSORES_MQTT: Mesa2 → Lux: 416.64 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (86314) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (86324) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (86884) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (86884) SENSORES_MQTT:   row5: 1605 1602 1605 1594 | row6: 1614 1607 1604 1603 | row7: 1601 1599 1613 1601[0m
+[0;32mI (86904) SENSORES_MQTT: Mesa1 → Lux: 534.02 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (86904) SENSORES_MQTT: Mesa2 → Lux: 416.64 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (86904) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (86914) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (87474) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (87474) SENSORES_MQTT:   row5: 1605 1602 1600 1593 | row6: 1611 1613 1610 1601 | row7: 1605 1606 1624 1596[0m
+[0;32mI (87494) SENSORES_MQTT: Mesa1 → Lux: 525.67 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (87494) SENSORES_MQTT: Mesa2 → Lux: 417.98 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (87494) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (87504) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (88064) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (88064) SENSORES_MQTT:   row5: 1609 1605 1601 1590 | row6: 1615 1610 1603 1604 | row7: 1612 1618 1615 1600[0m
+[0;32mI (88084) SENSORES_MQTT: Mesa1 → Lux: 528.45 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (88084) SENSORES_MQTT: Mesa2 → Lux: 417.98 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (88084) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (88094) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (88654) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (88654) SENSORES_MQTT:   row5: 1604 1606 1602 1594 | row6: 1608 1608 1610 1593 | row7: 1608 1621 1616 1607[0m
+[0;32mI (88674) SENSORES_MQTT: Mesa1 → Lux: 525.67 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (88674) SENSORES_MQTT: Mesa2 → Lux: 417.98 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (88674) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (88684) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (89244) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (89244) SENSORES_MQTT:   row5: 1611 1601 1600 1593 | row6: 1618 1612 1605 1593 | row7: 1598 1618 1616 1604[0m
+[0;32mI (89264) SENSORES_MQTT: Mesa1 → Lux: 531.23 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (89264) SENSORES_MQTT: Mesa2 → Lux: 417.98 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (89264) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (89274) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (89834) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (89834) SENSORES_MQTT:   row5: 1605 1606 1602 1596 | row6: 1611 1614 1606 1597 | row7: 1622 1624 1625 1603[0m
+[0;32mI (89854) SENSORES_MQTT: Mesa1 → Lux: 534.02 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (89854) SENSORES_MQTT: Mesa2 → Lux: 417.98 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (89854) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (89864) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (90424) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (90424) SENSORES_MQTT:   row5: 1606 1599 1601 1590 | row6: 1616 1608 1605 1595 | row7: 1616 1616 1616 1599[0m
+[0;32mI (90444) SENSORES_MQTT: Mesa1 → Lux: 525.67 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (90444) SENSORES_MQTT: Mesa2 → Lux: 417.98 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (90444) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (90454) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (91014) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (91014) SENSORES_MQTT:   row5: 1609 1602 1601 1591 | row6: 1608 1610 1606 1600 | row7: 1615 1617 1615 1599[0m
+[0;32mI (91034) SENSORES_MQTT: Mesa1 → Lux: 528.45 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (91034) SENSORES_MQTT: Mesa2 → Lux: 417.98 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (91034) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (91044) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (91604) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (91604) SENSORES_MQTT:   row5: 1606 1598 1593 1596 | row6: 1617 1611 1603 1599 | row7: 1607 1613 1606 1590[0m
+[0;32mI (91624) SENSORES_MQTT: Mesa1 → Lux: 527.06 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (91624) SENSORES_MQTT: Mesa2 → Lux: 419.33 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (91624) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (91634) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (92194) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (92194) SENSORES_MQTT:   row5: 1603 1610 1598 1591 | row6: 1614 1605 1601 1600 | row7: 1617 1599 1595 1592[0m
+[0;32mI (92214) SENSORES_MQTT: Mesa1 → Lux: 525.67 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (92214) SENSORES_MQTT: Mesa2 → Lux: 417.98 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (92214) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (92224) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;31mE (92654) esp-tls: [sock=54] select() timeout[0m
+[0;31mE (92654) transport_base: Failed to open a new connection: 32774[0m
+[0;31mE (92654) mqtt_client: Error transport connect[0m
+[0;33mW (92654) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (92664) mqtt_client: Client force reconnect requested[0m
+[0;32mI (92784) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (92784) SENSORES_MQTT:   row5: 1602 1604 1600 1593 | row6: 1614 1595 1600 1597 | row7: 1618 1599 1595 1594[0m
+[0;32mI (92804) SENSORES_MQTT: Mesa1 → Lux: 531.23 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (92804) SENSORES_MQTT: Mesa2 → Lux: 417.98 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (92804) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (92814) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (93374) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (93374) SENSORES_MQTT:   row5: 1602 1605 1599 1592 | row6: 1614 1607 1601 1595 | row7: 1621 1601 1598 1595[0m
+[0;32mI (93394) SENSORES_MQTT: Mesa1 → Lux: 534.02 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (93394) SENSORES_MQTT: Mesa2 → Lux: 419.33 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (93394) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (93404) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (93964) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (93964) SENSORES_MQTT:   row5: 1609 1599 1598 1590 | row6: 1605 1607 1604 1595 | row7: 1618 1599 1594 1592[0m
+[0;32mI (93984) SENSORES_MQTT: Mesa1 → Lux: 534.02 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (93984) SENSORES_MQTT: Mesa2 → Lux: 417.98 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (93984) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (93994) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (94554) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (94554) SENSORES_MQTT:   row5: 1606 1603 1599 1593 | row6: 1611 1608 1605 1602 | row7: 1622 1597 1587 1589[0m
+[0;32mI (94574) SENSORES_MQTT: Mesa1 → Lux: 525.67 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (94574) SENSORES_MQTT: Mesa2 → Lux: 417.98 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (94574) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (94584) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (95144) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (95144) SENSORES_MQTT:   row5: 1608 1603 1589 1593 | row6: 1600 1605 1606 1597 | row7: 1610 1594 1601 1593[0m
+[0;32mI (95164) SENSORES_MQTT: Mesa1 → Lux: 528.45 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (95164) SENSORES_MQTT: Mesa2 → Lux: 417.98 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (95164) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (95174) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (95734) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (95734) SENSORES_MQTT:   row5: 1609 1596 1594 1593 | row6: 1603 1614 1602 1597 | row7: 1617 1595 1594 1595[0m
+[0;32mI (95754) SENSORES_MQTT: Mesa1 → Lux: 532.63 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (95754) SENSORES_MQTT: Mesa2 → Lux: 417.98 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (95754) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (95764) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (96324) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (96324) SENSORES_MQTT:   row5: 1607 1605 1599 1594 | row6: 1600 1604 1605 1598 | row7: 1620 1607 1598 1596[0m
+[0;32mI (96344) SENSORES_MQTT: Mesa1 → Lux: 534.02 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (96344) SENSORES_MQTT: Mesa2 → Lux: 417.98 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (96344) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (96354) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (96914) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (96914) SENSORES_MQTT:   row5: 1603 1601 1598 1590 | row6: 1607 1599 1602 1598 | row7: 1609 1601 1597 1592[0m
+[0;32mI (96934) SENSORES_MQTT: Mesa1 → Lux: 534.02 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (96934) SENSORES_MQTT: Mesa2 → Lux: 417.98 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (96934) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (96944) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (97504) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (97504) SENSORES_MQTT:   row5: 1605 1603 1599 1595 | row6: 1599 1602 1600 1596 | row7: 1619 1611 1587 1595[0m
+[0;32mI (97524) SENSORES_MQTT: Mesa1 → Lux: 525.67 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (97524) SENSORES_MQTT: Mesa2 → Lux: 417.98 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (97524) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (97534) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (98094) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (98094) SENSORES_MQTT:   row5: 1608 1601 1600 1596 | row6: 1601 1605 1609 1596 | row7: 1612 1598 1595 1589[0m
+[0;32mI (98114) SENSORES_MQTT: Mesa1 → Lux: 528.45 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (98114) SENSORES_MQTT: Mesa2 → Lux: 417.98 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (98114) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (98124) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (98684) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (98684) SENSORES_MQTT:   row5: 1607 1603 1601 1593 | row6: 1610 1609 1606 1595 | row7: 1625 1602 1592 1593[0m
+[0;32mI (98704) SENSORES_MQTT: Mesa1 → Lux: 532.63 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (98704) SENSORES_MQTT: Mesa2 → Lux: 417.98 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (98704) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (98714) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (99274) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (99274) SENSORES_MQTT:   row5: 1609 1604 1597 1590 | row6: 1606 1610 1610 1597 | row7: 1607 1600 1603 1590[0m
+[0;32mI (99294) SENSORES_MQTT: Mesa1 → Lux: 534.02 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (99294) SENSORES_MQTT: Mesa2 → Lux: 417.98 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (99294) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (99304) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (99864) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (99864) SENSORES_MQTT:   row5: 1610 1604 1596 1595 | row6: 1615 1612 1601 1593 | row7: 1608 1603 1600 1599[0m
+[0;32mI (99884) SENSORES_MQTT: Mesa1 → Lux: 534.02 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (99884) SENSORES_MQTT: Mesa2 → Lux: 417.98 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (99884) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (99894) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (100454) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (100454) SENSORES_MQTT:   row5: 1605 1606 1603 1593 | row6: 1610 1608 1604 1597 | row7: 1600 1597 1597 1592[0m
+[0;32mI (100474) SENSORES_MQTT: Mesa1 → Lux: 525.67 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (100474) SENSORES_MQTT: Mesa2 → Lux: 417.98 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (100474) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (100484) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (101044) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (101044) SENSORES_MQTT:   row5: 1606 1603 1599 1595 | row6: 1605 1613 1607 1599 | row7: 1606 1602 1596 1601[0m
+[0;32mI (101064) SENSORES_MQTT: Mesa1 → Lux: 527.06 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (101064) SENSORES_MQTT: Mesa2 → Lux: 417.98 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (101064) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (101074) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (101634) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (101634) SENSORES_MQTT:   row5: 1606 1604 1602 1592 | row6: 1606 1607 1605 1598 | row7: 1610 1598 1599 1595[0m
+[0;32mI (101654) SENSORES_MQTT: Mesa1 → Lux: 532.63 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (101654) SENSORES_MQTT: Mesa2 → Lux: 417.98 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (101654) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (101664) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (102224) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (102224) SENSORES_MQTT:   row5: 1607 1596 1599 1592 | row6: 1611 1609 1602 1596 | row7: 1608 1601 1602 1595[0m
+[0;32mI (102244) SENSORES_MQTT: Mesa1 → Lux: 534.02 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (102244) SENSORES_MQTT: Mesa2 → Lux: 417.98 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (102244) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (102254) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;31mE (102684) esp-tls: [sock=54] select() timeout[0m
+[0;31mE (102684) transport_base: Failed to open a new connection: 32774[0m
+[0;31mE (102684) mqtt_client: Error transport connect[0m
+[0;33mW (102684) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (102694) mqtt_client: Client force reconnect requested[0m
+[0;32mI (102814) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (102814) SENSORES_MQTT:   row5: 1608 1604 1597 1593 | row6: 1605 1605 1607 1600 | row7: 1609 1597 1603 1594[0m
+[0;32mI (102834) SENSORES_MQTT: Mesa1 → Lux: 534.02 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (102834) SENSORES_MQTT: Mesa2 → Lux: 417.98 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (102834) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (102844) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (103404) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (103404) SENSORES_MQTT:   row5: 1612 1603 1597 1590 | row6: 1609 1609 1605 1597 | row7: 1607 1600 1590 1592[0m
+[0;32mI (103424) SENSORES_MQTT: Mesa1 → Lux: 527.06 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (103424) SENSORES_MQTT: Mesa2 → Lux: 417.98 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (103424) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (103434) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (103994) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (103994) SENSORES_MQTT:   row5: 1608 1604 1603 1592 | row6: 1606 1610 1604 1596 | row7: 1608 1599 1600 1590[0m
+[0;32mI (104014) SENSORES_MQTT: Mesa1 → Lux: 525.67 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (104014) SENSORES_MQTT: Mesa2 → Lux: 419.33 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (104014) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (104024) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (104584) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (104584) SENSORES_MQTT:   row5: 1609 1600 1601 1593 | row6: 1611 1610 1602 1593 | row7: 1608 1601 1594 1596[0m
+[0;32mI (104604) SENSORES_MQTT: Mesa1 → Lux: 529.84 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (104604) SENSORES_MQTT: Mesa2 → Lux: 419.33 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (104604) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (104614) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (105174) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (105174) SENSORES_MQTT:   row5: 1605 1605 1600 1599 | row6: 1609 1606 1606 1598 | row7: 1612 1603 1595 1594[0m
+[0;32mI (105194) SENSORES_MQTT: Mesa1 → Lux: 534.02 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (105194) SENSORES_MQTT: Mesa2 → Lux: 419.33 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (105194) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (105204) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (105764) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (105764) SENSORES_MQTT:   row5: 1604 1601 1598 1592 | row6: 1607 1609 1603 1594 | row7: 1608 1600 1591 1596[0m
+[0;32mI (105784) SENSORES_MQTT: Mesa1 → Lux: 534.02 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (105784) SENSORES_MQTT: Mesa2 → Lux: 419.33 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (105784) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (105794) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (106354) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (106354) SENSORES_MQTT:   row5: 1608 1605 1598 1591 | row6: 1610 1606 1603 1599 | row7: 1610 1597 1600 1598[0m
+[0;32mI (106374) SENSORES_MQTT: Mesa1 → Lux: 529.84 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (106374) SENSORES_MQTT: Mesa2 → Lux: 419.33 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (106374) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (106384) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (106944) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (106944) SENSORES_MQTT:   row5: 1609 1607 1600 1597 | row6: 1612 1607 1605 1599 | row7: 1609 1600 1597 1594[0m
+[0;32mI (106964) SENSORES_MQTT: Mesa1 → Lux: 525.67 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (106964) SENSORES_MQTT: Mesa2 → Lux: 419.33 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (106964) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (106974) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (107534) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (107534) SENSORES_MQTT:   row5: 1605 1603 1596 1594 | row6: 1612 1610 1599 1597 | row7: 1606 1599 1596 1595[0m
+[0;32mI (107554) SENSORES_MQTT: Mesa1 → Lux: 527.06 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (107554) SENSORES_MQTT: Mesa2 → Lux: 419.33 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (107554) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (107564) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (108134) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (108134) SENSORES_MQTT:   row5: 1610 1607 1598 1593 | row6: 1609 1608 1607 1601 | row7: 1614 1607 1594 1595[0m
+[0;32mI (108154) SENSORES_MQTT: Mesa1 → Lux: 531.23 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (108154) SENSORES_MQTT: Mesa2 → Lux: 417.98 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (108154) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (108164) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (108724) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (108724) SENSORES_MQTT:   row5: 1607 1607 1599 1591 | row6: 1608 1610 1606 1602 | row7: 1615 1602 1595 1596[0m
+[0;32mI (108744) SENSORES_MQTT: Mesa1 → Lux: 529.84 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (108744) SENSORES_MQTT: Mesa2 → Lux: 419.33 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (108744) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (108754) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (109314) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (109314) SENSORES_MQTT:   row5: 1604 1603 1603 1593 | row6: 1607 1606 1607 1602 | row7: 1615 1599 1603 1594[0m
+[0;32mI (109334) SENSORES_MQTT: Mesa1 → Lux: 534.02 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (109334) SENSORES_MQTT: Mesa2 → Lux: 417.98 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (109334) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (109344) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (109904) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (109904) SENSORES_MQTT:   row5: 1610 1605 1602 1596 | row6: 1610 1611 1605 1595 | row7: 1608 1596 1597 1592[0m
+[0;32mI (109924) SENSORES_MQTT: Mesa1 → Lux: 534.02 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (109924) SENSORES_MQTT: Mesa2 → Lux: 417.98 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (109924) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (109934) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (110494) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (110494) SENSORES_MQTT:   row5: 1611 1609 1598 1597 | row6: 1606 1609 1606 1595 | row7: 1606 1602 1604 1592[0m
+[0;32mI (110514) SENSORES_MQTT: Mesa1 → Lux: 527.06 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (110514) SENSORES_MQTT: Mesa2 → Lux: 417.98 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (110514) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (110524) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (111084) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (111084) SENSORES_MQTT:   row5: 1604 1606 1602 1593 | row6: 1610 1613 1603 1598 | row7: 1611 1599 1600 1594[0m
+[0;32mI (111104) SENSORES_MQTT: Mesa1 → Lux: 527.06 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (111104) SENSORES_MQTT: Mesa2 → Lux: 417.98 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (111104) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (111114) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (111674) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (111674) SENSORES_MQTT:   row5: 1607 1606 1601 1592 | row6: 1608 1612 1601 1600 | row7: 1616 1583 1594 1588[0m
+[0;32mI (111694) SENSORES_MQTT: Mesa1 → Lux: 525.67 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (111694) SENSORES_MQTT: Mesa2 → Lux: 417.98 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (111694) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (111704) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (112264) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (112264) SENSORES_MQTT:   row5: 1605 1605 1600 1592 | row6: 1611 1606 1605 1593 | row7: 1595 1569 1599 1586[0m
+[0;32mI (112284) SENSORES_MQTT: Mesa1 → Lux: 529.84 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (112284) SENSORES_MQTT: Mesa2 → Lux: 417.98 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (112284) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (112294) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;31mE (112714) esp-tls: [sock=54] select() timeout[0m
+[0;31mE (112714) transport_base: Failed to open a new connection: 32774[0m
+[0;31mE (112714) mqtt_client: Error transport connect[0m
+[0;33mW (112714) SENSORES_MQTT: ⚠️  Desconectado do broker MQTT, tentando reconectar...[0m
+[0;32mI (112724) mqtt_client: Client force reconnect requested[0m
+[0;32mI (112854) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (112854) SENSORES_MQTT:   row5: 1611 1609 1602 1594 | row6: 1603 1605 1603 1594 | row7: 1595 1594 1599 1593[0m
+[0;32mI (112874) SENSORES_MQTT: Mesa1 → Lux: 528.45 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (112874) SENSORES_MQTT: Mesa2 → Lux: 417.98 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (112874) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (112884) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (113444) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (113444) SENSORES_MQTT:   row5: 1600 1607 1596 1592 | row6: 1602 1610 1603 1598 | row7: 1552 1608 1599 1599[0m
+[0;32mI (113464) SENSORES_MQTT: Mesa1 → Lux: 527.06 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (113464) SENSORES_MQTT: Mesa2 → Lux: 416.64 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (113464) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (113474) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (114034) SENSORES_MQTT: Mesa1 rows5-7 (mm) janela:[1200,1550][0m
+[0;32mI (114034) SENSORES_MQTT:   row5: 1603 1605 1599 1593 | row6: 1604 1612 1606 1600 | row7: 1519 1608 1599 1590[0m
+[0;32mI (114054) SENSORES_MQTT: Mesa1 → Lux: 527.06 lx | Pessoa: 1 (1 zonas)[0m
+[0;32mI (114054) SENSORES_MQTT: Mesa2 → Lux: 417.98 lx | Pessoa: 0 (0 zonas)[0m
+[0;32mI (114054) SENSORES_MQTT: Ambiente → Movimento PIR: 1[0m
+[0;32mI (114064) SENSORES_MQTT: ------------------------------------------------------[0m

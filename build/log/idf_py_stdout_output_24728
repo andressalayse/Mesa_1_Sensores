@@ -1,0 +1,2665 @@
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0x1 (POWERON),boot:0x2f (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875720,len:0x1804
+load:0x4086c110,len:0xe2c
+load:0x4086e610,len:0x2e5c
+entry 0x4086c11a
+[0;32mI (23) boot: ESP-IDF v5.3.1-dirty 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Apr 26 2026 02:10:53[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (27) boot.esp32c6: SPI Speed      : 80MHz[0m
+[0;32mI (32) boot.esp32c6: SPI Mode       : DIO[0m
+[0;32mI (36) boot.esp32c6: SPI Flash Size : 2MB[0m
+[0;32mI (41) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (50) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (57) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (65) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (72) boot:  2 factory          factory app      00 00 00010000 00177000[0m
+[0;32mI (80) boot: End of partition table[0m
+[0;32mI (84) esp_image: segment 0: paddr=00010020 vaddr=420b8020 size=29ab4h (170676) map[0m
+[0;32mI (128) esp_image: segment 1: paddr=00039adc vaddr=40800000 size=0653ch ( 25916) load[0m
+[0;32mI (135) esp_image: segment 2: paddr=00040020 vaddr=42000020 size=b13bch (725948) map[0m
+[0;32mI (285) esp_image: segment 3: paddr=000f13e4 vaddr=4080653c size=1384ch ( 79948) load[0m
+[0;32mI (305) esp_image: segment 4: paddr=00104c38 vaddr=40819d90 size=03b90h ( 15248) load[0m
+[0;32mI (315) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (315) boot: Disabling RNG early entropy source...[0m
+[0;32mI (327) cpu_start: Unicore app[0m
+[0;32mI (336) cpu_start: Pro cpu start user code[0m
+[0;32mI (336) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (336) app_init: Application information:[0m
+[0;32mI (339) app_init: Project name:     app-template[0m
+[0;32mI (344) app_init: App version:      1[0m
+[0;32mI (348) app_init: Compile time:     Apr 26 2026 02:09:34[0m
+[0;32mI (354) app_init: ELF file SHA256:  b9b1e9906...[0m
+[0;32mI (360) app_init: ESP-IDF:          v5.3.1-dirty[0m
+[0;32mI (365) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (370) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (375) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (380) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (387) heap_init: At 40823320 len 000592F0 (356 KiB): RAM[0m
+[0;32mI (393) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM[0m
+[0;32mI (399) heap_init: At 50000000 len 00003FE8 (15 KiB): RTCRAM[0m
+[0;32mI (406) spi_flash: detected chip: generic[0m
+[0;32mI (410) spi_flash: flash io: dio[0m
+[0;33mW (414) spi_flash: Detected size(16384k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;33mW (427) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (438) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (445) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (452) coexist: coex firmware version: 4482466[0m
+[0;32mI (457) coexist: coexist rom version 5b8dcfa[0m
+[0;32mI (462) main_task: Started on CPU0[0m
+[0;32mI (462) main_task: Calling app_main()[0m
+[0;32mI (482) pp: pp rom version: 5b8dcfa[0m
+[0;32mI (482) net80211: net80211 rom version: 5b8dcfa[0m
+[0;32mI (492) wifi:wifi driver task: 4082d590, prio:23, stack:6656, core=0[0m
+[0;32mI (492) wifi:wifi firmware version: ccaebfa[0m
+[0;32mI (492) wifi:wifi certification version: v7.0[0m
+[0;32mI (492) wifi:config NVS flash: enabled[0m
+[0;32mI (492) wifi:config nano formating: disabled[0m
+[0;32mI (502) wifi:mac_version:HAL_MAC_ESP32AX_761,ut_version:N, band:0x1[0m
+[0;32mI (502) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (512) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (512) wifi:Init management short buffer num: 32[0m
+[0;32mI (522) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (522) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (532) wifi:Init static rx buffer size: 1700 (rxctrl:92, csi:512)[0m
+[0;32mI (532) wifi:Init static rx buffer num: 10[0m
+[0;32mI (542) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (542) wifi_init: rx ba win: 6[0m
+[0;32mI (542) wifi_init: accept mbox: 6[0m
+[0;32mI (552) wifi_init: tcpip mbox: 32[0m
+[0;32mI (552) wifi_init: udp mbox: 6[0m
+[0;32mI (552) wifi_init: tcp mbox: 6[0m
+[0;32mI (562) wifi_init: tcp tx win: 5760[0m
+[0;32mI (562) wifi_init: tcp rx win: 5760[0m
+[0;32mI (572) wifi_init: tcp mss: 1440[0m
+[0;32mI (572) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (572) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (582) wifi_init: WiFi SLP IRAM OP enabled[0m
+[0;32mI (592) phy_init: phy_version 310,dde1ba9,Jun  4 2024,16:38:11[0m
+[0;33mW (672) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (672) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (682) wifi:(agc)0x600a7128:0xd2021a04, min.avgNF:0xce->0xd2(dB), RCalCount:0x20, min.RRssi:0xa04(-95.75)[0m
+[0;33mW (682) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (692) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (692) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (692) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (702) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (702) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (702) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (712) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (712) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (712) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (722) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (722) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (722) wifi:11ax coex: WDEVAX_PTI0(0x55777555), WDEVAX_PTI1(0x00003377).[0m
+
+[0;33mW (732) wifi:(he)attach, station, phymode:11ax[0m
+[0;32mI (742) wifi:mode : sta (58:8c:81:30:19:d0)[0m
+[0;32mI (742) wifi:enable tsf[0m
+[0;31mE (742) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (752) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (752) mqtt_client: Error transport connect[0m
+[0;33mW (1052) SENSORES_MQTT: Desconectado do broker MQTT[0m
+[0;32mI (1052) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1102) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1102) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1102) mqtt_client: Error transport connect[0m
+[0;33mW (1112) SENSORES_MQTT: Desconectado do broker MQTT[0m
+[0;32mI (1112) mqtt_client: Client force reconnect requested[0m
+[0;32mI (1112) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (1132) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3[0m
+[0;32mI (1132) wifi:state: init -> auth (0xb0)[0m
+[0;31mE (1142) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;32mI (1142) wifi:state: auth -> assoc (0x0)[0m
+[0;31mE (1152) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1152) mqtt_client: Error transport connect[0m
+[0;33mW (1162) SENSORES_MQTT: Desconectado do broker MQTT[0m
+[0;32mI (1162) mqtt_client: Client force reconnect requested[0m
+[0;32mI (1162) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (1172) wifi:(trc)phytype:CBW20-LGI, snr:35, maxRate:130, highestRateIdx:1[0m
+[0;33mW (1182) wifi:(trc)band:2G, phymode:3, highestRateIdx:1, lowestRateIdx:11, dataSchedTableSize:14[0m
+[0;32mI (1192) wifi:(trc)band:2G, rate(L-MCS7, rateIdx:1), ampdu(rate:L-MCS7, schedIdx(1, stop:8)), snr:35, ampduState:wait operational[0m
+[0;32mI (1202) wifi:ifidx:0, rssi:-61, nf:-96, phytype(0x2, CBW20-LGI), phymode(0x3, 11bgn), max_rate:130, he:0, vht:0, ht:1[0m
+[0;32mI (1212) wifi:(ht)max.RxAMPDULenExponent:3(65535 bytes), MMSS:0(no restriction)[0m
+[0;31mE (1222) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1232) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1232) mqtt_client: Error transport connect[0m
+[0;33mW (1242) SENSORES_MQTT: Desconectado do broker MQTT[0m
+[0;32mI (1242) mqtt_client: Client force reconnect requested[0m
+[0;32mI (1232) wifi:connected with PROJETO, aid = 1, channel 1, BW20, bssid = 64:66:b3:41:6e:3e[0m
+[0;32mI (1262) wifi:cipher(pairwise:0x3, group:0x3), pmf:0, security:WPA2-PSK, phy:11bgn, rssi:-61[0m
+[0;32mI (1272) wifi:pm start, type: 1, twt_start:0[0m
+
+[0;32mI (1272) wifi:pm start, type:1, aid:0x1, trans-BSSID:64:66:b3:41:6e:3e, BSSID[5]:0x3e, mbssid(max-indicator:0, index:0), he:0[0m
+[0;32mI (1282) wifi:set rx beacon pti, rx_bcn_pti: 10, bcn_timeout: 25000, mt_pti: 10, mt_time: 10000[0m
+[0;32mI (1292) wifi:[ADDBA]TX addba request, tid:0, dialogtoken:1, bufsize:64, A-MSDU:0(not supported), policy:1(IMR), ssn:0(0x0)[0m
+[0;32mI (1302) wifi:[ADDBA]TX addba request, tid:7, dialogtoken:2, bufsize:64, A-MSDU:0(not supported), policy:1(IMR), ssn:0(0x20)[0m
+[0;32mI (1312) wifi:[ADDBA]TX addba request, tid:5, dialogtoken:3, bufsize:64, A-MSDU:0(not supported), policy:1(IMR), ssn:0(0x0)[0m
+[0;32mI (1322) wifi:[ADDBA]RX addba response, status:0, tid:0/tb:1(0xa1), bufsize:64, batimeout:0, txa_wnd:64[0m
+[0;32mI (1332) wifi:[ADDBA]RX addba response, status:0, tid:7/tb:1(0xa1), bufsize:64, batimeout:0, txa_wnd:64[0m
+[0;32mI (1342) wifi:[ADDBA]RX addba response, status:0, tid:5/tb:1(0xa1), bufsize:64, batimeout:0, txa_wnd:64[0m
+[0;33mW (1352) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:0x1003e6e, TALO:0x41b36664, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005[0m
+[0;31mE (1362) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1372) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1372) mqtt_client: Error transport connect[0m
+[0;33mW (1382) SENSORES_MQTT: Desconectado do broker MQTT[0m
+[0;32mI (1382) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1392) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1392) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1402) mqtt_client: Error transport connect[0m
+[0;33mW (1412) SENSORES_MQTT: Desconectado do broker MQTT[0m
+[0;32mI (1412) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1422) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1422) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1432) mqtt_client: Error transport connect[0m
+[0;33mW (1442) SENSORES_MQTT: Desconectado do broker MQTT[0m
+[0;32mI (1442) mqtt_client: Client force reconnect requested[0m
+[0;32mI (1432) wifi:AP's beacon interval = 204800 us, DTIM period = 3[0m
+[0;31mE (1452) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1462) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1472) mqtt_client: Error transport connect[0m
+[0;33mW (1472) SENSORES_MQTT: Desconectado do broker MQTT[0m
+[0;32mI (1482) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1482) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1492) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1502) mqtt_client: Error transport connect[0m
+[0;33mW (1502) SENSORES_MQTT: Desconectado do broker MQTT[0m
+[0;32mI (1512) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1512) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1522) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1532) mqtt_client: Error transport connect[0m
+[0;33mW (1532) SENSORES_MQTT: Desconectado do broker MQTT[0m
+[0;32mI (1542) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1542) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1552) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1562) mqtt_client: Error transport connect[0m
+[0;33mW (1562) SENSORES_MQTT: Desconectado do broker MQTT[0m
+[0;32mI (1572) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1572) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1582) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1582) mqtt_client: Error transport connect[0m
+[0;33mW (1592) SENSORES_MQTT: Desconectado do broker MQTT[0m
+[0;32mI (1602) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1602) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1612) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1612) mqtt_client: Error transport connect[0m
+[0;33mW (1622) SENSORES_MQTT: Desconectado do broker MQTT[0m
+[0;32mI (1632) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1632) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1642) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1642) mqtt_client: Error transport connect[0m
+[0;33mW (1652) SENSORES_MQTT: Desconectado do broker MQTT[0m
+[0;32mI (1652) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1662) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1672) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1672) mqtt_client: Error transport connect[0m
+[0;33mW (1682) SENSORES_MQTT: Desconectado do broker MQTT[0m
+[0;32mI (1682) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1692) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1702) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1702) mqtt_client: Error transport connect[0m
+[0;33mW (1712) SENSORES_MQTT: Desconectado do broker MQTT[0m
+[0;32mI (1712) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1722) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1732) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1732) mqtt_client: Error transport connect[0m
+[0;33mW (1742) SENSORES_MQTT: Desconectado do broker MQTT[0m
+[0;32mI (1742) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1752) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1762) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1762) mqtt_client: Error transport connect[0m
+[0;33mW (1772) SENSORES_MQTT: Desconectado do broker MQTT[0m
+[0;32mI (1772) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1782) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1792) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1792) mqtt_client: Error transport connect[0m
+[0;33mW (1802) SENSORES_MQTT: Desconectado do broker MQTT[0m
+[0;32mI (1802) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1812) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1822) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1822) mqtt_client: Error transport connect[0m
+[0;33mW (1832) SENSORES_MQTT: Desconectado do broker MQTT[0m
+[0;32mI (1832) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1842) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1852) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1852) mqtt_client: Error transport connect[0m
+[0;33mW (1862) SENSORES_MQTT: Desconectado do broker MQTT[0m
+[0;32mI (1862) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1872) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1882) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1882) mqtt_client: Error transport connect[0m
+[0;33mW (1892) SENSORES_MQTT: Desconectado do broker MQTT[0m
+[0;32mI (1892) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1902) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1902) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1912) mqtt_client: Error transport connect[0m
+[0;33mW (1922) SENSORES_MQTT: Desconectado do broker MQTT[0m
+[0;32mI (1922) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1932) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1932) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1942) mqtt_client: Error transport connect[0m
+[0;33mW (1952) SENSORES_MQTT: Desconectado do broker MQTT[0m
+[0;32mI (1952) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1962) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1962) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (1972) mqtt_client: Error transport connect[0m
+[0;33mW (1982) SENSORES_MQTT: Desconectado do broker MQTT[0m
+[0;32mI (1982) mqtt_client: Client force reconnect requested[0m
+[0;31mE (1992) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (1992) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (2002) mqtt_client: Error transport connect[0m
+[0;33mW (2012) SENSORES_MQTT: Desconectado do broker MQTT[0m
+[0;32mI (2012) mqtt_client: Client force reconnect requested[0m
+[0;31mE (2022) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (2022) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (2032) mqtt_client: Error transport connect[0m
+[0;33mW (2042) SENSORES_MQTT: Desconectado do broker MQTT[0m
+[0;32mI (2042) mqtt_client: Client force reconnect requested[0m
+[0;31mE (2052) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (2052) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (2062) mqtt_client: Error transport connect[0m
+[0;33mW (2062) SENSORES_MQTT: Desconectado do broker MQTT[0m
+[0;32mI (2072) mqtt_client: Client force reconnect requested[0m
+[0;31mE (2082) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (2082) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (2092) mqtt_client: Error transport connect[0m
+[0;33mW (2092) SENSORES_MQTT: Desconectado do broker MQTT[0m
+[0;32mI (2102) mqtt_client: Client force reconnect requested[0m
+[0;31mE (2112) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (2112) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (2122) mqtt_client: Error transport connect[0m
+[0;33mW (2122) SENSORES_MQTT: Desconectado do broker MQTT[0m
+[0;32mI (2132) mqtt_client: Client force reconnect requested[0m
+[0;31mE (2142) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (2142) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (2152) mqtt_client: Error transport connect[0m
+[0;33mW (2152) SENSORES_MQTT: Desconectado do broker MQTT[0m
+[0;32mI (2162) mqtt_client: Client force reconnect requested[0m
+[0;31mE (2172) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (2172) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (2182) mqtt_client: Error transport connect[0m
+[0;33mW (2182) SENSORES_MQTT: Desconectado do broker MQTT[0m
+[0;32mI (2192) mqtt_client: Client force reconnect requested[0m
+[0;31mE (2202) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (2202) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (2212) mqtt_client: Error transport connect[0m
+[0;33mW (2212) SENSORES_MQTT: Desconectado do broker MQTT[0m
+[0;32mI (2222) mqtt_client: Client force reconnect requested[0m
+[0;31mE (2232) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (2232) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (2242) mqtt_client: Error transport connect[0m
+[0;33mW (2242) SENSORES_MQTT: Desconectado do broker MQTT[0m
+[0;32mI (2252) mqtt_client: Client force reconnect requested[0m
+[0;31mE (2252) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (2262) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (2272) mqtt_client: Error transport connect[0m
+[0;33mW (2272) SENSORES_MQTT: Desconectado do broker MQTT[0m
+[0;32mI (2282) mqtt_client: Client force reconnect requested[0m
+[0;31mE (2282) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;31mE (2292) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (2302) mqtt_client: Error transport connect[0m
+[0;33mW (2302) SENSORES_MQTT: Desconectado do broker MQTT[0m
+[0;32mI (2312) mqtt_client: Client force reconnect requested[0m
+[0;31mE (2312) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[0;32mI (2322) esp_netif_handlers: sta ip: 192.168.0.100, mask: 255.255.255.0, gw: 192.168.0.1[0m
+[0;32mI (2332) SENSORES_MQTT: Conectado ao Wi-Fi[0m
+[0;31mE (2332) transport_base: Failed to open a new connection: 32772[0m
+[0;31mE (2342) mqtt_client: Error transport connect[0m
+[0;33mW (2352) SENSORES_MQTT: Desconectado do broker MQTT[0m
+[0;32mI (2352) mqtt_client: Client force reconnect requested[0m
+[0;32mI (2362) gpio: GPIO[8]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 0| Pulldown: 1| Intr:0 [0m
+[0;32mI (2372) SENSORES_MQTT: TCA 0x70 (Mesa 1): OK[0m
+[0;32mI (2372) SENSORES_MQTT: TCA 0x71 (Mesa 2): OK[0m
+[0;32mI (2392) SENSORES_MQTT: Conectado ao broker MQTT[0m
+[0;32mI (2522) SENSORES_MQTT: MUX 0x70 CH0 -> VL53L0X OK (GPIO9)[0m
+[0;32mI (2652) SENSORES_MQTT: MUX 0x70 CH1 -> VL53L0X OK (GPIO18)[0m
+[0;32mI (2782) SENSORES_MQTT: MUX 0x70 CH2 -> VL53L0X OK (GPIO19)[0m
+[0;32mI (2912) SENSORES_MQTT: MUX 0x70 CH3 -> VL53L0X OK (GPIO20)[0m
+[0;32mI (3042) SENSORES_MQTT: MUX 0x70 CH4 -> VL53L0X OK (GPIO21)[0m
+[0;32mI (3182) SENSORES_MQTT: MUX 0x71 CH0 -> VL53L0X OK (GPIO13)[0m
+[0;32mI (3312) SENSORES_MQTT: MUX 0x71 CH1 -> VL53L0X OK (GPIO12)[0m
+[0;32mI (3442) SENSORES_MQTT: MUX 0x71 CH2 -> VL53L0X OK (GPIO11)[0m
+[0;32mI (3572) SENSORES_MQTT: MUX 0x71 CH3 -> VL53L0X OK (GPIO10)[0m
+[0;32mI (3702) SENSORES_MQTT: MUX 0x71 CH4 -> VL53L0X OK (GPIO1)[0m
+[0;32mI (3882) SENSORES_MQTT: Inicialização concluída.[0m
+[0;32mI (4582) SENSORES_MQTT: Mesa1 -> Lux: 623.02 lx | Dist min: 819.00 cm[0m
+[0;32mI (4582) SENSORES_MQTT: Mesa2 -> Lux: 602.11 lx | Dist min: 27.60 cm[0m
+[0;32mI (4582) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (4592) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (5392) SENSORES_MQTT: MQTT pronto para publicação após reconexão.[0m
+[0;32mI (6322) SENSORES_MQTT: MQTT → [mesa1/lux] = 628.58[0m
+[0;32mI (6322) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (6322) SENSORES_MQTT: MQTT → [mesa2/lux] = 607.49[0m
+[0;32mI (6332) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (6332) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (6342) SENSORES_MQTT: Mesa1 -> Lux: 628.58 lx | Dist min: 819.00 cm[0m
+[0;32mI (6342) SENSORES_MQTT: Mesa2 -> Lux: 607.49 lx | Dist min: 819.00 cm[0m
+[0;32mI (6352) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (6362) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (8052) SENSORES_MQTT: MQTT → [mesa1/lux] = 628.58[0m
+[0;32mI (8052) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (8052) SENSORES_MQTT: MQTT → [mesa2/lux] = 607.49[0m
+[0;32mI (8062) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (8062) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (8072) SENSORES_MQTT: Mesa1 -> Lux: 628.58 lx | Dist min: 819.00 cm[0m
+[0;32mI (8072) SENSORES_MQTT: Mesa2 -> Lux: 607.49 lx | Dist min: 819.00 cm[0m
+[0;32mI (8082) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (8092) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (9792) SENSORES_MQTT: MQTT → [mesa1/lux] = 628.58[0m
+[0;32mI (9792) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (9792) SENSORES_MQTT: MQTT → [mesa2/lux] = 607.49[0m
+[0;32mI (9802) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (9802) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (9812) SENSORES_MQTT: Mesa1 -> Lux: 628.58 lx | Dist min: 819.00 cm[0m
+[0;32mI (9812) SENSORES_MQTT: Mesa2 -> Lux: 607.49 lx | Dist min: 819.00 cm[0m
+[0;32mI (9822) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (9832) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (11512) SENSORES_MQTT: MQTT → [mesa1/lux] = 628.58[0m
+[0;32mI (11512) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (11512) SENSORES_MQTT: MQTT → [mesa2/lux] = 607.49[0m
+[0;32mI (11522) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (11522) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (11532) SENSORES_MQTT: Mesa1 -> Lux: 628.58 lx | Dist min: 819.00 cm[0m
+[0;32mI (11532) SENSORES_MQTT: Mesa2 -> Lux: 607.49 lx | Dist min: 819.00 cm[0m
+[0;32mI (11542) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (11552) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (13282) SENSORES_MQTT: MQTT → [mesa1/lux] = 628.58[0m
+[0;32mI (13282) SENSORES_MQTT: MQTT → [mesa1/distancia] = 37.40[0m
+[0;32mI (13282) SENSORES_MQTT: MQTT → [mesa2/lux] = 607.49[0m
+[0;32mI (13292) SENSORES_MQTT: MQTT → [mesa2/distancia] = 79.40[0m
+[0;32mI (13292) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (13302) SENSORES_MQTT: Mesa1 -> Lux: 628.58 lx | Dist min: 37.40 cm[0m
+[0;32mI (13302) SENSORES_MQTT: Mesa2 -> Lux: 607.49 lx | Dist min: 79.40 cm[0m
+[0;32mI (13312) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (13322) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (15032) SENSORES_MQTT: MQTT → [mesa1/lux] = 628.58[0m
+[0;32mI (15032) SENSORES_MQTT: MQTT → [mesa1/distancia] = 27.70[0m
+[0;32mI (15032) SENSORES_MQTT: MQTT → [mesa2/lux] = 607.49[0m
+[0;32mI (15042) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (15042) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (15052) SENSORES_MQTT: Mesa1 -> Lux: 628.58 lx | Dist min: 27.70 cm[0m
+[0;32mI (15052) SENSORES_MQTT: Mesa2 -> Lux: 607.49 lx | Dist min: 819.00 cm[0m
+[0;32mI (15062) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (15072) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (16752) SENSORES_MQTT: MQTT → [mesa1/lux] = 628.58[0m
+[0;32mI (16752) SENSORES_MQTT: MQTT → [mesa1/distancia] = 27.70[0m
+[0;32mI (16752) SENSORES_MQTT: MQTT → [mesa2/lux] = 607.49[0m
+[0;32mI (16762) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (16762) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (16772) SENSORES_MQTT: Mesa1 -> Lux: 628.58 lx | Dist min: 27.70 cm[0m
+[0;32mI (16782) SENSORES_MQTT: Mesa2 -> Lux: 607.49 lx | Dist min: 819.00 cm[0m
+[0;32mI (16782) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (16792) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (18522) SENSORES_MQTT: MQTT → [mesa1/lux] = 621.63[0m
+[0;32mI (18522) SENSORES_MQTT: MQTT → [mesa1/distancia] = 27.30[0m
+[0;32mI (18522) SENSORES_MQTT: MQTT → [mesa2/lux] = 600.77[0m
+[0;32mI (18532) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (18532) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (18542) SENSORES_MQTT: Mesa1 -> Lux: 621.63 lx | Dist min: 27.30 cm[0m
+[0;32mI (18542) SENSORES_MQTT: Mesa2 -> Lux: 600.77 lx | Dist min: 819.00 cm[0m
+[0;32mI (18552) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (18562) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (20302) SENSORES_MQTT: MQTT → [mesa1/lux] = 623.02[0m
+[0;32mI (20302) SENSORES_MQTT: MQTT → [mesa1/distancia] = 24.40[0m
+[0;32mI (20302) SENSORES_MQTT: MQTT → [mesa2/lux] = 602.11[0m
+[0;32mI (20312) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (20312) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (20322) SENSORES_MQTT: Mesa1 -> Lux: 623.02 lx | Dist min: 24.40 cm[0m
+[0;32mI (20322) SENSORES_MQTT: Mesa2 -> Lux: 602.11 lx | Dist min: 819.00 cm[0m
+[0;32mI (20332) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (20342) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (22052) SENSORES_MQTT: MQTT → [mesa1/lux] = 623.02[0m
+[0;32mI (22052) SENSORES_MQTT: MQTT → [mesa1/distancia] = 29.40[0m
+[0;32mI (22052) SENSORES_MQTT: MQTT → [mesa2/lux] = 602.11[0m
+[0;32mI (22062) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (22062) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (22072) SENSORES_MQTT: Mesa1 -> Lux: 623.02 lx | Dist min: 29.40 cm[0m
+[0;32mI (22072) SENSORES_MQTT: Mesa2 -> Lux: 602.11 lx | Dist min: 819.00 cm[0m
+[0;32mI (22082) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (22092) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (23812) SENSORES_MQTT: MQTT → [mesa1/lux] = 623.02[0m
+[0;32mI (23812) SENSORES_MQTT: MQTT → [mesa1/distancia] = 45.30[0m
+[0;32mI (23812) SENSORES_MQTT: MQTT → [mesa2/lux] = 602.11[0m
+[0;32mI (23822) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (23822) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (23832) SENSORES_MQTT: Mesa1 -> Lux: 623.02 lx | Dist min: 45.30 cm[0m
+[0;32mI (23832) SENSORES_MQTT: Mesa2 -> Lux: 602.11 lx | Dist min: 819.00 cm[0m
+[0;32mI (23842) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (23852) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (25562) SENSORES_MQTT: MQTT → [mesa1/lux] = 624.41[0m
+[0;32mI (25562) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (25562) SENSORES_MQTT: MQTT → [mesa2/lux] = 603.46[0m
+[0;32mI (25572) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (25572) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (25582) SENSORES_MQTT: Mesa1 -> Lux: 624.41 lx | Dist min: 819.00 cm[0m
+[0;32mI (25592) SENSORES_MQTT: Mesa2 -> Lux: 603.46 lx | Dist min: 819.00 cm[0m
+[0;32mI (25592) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (25602) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (27282) SENSORES_MQTT: MQTT → [mesa1/lux] = 623.02[0m
+[0;32mI (27282) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (27282) SENSORES_MQTT: MQTT → [mesa2/lux] = 602.11[0m
+[0;32mI (27292) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (27292) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (27302) SENSORES_MQTT: Mesa1 -> Lux: 623.02 lx | Dist min: 819.00 cm[0m
+[0;32mI (27312) SENSORES_MQTT: Mesa2 -> Lux: 602.11 lx | Dist min: 819.00 cm[0m
+[0;32mI (27312) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (27322) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (29022) SENSORES_MQTT: MQTT → [mesa1/lux] = 624.41[0m
+[0;32mI (29022) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (29022) SENSORES_MQTT: MQTT → [mesa2/lux] = 603.46[0m
+[0;32mI (29032) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (29032) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (29042) SENSORES_MQTT: Mesa1 -> Lux: 624.41 lx | Dist min: 819.00 cm[0m
+[0;32mI (29042) SENSORES_MQTT: Mesa2 -> Lux: 603.46 lx | Dist min: 819.00 cm[0m
+[0;32mI (29052) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (29062) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (30792) SENSORES_MQTT: MQTT → [mesa1/lux] = 623.02[0m
+[0;32mI (30792) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (30792) SENSORES_MQTT: MQTT → [mesa2/lux] = 602.11[0m
+[0;32mI (30802) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (30812) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (30812) SENSORES_MQTT: Mesa1 -> Lux: 623.02 lx | Dist min: 819.00 cm[0m
+[0;32mI (30812) SENSORES_MQTT: Mesa2 -> Lux: 602.11 lx | Dist min: 819.00 cm[0m
+[0;32mI (30822) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (30832) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (32532) SENSORES_MQTT: MQTT → [mesa1/lux] = 623.02[0m
+[0;32mI (32532) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (32532) SENSORES_MQTT: MQTT → [mesa2/lux] = 602.11[0m
+[0;32mI (32542) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (32542) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (32552) SENSORES_MQTT: Mesa1 -> Lux: 623.02 lx | Dist min: 819.00 cm[0m
+[0;32mI (32562) SENSORES_MQTT: Mesa2 -> Lux: 602.11 lx | Dist min: 819.00 cm[0m
+[0;32mI (32562) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (32572) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (34272) SENSORES_MQTT: MQTT → [mesa1/lux] = 625.80[0m
+[0;32mI (34272) SENSORES_MQTT: MQTT → [mesa1/distancia] = 67.30[0m
+[0;32mI (34272) SENSORES_MQTT: MQTT → [mesa2/lux] = 604.80[0m
+[0;32mI (34282) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (34282) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (34292) SENSORES_MQTT: Mesa1 -> Lux: 625.80 lx | Dist min: 67.30 cm[0m
+[0;32mI (34292) SENSORES_MQTT: Mesa2 -> Lux: 604.80 lx | Dist min: 819.00 cm[0m
+[0;32mI (34302) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (34312) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (36052) SENSORES_MQTT: MQTT → [mesa1/lux] = 623.02[0m
+[0;32mI (36052) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (36052) SENSORES_MQTT: MQTT → [mesa2/lux] = 602.11[0m
+[0;32mI (36062) SENSORES_MQTT: MQTT → [mesa2/distancia] = 17.70[0m
+[0;32mI (36062) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (36072) SENSORES_MQTT: Mesa1 -> Lux: 623.02 lx | Dist min: 819.00 cm[0m
+[0;32mI (36072) SENSORES_MQTT: Mesa2 -> Lux: 602.11 lx | Dist min: 17.70 cm[0m
+[0;32mI (36082) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (36092) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (37812) SENSORES_MQTT: MQTT → [mesa1/lux] = 625.80[0m
+[0;32mI (37812) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.10[0m
+[0;32mI (37812) SENSORES_MQTT: MQTT → [mesa2/lux] = 604.80[0m
+[0;32mI (37822) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (37822) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (37832) SENSORES_MQTT: Mesa1 -> Lux: 625.80 lx | Dist min: 819.10 cm[0m
+[0;32mI (37832) SENSORES_MQTT: Mesa2 -> Lux: 604.80 lx | Dist min: 819.00 cm[0m
+[0;32mI (37842) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (37852) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (39582) SENSORES_MQTT: MQTT → [mesa1/lux] = 618.85[0m
+[0;32mI (39582) SENSORES_MQTT: MQTT → [mesa1/distancia] = 77.30[0m
+[0;32mI (39582) SENSORES_MQTT: MQTT → [mesa2/lux] = 598.08[0m
+[0;32mI (39592) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (39592) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (39602) SENSORES_MQTT: Mesa1 -> Lux: 618.85 lx | Dist min: 77.30 cm[0m
+[0;32mI (39602) SENSORES_MQTT: Mesa2 -> Lux: 598.08 lx | Dist min: 819.00 cm[0m
+[0;32mI (39612) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (39622) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (41362) SENSORES_MQTT: MQTT → [mesa1/lux] = 618.85[0m
+[0;32mI (41362) SENSORES_MQTT: MQTT → [mesa1/distancia] = 76.00[0m
+[0;32mI (41362) SENSORES_MQTT: MQTT → [mesa2/lux] = 598.08[0m
+[0;32mI (41372) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (41372) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (41382) SENSORES_MQTT: Mesa1 -> Lux: 618.85 lx | Dist min: 76.00 cm[0m
+[0;32mI (41382) SENSORES_MQTT: Mesa2 -> Lux: 598.08 lx | Dist min: 819.00 cm[0m
+[0;32mI (41392) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (41402) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (43132) SENSORES_MQTT: MQTT → [mesa1/lux] = 623.02[0m
+[0;32mI (43132) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (43132) SENSORES_MQTT: MQTT → [mesa2/lux] = 602.11[0m
+[0;32mI (43142) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (43142) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (43152) SENSORES_MQTT: Mesa1 -> Lux: 623.02 lx | Dist min: 819.00 cm[0m
+[0;32mI (43162) SENSORES_MQTT: Mesa2 -> Lux: 602.11 lx | Dist min: 819.00 cm[0m
+[0;32mI (43162) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (43172) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (44892) SENSORES_MQTT: MQTT → [mesa1/lux] = 623.02[0m
+[0;32mI (44892) SENSORES_MQTT: MQTT → [mesa1/distancia] = 56.70[0m
+[0;32mI (44892) SENSORES_MQTT: MQTT → [mesa2/lux] = 602.11[0m
+[0;32mI (44902) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (44902) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (44912) SENSORES_MQTT: Mesa1 -> Lux: 623.02 lx | Dist min: 56.70 cm[0m
+[0;32mI (44912) SENSORES_MQTT: Mesa2 -> Lux: 602.11 lx | Dist min: 819.00 cm[0m
+[0;32mI (44922) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (44932) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (46642) SENSORES_MQTT: MQTT → [mesa1/lux] = 621.63[0m
+[0;32mI (46642) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (46642) SENSORES_MQTT: MQTT → [mesa2/lux] = 600.77[0m
+[0;32mI (46652) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (46652) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (46662) SENSORES_MQTT: Mesa1 -> Lux: 621.63 lx | Dist min: 819.00 cm[0m
+[0;32mI (46672) SENSORES_MQTT: Mesa2 -> Lux: 600.77 lx | Dist min: 819.00 cm[0m
+[0;32mI (46672) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (46682) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (48422) SENSORES_MQTT: MQTT → [mesa1/lux] = 624.41[0m
+[0;32mI (48422) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (48422) SENSORES_MQTT: MQTT → [mesa2/lux] = 603.46[0m
+[0;32mI (48432) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (48432) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (48442) SENSORES_MQTT: Mesa1 -> Lux: 624.41 lx | Dist min: 819.00 cm[0m
+[0;32mI (48452) SENSORES_MQTT: Mesa2 -> Lux: 603.46 lx | Dist min: 819.00 cm[0m
+[0;32mI (48452) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (48462) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (50192) SENSORES_MQTT: MQTT → [mesa1/lux] = 618.85[0m
+[0;32mI (50192) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (50192) SENSORES_MQTT: MQTT → [mesa2/lux] = 598.08[0m
+[0;32mI (50202) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (50202) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (50212) SENSORES_MQTT: Mesa1 -> Lux: 618.85 lx | Dist min: 819.00 cm[0m
+[0;32mI (50222) SENSORES_MQTT: Mesa2 -> Lux: 598.08 lx | Dist min: 819.00 cm[0m
+[0;32mI (50222) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (50232) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (51962) SENSORES_MQTT: MQTT → [mesa1/lux] = 617.46[0m
+[0;32mI (51962) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (51962) SENSORES_MQTT: MQTT → [mesa2/lux] = 596.74[0m
+[0;32mI (51972) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (51972) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (51982) SENSORES_MQTT: Mesa1 -> Lux: 617.46 lx | Dist min: 819.00 cm[0m
+[0;32mI (51992) SENSORES_MQTT: Mesa2 -> Lux: 596.74 lx | Dist min: 819.00 cm[0m
+[0;32mI (51992) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (52002) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (53732) SENSORES_MQTT: MQTT → [mesa1/lux] = 620.24[0m
+[0;32mI (53732) SENSORES_MQTT: MQTT → [mesa1/distancia] = 75.30[0m
+[0;32mI (53732) SENSORES_MQTT: MQTT → [mesa2/lux] = 599.42[0m
+[0;32mI (53742) SENSORES_MQTT: MQTT → [mesa2/distancia] = 37.30[0m
+[0;32mI (53742) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (53752) SENSORES_MQTT: Mesa1 -> Lux: 620.24 lx | Dist min: 75.30 cm[0m
+[0;32mI (53752) SENSORES_MQTT: Mesa2 -> Lux: 599.42 lx | Dist min: 37.30 cm[0m
+[0;32mI (53762) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (53772) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (55512) SENSORES_MQTT: MQTT → [mesa1/lux] = 618.85[0m
+[0;32mI (55512) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (55512) SENSORES_MQTT: MQTT → [mesa2/lux] = 598.08[0m
+[0;32mI (55522) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (55522) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (55532) SENSORES_MQTT: Mesa1 -> Lux: 618.85 lx | Dist min: 819.00 cm[0m
+[0;32mI (55532) SENSORES_MQTT: Mesa2 -> Lux: 598.08 lx | Dist min: 819.00 cm[0m
+[0;32mI (55542) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (55552) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (57262) SENSORES_MQTT: MQTT → [mesa1/lux] = 618.85[0m
+[0;32mI (57262) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (57262) SENSORES_MQTT: MQTT → [mesa2/lux] = 598.08[0m
+[0;32mI (57272) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (57272) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (57282) SENSORES_MQTT: Mesa1 -> Lux: 618.85 lx | Dist min: 819.00 cm[0m
+[0;32mI (57292) SENSORES_MQTT: Mesa2 -> Lux: 598.08 lx | Dist min: 819.00 cm[0m
+[0;32mI (57292) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (57302) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (59042) SENSORES_MQTT: MQTT → [mesa1/lux] = 620.24[0m
+[0;32mI (59042) SENSORES_MQTT: MQTT → [mesa1/distancia] = 79.10[0m
+[0;32mI (59042) SENSORES_MQTT: MQTT → [mesa2/lux] = 599.42[0m
+[0;32mI (59052) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (59052) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (59062) SENSORES_MQTT: Mesa1 -> Lux: 620.24 lx | Dist min: 79.10 cm[0m
+[0;32mI (59072) SENSORES_MQTT: Mesa2 -> Lux: 599.42 lx | Dist min: 819.00 cm[0m
+[0;32mI (59072) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (59082) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (60782) SENSORES_MQTT: MQTT → [mesa1/lux] = 620.24[0m
+[0;32mI (60782) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (60782) SENSORES_MQTT: MQTT → [mesa2/lux] = 599.42[0m
+[0;32mI (60792) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (60792) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (60802) SENSORES_MQTT: Mesa1 -> Lux: 620.24 lx | Dist min: 819.00 cm[0m
+[0;32mI (60802) SENSORES_MQTT: Mesa2 -> Lux: 599.42 lx | Dist min: 819.00 cm[0m
+[0;32mI (60812) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (60822) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (62522) SENSORES_MQTT: MQTT → [mesa1/lux] = 620.24[0m
+[0;32mI (62522) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (62522) SENSORES_MQTT: MQTT → [mesa2/lux] = 599.42[0m
+[0;32mI (62532) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (62532) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (62542) SENSORES_MQTT: Mesa1 -> Lux: 620.24 lx | Dist min: 819.00 cm[0m
+[0;32mI (62552) SENSORES_MQTT: Mesa2 -> Lux: 599.42 lx | Dist min: 819.00 cm[0m
+[0;32mI (62552) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (62562) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (64312) SENSORES_MQTT: MQTT → [mesa1/lux] = 620.24[0m
+[0;32mI (64312) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (64312) SENSORES_MQTT: MQTT → [mesa2/lux] = 599.42[0m
+[0;32mI (64322) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (64322) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (64332) SENSORES_MQTT: Mesa1 -> Lux: 620.24 lx | Dist min: 819.00 cm[0m
+[0;32mI (64342) SENSORES_MQTT: Mesa2 -> Lux: 599.42 lx | Dist min: 819.00 cm[0m
+[0;32mI (64342) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (64352) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (66092) SENSORES_MQTT: MQTT → [mesa1/lux] = 618.85[0m
+[0;32mI (66092) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (66092) SENSORES_MQTT: MQTT → [mesa2/lux] = 598.08[0m
+[0;32mI (66102) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (66102) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (66112) SENSORES_MQTT: Mesa1 -> Lux: 618.85 lx | Dist min: 819.00 cm[0m
+[0;32mI (66122) SENSORES_MQTT: Mesa2 -> Lux: 598.08 lx | Dist min: 819.00 cm[0m
+[0;32mI (66122) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (66132) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (67832) SENSORES_MQTT: MQTT → [mesa1/lux] = 617.46[0m
+[0;32mI (67832) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (67832) SENSORES_MQTT: MQTT → [mesa2/lux] = 596.74[0m
+[0;32mI (67842) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (67842) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (67852) SENSORES_MQTT: Mesa1 -> Lux: 617.46 lx | Dist min: 819.00 cm[0m
+[0;32mI (67862) SENSORES_MQTT: Mesa2 -> Lux: 596.74 lx | Dist min: 819.00 cm[0m
+[0;32mI (67862) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (67872) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (69612) SENSORES_MQTT: MQTT → [mesa1/lux] = 617.46[0m
+[0;32mI (69612) SENSORES_MQTT: MQTT → [mesa1/distancia] = 69.60[0m
+[0;32mI (69612) SENSORES_MQTT: MQTT → [mesa2/lux] = 596.74[0m
+[0;32mI (69622) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (69622) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (69632) SENSORES_MQTT: Mesa1 -> Lux: 617.46 lx | Dist min: 69.60 cm[0m
+[0;32mI (69632) SENSORES_MQTT: Mesa2 -> Lux: 596.74 lx | Dist min: 819.00 cm[0m
+[0;32mI (69642) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (69652) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (71372) SENSORES_MQTT: MQTT → [mesa1/lux] = 618.85[0m
+[0;32mI (71372) SENSORES_MQTT: MQTT → [mesa1/distancia] = 70.10[0m
+[0;32mI (71372) SENSORES_MQTT: MQTT → [mesa2/lux] = 598.08[0m
+[0;32mI (71382) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (71382) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (71392) SENSORES_MQTT: Mesa1 -> Lux: 618.85 lx | Dist min: 70.10 cm[0m
+[0;32mI (71392) SENSORES_MQTT: Mesa2 -> Lux: 598.08 lx | Dist min: 819.00 cm[0m
+[0;32mI (71402) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (71412) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (73142) SENSORES_MQTT: MQTT → [mesa1/lux] = 617.46[0m
+[0;32mI (73142) SENSORES_MQTT: MQTT → [mesa1/distancia] = 61.90[0m
+[0;32mI (73142) SENSORES_MQTT: MQTT → [mesa2/lux] = 596.74[0m
+[0;32mI (73152) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (73152) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (73162) SENSORES_MQTT: Mesa1 -> Lux: 617.46 lx | Dist min: 61.90 cm[0m
+[0;32mI (73162) SENSORES_MQTT: Mesa2 -> Lux: 596.74 lx | Dist min: 819.00 cm[0m
+[0;32mI (73172) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (73182) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (74892) SENSORES_MQTT: MQTT → [mesa1/lux] = 617.46[0m
+[0;32mI (74892) SENSORES_MQTT: MQTT → [mesa1/distancia] = 69.10[0m
+[0;32mI (74892) SENSORES_MQTT: MQTT → [mesa2/lux] = 596.74[0m
+[0;32mI (74902) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (74902) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (74912) SENSORES_MQTT: Mesa1 -> Lux: 617.46 lx | Dist min: 69.10 cm[0m
+[0;32mI (74912) SENSORES_MQTT: Mesa2 -> Lux: 596.74 lx | Dist min: 819.00 cm[0m
+[0;32mI (74922) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (74932) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (76672) SENSORES_MQTT: MQTT → [mesa1/lux] = 617.46[0m
+[0;32mI (76672) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (76672) SENSORES_MQTT: MQTT → [mesa2/lux] = 596.74[0m
+[0;32mI (76682) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (76682) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (76692) SENSORES_MQTT: Mesa1 -> Lux: 617.46 lx | Dist min: 819.00 cm[0m
+[0;32mI (76692) SENSORES_MQTT: Mesa2 -> Lux: 596.74 lx | Dist min: 819.00 cm[0m
+[0;32mI (76702) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (76712) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (78432) SENSORES_MQTT: MQTT → [mesa1/lux] = 613.28[0m
+[0;32mI (78432) SENSORES_MQTT: MQTT → [mesa1/distancia] = 66.30[0m
+[0;32mI (78432) SENSORES_MQTT: MQTT → [mesa2/lux] = 592.70[0m
+[0;32mI (78442) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (78442) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (78452) SENSORES_MQTT: Mesa1 -> Lux: 613.28 lx | Dist min: 66.30 cm[0m
+[0;32mI (78462) SENSORES_MQTT: Mesa2 -> Lux: 592.70 lx | Dist min: 819.00 cm[0m
+[0;32mI (78462) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (78472) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (80182) SENSORES_MQTT: MQTT → [mesa1/lux] = 611.89[0m
+[0;32mI (80182) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (80182) SENSORES_MQTT: MQTT → [mesa2/lux] = 591.36[0m
+[0;32mI (80192) SENSORES_MQTT: MQTT → [mesa2/distancia] = 19.70[0m
+[0;32mI (80192) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (80202) SENSORES_MQTT: Mesa1 -> Lux: 611.89 lx | Dist min: 819.00 cm[0m
+[0;32mI (80202) SENSORES_MQTT: Mesa2 -> Lux: 591.36 lx | Dist min: 19.70 cm[0m
+[0;32mI (80212) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (80222) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (81932) SENSORES_MQTT: MQTT → [mesa1/lux] = 618.85[0m
+[0;32mI (81932) SENSORES_MQTT: MQTT → [mesa1/distancia] = 76.80[0m
+[0;32mI (81932) SENSORES_MQTT: MQTT → [mesa2/lux] = 598.08[0m
+[0;32mI (81942) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (81942) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (81952) SENSORES_MQTT: Mesa1 -> Lux: 618.85 lx | Dist min: 76.80 cm[0m
+[0;32mI (81952) SENSORES_MQTT: Mesa2 -> Lux: 598.08 lx | Dist min: 819.00 cm[0m
+[0;32mI (81962) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (81972) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (83672) SENSORES_MQTT: MQTT → [mesa1/lux] = 617.46[0m
+[0;32mI (83672) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (83672) SENSORES_MQTT: MQTT → [mesa2/lux] = 596.74[0m
+[0;32mI (83682) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (83682) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (83692) SENSORES_MQTT: Mesa1 -> Lux: 617.46 lx | Dist min: 819.00 cm[0m
+[0;32mI (83702) SENSORES_MQTT: Mesa2 -> Lux: 596.74 lx | Dist min: 819.00 cm[0m
+[0;32mI (83702) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (83712) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (85442) SENSORES_MQTT: MQTT → [mesa1/lux] = 614.67[0m
+[0;32mI (85442) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (85442) SENSORES_MQTT: MQTT → [mesa2/lux] = 594.05[0m
+[0;32mI (85452) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (85452) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (85462) SENSORES_MQTT: Mesa1 -> Lux: 614.67 lx | Dist min: 819.00 cm[0m
+[0;32mI (85472) SENSORES_MQTT: Mesa2 -> Lux: 594.05 lx | Dist min: 819.00 cm[0m
+[0;32mI (85472) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (85482) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (87212) SENSORES_MQTT: MQTT → [mesa1/lux] = 618.85[0m
+[0;32mI (87212) SENSORES_MQTT: MQTT → [mesa1/distancia] = 73.90[0m
+[0;32mI (87212) SENSORES_MQTT: MQTT → [mesa2/lux] = 598.08[0m
+[0;32mI (87222) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (87222) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (87232) SENSORES_MQTT: Mesa1 -> Lux: 618.85 lx | Dist min: 73.90 cm[0m
+[0;32mI (87232) SENSORES_MQTT: Mesa2 -> Lux: 598.08 lx | Dist min: 819.00 cm[0m
+[0;32mI (87242) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (87252) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (88962) SENSORES_MQTT: MQTT → [mesa1/lux] = 611.89[0m
+[0;32mI (88962) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (88962) SENSORES_MQTT: MQTT → [mesa2/lux] = 591.36[0m
+[0;32mI (88972) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (88972) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (88982) SENSORES_MQTT: Mesa1 -> Lux: 611.89 lx | Dist min: 819.00 cm[0m
+[0;32mI (88982) SENSORES_MQTT: Mesa2 -> Lux: 591.36 lx | Dist min: 819.00 cm[0m
+[0;32mI (88992) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (89002) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (90742) SENSORES_MQTT: MQTT → [mesa1/lux] = 613.28[0m
+[0;32mI (90742) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (90742) SENSORES_MQTT: MQTT → [mesa2/lux] = 592.70[0m
+[0;32mI (90752) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (90752) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (90762) SENSORES_MQTT: Mesa1 -> Lux: 613.28 lx | Dist min: 819.00 cm[0m
+[0;32mI (90772) SENSORES_MQTT: Mesa2 -> Lux: 592.70 lx | Dist min: 819.00 cm[0m
+[0;32mI (90772) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (90782) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (92502) SENSORES_MQTT: MQTT → [mesa1/lux] = 614.67[0m
+[0;32mI (92502) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (92502) SENSORES_MQTT: MQTT → [mesa2/lux] = 594.05[0m
+[0;32mI (92512) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (92512) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (92522) SENSORES_MQTT: Mesa1 -> Lux: 614.67 lx | Dist min: 819.00 cm[0m
+[0;32mI (92532) SENSORES_MQTT: Mesa2 -> Lux: 594.05 lx | Dist min: 819.00 cm[0m
+[0;32mI (92532) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (92542) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (94242) SENSORES_MQTT: MQTT → [mesa1/lux] = 617.46[0m
+[0;32mI (94242) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (94242) SENSORES_MQTT: MQTT → [mesa2/lux] = 596.74[0m
+[0;32mI (94252) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (94252) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (94262) SENSORES_MQTT: Mesa1 -> Lux: 617.46 lx | Dist min: 819.00 cm[0m
+[0;32mI (94262) SENSORES_MQTT: Mesa2 -> Lux: 596.74 lx | Dist min: 819.00 cm[0m
+[0;32mI (94272) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (94282) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (95992) SENSORES_MQTT: MQTT → [mesa1/lux] = 616.07[0m
+[0;32mI (95992) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (95992) SENSORES_MQTT: MQTT → [mesa2/lux] = 595.39[0m
+[0;32mI (96002) SENSORES_MQTT: MQTT → [mesa2/distancia] = 60.60[0m
+[0;32mI (96002) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (96012) SENSORES_MQTT: Mesa1 -> Lux: 616.07 lx | Dist min: 819.00 cm[0m
+[0;32mI (96022) SENSORES_MQTT: Mesa2 -> Lux: 595.39 lx | Dist min: 60.60 cm[0m
+[0;32mI (96022) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (96032) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (97752) SENSORES_MQTT: MQTT → [mesa1/lux] = 611.89[0m
+[0;32mI (97752) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (97752) SENSORES_MQTT: MQTT → [mesa2/lux] = 591.36[0m
+[0;32mI (97762) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (97762) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (97772) SENSORES_MQTT: Mesa1 -> Lux: 611.89 lx | Dist min: 819.00 cm[0m
+[0;32mI (97782) SENSORES_MQTT: Mesa2 -> Lux: 591.36 lx | Dist min: 819.00 cm[0m
+[0;32mI (97782) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (97792) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (99532) SENSORES_MQTT: MQTT → [mesa1/lux] = 616.07[0m
+[0;32mI (99532) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (99532) SENSORES_MQTT: MQTT → [mesa2/lux] = 595.39[0m
+[0;32mI (99542) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (99542) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (99552) SENSORES_MQTT: Mesa1 -> Lux: 616.07 lx | Dist min: 819.00 cm[0m
+[0;32mI (99552) SENSORES_MQTT: Mesa2 -> Lux: 595.39 lx | Dist min: 819.00 cm[0m
+[0;32mI (99562) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (99572) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (101272) SENSORES_MQTT: MQTT → [mesa1/lux] = 610.50[0m
+[0;32mI (101272) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (101272) SENSORES_MQTT: MQTT → [mesa2/lux] = 590.02[0m
+[0;32mI (101282) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (101282) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (101292) SENSORES_MQTT: Mesa1 -> Lux: 610.50 lx | Dist min: 819.00 cm[0m
+[0;32mI (101302) SENSORES_MQTT: Mesa2 -> Lux: 590.02 lx | Dist min: 819.00 cm[0m
+[0;32mI (101302) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (101312) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (103022) SENSORES_MQTT: MQTT → [mesa1/lux] = 616.07[0m
+[0;32mI (103022) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (103022) SENSORES_MQTT: MQTT → [mesa2/lux] = 595.39[0m
+[0;32mI (103032) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (103032) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (103042) SENSORES_MQTT: Mesa1 -> Lux: 616.07 lx | Dist min: 819.00 cm[0m
+[0;32mI (103052) SENSORES_MQTT: Mesa2 -> Lux: 595.39 lx | Dist min: 819.00 cm[0m
+[0;32mI (103052) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (103062) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (104812) SENSORES_MQTT: MQTT → [mesa1/lux] = 611.89[0m
+[0;32mI (104812) SENSORES_MQTT: MQTT → [mesa1/distancia] = 75.80[0m
+[0;32mI (104812) SENSORES_MQTT: MQTT → [mesa2/lux] = 591.36[0m
+[0;32mI (104822) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (104822) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (104832) SENSORES_MQTT: Mesa1 -> Lux: 611.89 lx | Dist min: 75.80 cm[0m
+[0;32mI (104842) SENSORES_MQTT: Mesa2 -> Lux: 591.36 lx | Dist min: 819.00 cm[0m
+[0;32mI (104842) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (104852) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (106572) SENSORES_MQTT: MQTT → [mesa1/lux] = 618.85[0m
+[0;32mI (106572) SENSORES_MQTT: MQTT → [mesa1/distancia] = 79.30[0m
+[0;32mI (106572) SENSORES_MQTT: MQTT → [mesa2/lux] = 598.08[0m
+[0;32mI (106582) SENSORES_MQTT: MQTT → [mesa2/distancia] = 10.00[0m
+[0;32mI (106582) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (106592) SENSORES_MQTT: Mesa1 -> Lux: 618.85 lx | Dist min: 79.30 cm[0m
+[0;32mI (106602) SENSORES_MQTT: Mesa2 -> Lux: 598.08 lx | Dist min: 10.00 cm[0m
+[0;32mI (106602) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (106612) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (108352) SENSORES_MQTT: MQTT → [mesa1/lux] = 620.24[0m
+[0;32mI (108352) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (108352) SENSORES_MQTT: MQTT → [mesa2/lux] = 599.42[0m
+[0;32mI (108362) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (108362) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (108372) SENSORES_MQTT: Mesa1 -> Lux: 620.24 lx | Dist min: 819.00 cm[0m
+[0;32mI (108382) SENSORES_MQTT: Mesa2 -> Lux: 599.42 lx | Dist min: 819.00 cm[0m
+[0;32mI (108382) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (108392) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (110122) SENSORES_MQTT: MQTT → [mesa1/lux] = 614.67[0m
+[0;32mI (110122) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (110122) SENSORES_MQTT: MQTT → [mesa2/lux] = 594.05[0m
+[0;32mI (110132) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (110132) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (110142) SENSORES_MQTT: Mesa1 -> Lux: 614.67 lx | Dist min: 819.00 cm[0m
+[0;32mI (110152) SENSORES_MQTT: Mesa2 -> Lux: 594.05 lx | Dist min: 819.00 cm[0m
+[0;32mI (110152) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (110162) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (111892) SENSORES_MQTT: MQTT → [mesa1/lux] = 614.67[0m
+[0;32mI (111892) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (111892) SENSORES_MQTT: MQTT → [mesa2/lux] = 594.05[0m
+[0;32mI (111902) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (111902) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (111912) SENSORES_MQTT: Mesa1 -> Lux: 614.67 lx | Dist min: 819.00 cm[0m
+[0;32mI (111922) SENSORES_MQTT: Mesa2 -> Lux: 594.05 lx | Dist min: 819.00 cm[0m
+[0;32mI (111922) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (111932) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (113612) SENSORES_MQTT: MQTT → [mesa1/lux] = 620.24[0m
+[0;32mI (113612) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (113612) SENSORES_MQTT: MQTT → [mesa2/lux] = 599.42[0m
+[0;32mI (113622) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (113622) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (113632) SENSORES_MQTT: Mesa1 -> Lux: 620.24 lx | Dist min: 819.00 cm[0m
+[0;32mI (113642) SENSORES_MQTT: Mesa2 -> Lux: 599.42 lx | Dist min: 819.00 cm[0m
+[0;32mI (113642) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (113652) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (115372) SENSORES_MQTT: MQTT → [mesa1/lux] = 621.63[0m
+[0;32mI (115372) SENSORES_MQTT: MQTT → [mesa1/distancia] = 81.90[0m
+[0;32mI (115372) SENSORES_MQTT: MQTT → [mesa2/lux] = 600.77[0m
+[0;32mI (115382) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (115382) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (115392) SENSORES_MQTT: Mesa1 -> Lux: 621.63 lx | Dist min: 81.90 cm[0m
+[0;32mI (115402) SENSORES_MQTT: Mesa2 -> Lux: 600.77 lx | Dist min: 819.00 cm[0m
+[0;32mI (115402) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (115412) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (117132) SENSORES_MQTT: MQTT → [mesa1/lux] = 617.46[0m
+[0;32mI (117132) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (117132) SENSORES_MQTT: MQTT → [mesa2/lux] = 596.74[0m
+[0;32mI (117142) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (117142) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (117152) SENSORES_MQTT: Mesa1 -> Lux: 617.46 lx | Dist min: 819.00 cm[0m
+[0;32mI (117162) SENSORES_MQTT: Mesa2 -> Lux: 596.74 lx | Dist min: 819.00 cm[0m
+[0;32mI (117172) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (117172) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (118882) SENSORES_MQTT: MQTT → [mesa1/lux] = 618.85[0m
+[0;32mI (118882) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (118882) SENSORES_MQTT: MQTT → [mesa2/lux] = 598.08[0m
+[0;32mI (118892) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (118892) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (118902) SENSORES_MQTT: Mesa1 -> Lux: 618.85 lx | Dist min: 819.00 cm[0m
+[0;32mI (118912) SENSORES_MQTT: Mesa2 -> Lux: 598.08 lx | Dist min: 819.00 cm[0m
+[0;32mI (118912) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (118922) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (120652) SENSORES_MQTT: MQTT → [mesa1/lux] = 618.85[0m
+[0;32mI (120652) SENSORES_MQTT: MQTT → [mesa1/distancia] = 94.40[0m
+[0;32mI (120652) SENSORES_MQTT: MQTT → [mesa2/lux] = 598.08[0m
+[0;32mI (120662) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (120662) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (120672) SENSORES_MQTT: Mesa1 -> Lux: 618.85 lx | Dist min: 94.40 cm[0m
+[0;32mI (120682) SENSORES_MQTT: Mesa2 -> Lux: 598.08 lx | Dist min: 819.00 cm[0m
+[0;32mI (120682) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (120692) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (122422) SENSORES_MQTT: MQTT → [mesa1/lux] = 614.67[0m
+[0;32mI (122422) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (122422) SENSORES_MQTT: MQTT → [mesa2/lux] = 594.05[0m
+[0;32mI (122432) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (122432) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (122442) SENSORES_MQTT: Mesa1 -> Lux: 614.67 lx | Dist min: 819.00 cm[0m
+[0;32mI (122452) SENSORES_MQTT: Mesa2 -> Lux: 594.05 lx | Dist min: 819.00 cm[0m
+[0;32mI (122452) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (122462) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (124212) SENSORES_MQTT: MQTT → [mesa1/lux] = 614.67[0m
+[0;32mI (124212) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.10[0m
+[0;32mI (124212) SENSORES_MQTT: MQTT → [mesa2/lux] = 594.05[0m
+[0;32mI (124222) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (124222) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (124232) SENSORES_MQTT: Mesa1 -> Lux: 614.67 lx | Dist min: 819.10 cm[0m
+[0;32mI (124242) SENSORES_MQTT: Mesa2 -> Lux: 594.05 lx | Dist min: 819.00 cm[0m
+[0;32mI (124242) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (124252) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (125982) SENSORES_MQTT: MQTT → [mesa1/lux] = 618.85[0m
+[0;32mI (125982) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (125982) SENSORES_MQTT: MQTT → [mesa2/lux] = 598.08[0m
+[0;32mI (125992) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (125992) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (126002) SENSORES_MQTT: Mesa1 -> Lux: 618.85 lx | Dist min: 819.00 cm[0m
+[0;32mI (126012) SENSORES_MQTT: Mesa2 -> Lux: 598.08 lx | Dist min: 819.00 cm[0m
+[0;32mI (126012) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (126022) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (127742) SENSORES_MQTT: MQTT → [mesa1/lux] = 610.50[0m
+[0;32mI (127742) SENSORES_MQTT: MQTT → [mesa1/distancia] = 88.10[0m
+[0;32mI (127742) SENSORES_MQTT: MQTT → [mesa2/lux] = 590.02[0m
+[0;32mI (127752) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (127752) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (127762) SENSORES_MQTT: Mesa1 -> Lux: 610.50 lx | Dist min: 88.10 cm[0m
+[0;32mI (127772) SENSORES_MQTT: Mesa2 -> Lux: 590.02 lx | Dist min: 819.00 cm[0m
+[0;32mI (127772) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (127782) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (129522) SENSORES_MQTT: MQTT → [mesa1/lux] = 614.67[0m
+[0;32mI (129522) SENSORES_MQTT: MQTT → [mesa1/distancia] = 19.10[0m
+[0;32mI (129522) SENSORES_MQTT: MQTT → [mesa2/lux] = 594.05[0m
+[0;32mI (129532) SENSORES_MQTT: MQTT → [mesa2/distancia] = 95.60[0m
+[0;32mI (129532) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (129542) SENSORES_MQTT: Mesa1 -> Lux: 614.67 lx | Dist min: 19.10 cm[0m
+[0;32mI (129552) SENSORES_MQTT: Mesa2 -> Lux: 594.05 lx | Dist min: 95.60 cm[0m
+[0;32mI (129552) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (129562) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (131252) SENSORES_MQTT: MQTT → [mesa1/lux] = 618.85[0m
+[0;32mI (131252) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (131252) SENSORES_MQTT: MQTT → [mesa2/lux] = 598.08[0m
+[0;32mI (131262) SENSORES_MQTT: MQTT → [mesa2/distancia] = 73.00[0m
+[0;32mI (131262) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (131272) SENSORES_MQTT: Mesa1 -> Lux: 618.85 lx | Dist min: 819.00 cm[0m
+[0;32mI (131282) SENSORES_MQTT: Mesa2 -> Lux: 598.08 lx | Dist min: 73.00 cm[0m
+[0;32mI (131282) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (131292) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (133032) SENSORES_MQTT: MQTT → [mesa1/lux] = 617.46[0m
+[0;32mI (133032) SENSORES_MQTT: MQTT → [mesa1/distancia] = 87.90[0m
+[0;32mI (133032) SENSORES_MQTT: MQTT → [mesa2/lux] = 596.74[0m
+[0;32mI (133042) SENSORES_MQTT: MQTT → [mesa2/distancia] = 68.60[0m
+[0;32mI (133042) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (133052) SENSORES_MQTT: Mesa1 -> Lux: 617.46 lx | Dist min: 87.90 cm[0m
+[0;32mI (133062) SENSORES_MQTT: Mesa2 -> Lux: 596.74 lx | Dist min: 68.60 cm[0m
+[0;32mI (133062) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (133072) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (134792) SENSORES_MQTT: MQTT → [mesa1/lux] = 610.50[0m
+[0;32mI (134792) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (134792) SENSORES_MQTT: MQTT → [mesa2/lux] = 590.02[0m
+[0;32mI (134802) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (134802) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (134812) SENSORES_MQTT: Mesa1 -> Lux: 610.50 lx | Dist min: 819.00 cm[0m
+[0;32mI (134822) SENSORES_MQTT: Mesa2 -> Lux: 590.02 lx | Dist min: 819.00 cm[0m
+[0;32mI (134822) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (134832) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (136542) SENSORES_MQTT: MQTT → [mesa1/lux] = 616.07[0m
+[0;32mI (136542) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (136542) SENSORES_MQTT: MQTT → [mesa2/lux] = 595.39[0m
+[0;32mI (136552) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (136552) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (136562) SENSORES_MQTT: Mesa1 -> Lux: 616.07 lx | Dist min: 819.00 cm[0m
+[0;32mI (136572) SENSORES_MQTT: Mesa2 -> Lux: 595.39 lx | Dist min: 819.00 cm[0m
+[0;32mI (136572) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (136582) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (138292) SENSORES_MQTT: MQTT → [mesa1/lux] = 613.28[0m
+[0;32mI (138292) SENSORES_MQTT: MQTT → [mesa1/distancia] = 98.00[0m
+[0;32mI (138292) SENSORES_MQTT: MQTT → [mesa2/lux] = 592.70[0m
+[0;32mI (138302) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (138302) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (138312) SENSORES_MQTT: Mesa1 -> Lux: 613.28 lx | Dist min: 98.00 cm[0m
+[0;32mI (138322) SENSORES_MQTT: Mesa2 -> Lux: 592.70 lx | Dist min: 819.00 cm[0m
+[0;32mI (138322) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (138332) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (140062) SENSORES_MQTT: MQTT → [mesa1/lux] = 616.07[0m
+[0;32mI (140062) SENSORES_MQTT: MQTT → [mesa1/distancia] = 101.30[0m
+[0;32mI (140062) SENSORES_MQTT: MQTT → [mesa2/lux] = 595.39[0m
+[0;32mI (140072) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (140072) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (140082) SENSORES_MQTT: Mesa1 -> Lux: 616.07 lx | Dist min: 101.30 cm[0m
+[0;32mI (140092) SENSORES_MQTT: Mesa2 -> Lux: 595.39 lx | Dist min: 819.00 cm[0m
+[0;32mI (140092) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (140102) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (141842) SENSORES_MQTT: MQTT → [mesa1/lux] = 616.07[0m
+[0;32mI (141842) SENSORES_MQTT: MQTT → [mesa1/distancia] = 104.00[0m
+[0;32mI (141842) SENSORES_MQTT: MQTT → [mesa2/lux] = 595.39[0m
+[0;32mI (141852) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (141852) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (141862) SENSORES_MQTT: Mesa1 -> Lux: 616.07 lx | Dist min: 104.00 cm[0m
+[0;32mI (141872) SENSORES_MQTT: Mesa2 -> Lux: 595.39 lx | Dist min: 819.00 cm[0m
+[0;32mI (141872) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (141882) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (143602) SENSORES_MQTT: MQTT → [mesa1/lux] = 610.50[0m
+[0;32mI (143602) SENSORES_MQTT: MQTT → [mesa1/distancia] = 105.10[0m
+[0;32mI (143602) SENSORES_MQTT: MQTT → [mesa2/lux] = 590.02[0m
+[0;32mI (143612) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (143612) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (143622) SENSORES_MQTT: Mesa1 -> Lux: 610.50 lx | Dist min: 105.10 cm[0m
+[0;32mI (143632) SENSORES_MQTT: Mesa2 -> Lux: 590.02 lx | Dist min: 819.00 cm[0m
+[0;32mI (143632) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (143642) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (145362) SENSORES_MQTT: MQTT → [mesa1/lux] = 617.46[0m
+[0;32mI (145362) SENSORES_MQTT: MQTT → [mesa1/distancia] = 102.20[0m
+[0;32mI (145362) SENSORES_MQTT: MQTT → [mesa2/lux] = 596.74[0m
+[0;32mI (145372) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (145372) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (145382) SENSORES_MQTT: Mesa1 -> Lux: 617.46 lx | Dist min: 102.20 cm[0m
+[0;32mI (145392) SENSORES_MQTT: Mesa2 -> Lux: 596.74 lx | Dist min: 819.00 cm[0m
+[0;32mI (145392) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (145402) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (147132) SENSORES_MQTT: MQTT → [mesa1/lux] = 616.07[0m
+[0;32mI (147132) SENSORES_MQTT: MQTT → [mesa1/distancia] = 97.00[0m
+[0;32mI (147132) SENSORES_MQTT: MQTT → [mesa2/lux] = 595.39[0m
+[0;32mI (147142) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (147142) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (147152) SENSORES_MQTT: Mesa1 -> Lux: 616.07 lx | Dist min: 97.00 cm[0m
+[0;32mI (147162) SENSORES_MQTT: Mesa2 -> Lux: 595.39 lx | Dist min: 819.00 cm[0m
+[0;32mI (147162) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (147172) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (148892) SENSORES_MQTT: MQTT → [mesa1/lux] = 614.67[0m
+[0;32mI (148892) SENSORES_MQTT: MQTT → [mesa1/distancia] = 95.90[0m
+[0;32mI (148892) SENSORES_MQTT: MQTT → [mesa2/lux] = 594.05[0m
+[0;32mI (148902) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (148902) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (148912) SENSORES_MQTT: Mesa1 -> Lux: 614.67 lx | Dist min: 95.90 cm[0m
+[0;32mI (148922) SENSORES_MQTT: Mesa2 -> Lux: 594.05 lx | Dist min: 819.00 cm[0m
+[0;32mI (148922) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (148932) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (150682) SENSORES_MQTT: MQTT → [mesa1/lux] = 614.67[0m
+[0;32mI (150682) SENSORES_MQTT: MQTT → [mesa1/distancia] = 80.20[0m
+[0;32mI (150682) SENSORES_MQTT: MQTT → [mesa2/lux] = 594.05[0m
+[0;32mI (150692) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (150692) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (150702) SENSORES_MQTT: Mesa1 -> Lux: 614.67 lx | Dist min: 80.20 cm[0m
+[0;32mI (150712) SENSORES_MQTT: Mesa2 -> Lux: 594.05 lx | Dist min: 819.00 cm[0m
+[0;32mI (150712) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (150722) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (152442) SENSORES_MQTT: MQTT → [mesa1/lux] = 617.46[0m
+[0;32mI (152442) SENSORES_MQTT: MQTT → [mesa1/distancia] = 84.50[0m
+[0;32mI (152442) SENSORES_MQTT: MQTT → [mesa2/lux] = 596.74[0m
+[0;32mI (152452) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (152452) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (152462) SENSORES_MQTT: Mesa1 -> Lux: 617.46 lx | Dist min: 84.50 cm[0m
+[0;32mI (152472) SENSORES_MQTT: Mesa2 -> Lux: 596.74 lx | Dist min: 819.00 cm[0m
+[0;32mI (152472) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (152482) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (154212) SENSORES_MQTT: MQTT → [mesa1/lux] = 621.63[0m
+[0;32mI (154212) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (154212) SENSORES_MQTT: MQTT → [mesa2/lux] = 600.77[0m
+[0;32mI (154222) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (154222) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (154232) SENSORES_MQTT: Mesa1 -> Lux: 621.63 lx | Dist min: 819.00 cm[0m
+[0;32mI (154242) SENSORES_MQTT: Mesa2 -> Lux: 600.77 lx | Dist min: 819.00 cm[0m
+[0;32mI (154242) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (154252) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (155962) SENSORES_MQTT: MQTT → [mesa1/lux] = 620.24[0m
+[0;32mI (155962) SENSORES_MQTT: MQTT → [mesa1/distancia] = 35.80[0m
+[0;32mI (155962) SENSORES_MQTT: MQTT → [mesa2/lux] = 599.42[0m
+[0;32mI (155972) SENSORES_MQTT: MQTT → [mesa2/distancia] = 24.00[0m
+[0;32mI (155972) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (155982) SENSORES_MQTT: Mesa1 -> Lux: 620.24 lx | Dist min: 35.80 cm[0m
+[0;32mI (155992) SENSORES_MQTT: Mesa2 -> Lux: 599.42 lx | Dist min: 24.00 cm[0m
+[0;32mI (155992) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (156002) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (157732) SENSORES_MQTT: MQTT → [mesa1/lux] = 618.85[0m
+[0;32mI (157732) SENSORES_MQTT: MQTT → [mesa1/distancia] = 65.70[0m
+[0;32mI (157732) SENSORES_MQTT: MQTT → [mesa2/lux] = 598.08[0m
+[0;32mI (157742) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (157742) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (157752) SENSORES_MQTT: Mesa1 -> Lux: 618.85 lx | Dist min: 65.70 cm[0m
+[0;32mI (157762) SENSORES_MQTT: Mesa2 -> Lux: 598.08 lx | Dist min: 819.00 cm[0m
+[0;32mI (157762) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (157772) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (159502) SENSORES_MQTT: MQTT → [mesa1/lux] = 618.85[0m
+[0;32mI (159502) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (159502) SENSORES_MQTT: MQTT → [mesa2/lux] = 598.08[0m
+[0;32mI (159512) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (159512) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (159522) SENSORES_MQTT: Mesa1 -> Lux: 618.85 lx | Dist min: 819.00 cm[0m
+[0;32mI (159532) SENSORES_MQTT: Mesa2 -> Lux: 598.08 lx | Dist min: 819.00 cm[0m
+[0;32mI (159532) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (159542) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (161262) SENSORES_MQTT: MQTT → [mesa1/lux] = 618.85[0m
+[0;32mI (161262) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (161262) SENSORES_MQTT: MQTT → [mesa2/lux] = 598.08[0m
+[0;32mI (161272) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (161272) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (161282) SENSORES_MQTT: Mesa1 -> Lux: 618.85 lx | Dist min: 819.00 cm[0m
+[0;32mI (161292) SENSORES_MQTT: Mesa2 -> Lux: 598.08 lx | Dist min: 819.00 cm[0m
+[0;32mI (161292) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (161302) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (163022) SENSORES_MQTT: MQTT → [mesa1/lux] = 618.85[0m
+[0;32mI (163022) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (163022) SENSORES_MQTT: MQTT → [mesa2/lux] = 598.08[0m
+[0;32mI (163032) SENSORES_MQTT: MQTT → [mesa2/distancia] = 15.30[0m
+[0;32mI (163032) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (163042) SENSORES_MQTT: Mesa1 -> Lux: 618.85 lx | Dist min: 819.00 cm[0m
+[0;32mI (163052) SENSORES_MQTT: Mesa2 -> Lux: 598.08 lx | Dist min: 15.30 cm[0m
+[0;32mI (163052) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (163062) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (164772) SENSORES_MQTT: MQTT → [mesa1/lux] = 618.85[0m
+[0;32mI (164772) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (164772) SENSORES_MQTT: MQTT → [mesa2/lux] = 596.74[0m
+[0;32mI (164782) SENSORES_MQTT: MQTT → [mesa2/distancia] = 30.30[0m
+[0;32mI (164782) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (164792) SENSORES_MQTT: Mesa1 -> Lux: 618.85 lx | Dist min: 819.00 cm[0m
+[0;32mI (164802) SENSORES_MQTT: Mesa2 -> Lux: 596.74 lx | Dist min: 30.30 cm[0m
+[0;32mI (164802) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (164812) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (166532) SENSORES_MQTT: MQTT → [mesa1/lux] = 616.07[0m
+[0;32mI (166532) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (166532) SENSORES_MQTT: MQTT → [mesa2/lux] = 595.39[0m
+[0;32mI (166542) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (166542) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (166552) SENSORES_MQTT: Mesa1 -> Lux: 616.07 lx | Dist min: 819.00 cm[0m
+[0;32mI (166562) SENSORES_MQTT: Mesa2 -> Lux: 595.39 lx | Dist min: 819.00 cm[0m
+[0;32mI (166562) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (166572) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (168282) SENSORES_MQTT: MQTT → [mesa1/lux] = 621.63[0m
+[0;32mI (168282) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (168282) SENSORES_MQTT: MQTT → [mesa2/lux] = 600.77[0m
+[0;32mI (168292) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (168292) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (168302) SENSORES_MQTT: Mesa1 -> Lux: 621.63 lx | Dist min: 819.00 cm[0m
+[0;32mI (168312) SENSORES_MQTT: Mesa2 -> Lux: 600.77 lx | Dist min: 819.00 cm[0m
+[0;32mI (168312) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (168322) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (170052) SENSORES_MQTT: MQTT → [mesa1/lux] = 621.63[0m
+[0;32mI (170052) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (170052) SENSORES_MQTT: MQTT → [mesa2/lux] = 600.77[0m
+[0;32mI (170062) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (170062) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (170072) SENSORES_MQTT: Mesa1 -> Lux: 621.63 lx | Dist min: 819.00 cm[0m
+[0;32mI (170082) SENSORES_MQTT: Mesa2 -> Lux: 600.77 lx | Dist min: 819.00 cm[0m
+[0;32mI (170082) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (170092) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (171822) SENSORES_MQTT: MQTT → [mesa1/lux] = 618.85[0m
+[0;32mI (171822) SENSORES_MQTT: MQTT → [mesa1/distancia] = 39.50[0m
+[0;32mI (171822) SENSORES_MQTT: MQTT → [mesa2/lux] = 598.08[0m
+[0;32mI (171832) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (171832) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (171842) SENSORES_MQTT: Mesa1 -> Lux: 618.85 lx | Dist min: 39.50 cm[0m
+[0;32mI (171852) SENSORES_MQTT: Mesa2 -> Lux: 598.08 lx | Dist min: 819.00 cm[0m
+[0;32mI (171852) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (171862) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (173592) SENSORES_MQTT: MQTT → [mesa1/lux] = 620.24[0m
+[0;32mI (173592) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (173592) SENSORES_MQTT: MQTT → [mesa2/lux] = 599.42[0m
+[0;32mI (173602) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (173602) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (173612) SENSORES_MQTT: Mesa1 -> Lux: 620.24 lx | Dist min: 819.00 cm[0m
+[0;32mI (173622) SENSORES_MQTT: Mesa2 -> Lux: 599.42 lx | Dist min: 819.00 cm[0m
+[0;32mI (173622) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (173632) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (175332) SENSORES_MQTT: MQTT → [mesa1/lux] = 614.67[0m
+[0;32mI (175332) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (175332) SENSORES_MQTT: MQTT → [mesa2/lux] = 594.05[0m
+[0;32mI (175342) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (175342) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (175352) SENSORES_MQTT: Mesa1 -> Lux: 614.67 lx | Dist min: 819.00 cm[0m
+[0;32mI (175362) SENSORES_MQTT: Mesa2 -> Lux: 594.05 lx | Dist min: 819.00 cm[0m
+[0;32mI (175362) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (175372) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (177082) SENSORES_MQTT: MQTT → [mesa1/lux] = 609.11[0m
+[0;32mI (177082) SENSORES_MQTT: MQTT → [mesa1/distancia] = 37.00[0m
+[0;32mI (177082) SENSORES_MQTT: MQTT → [mesa2/lux] = 588.67[0m
+[0;32mI (177092) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (177092) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (177102) SENSORES_MQTT: Mesa1 -> Lux: 609.11 lx | Dist min: 37.00 cm[0m
+[0;32mI (177112) SENSORES_MQTT: Mesa2 -> Lux: 588.67 lx | Dist min: 819.00 cm[0m
+[0;32mI (177112) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (177122) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (178842) SENSORES_MQTT: MQTT → [mesa1/lux] = 600.77[0m
+[0;32mI (178842) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (178842) SENSORES_MQTT: MQTT → [mesa2/lux] = 580.61[0m
+[0;32mI (178852) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (178852) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (178862) SENSORES_MQTT: Mesa1 -> Lux: 600.77 lx | Dist min: 819.00 cm[0m
+[0;32mI (178872) SENSORES_MQTT: Mesa2 -> Lux: 580.61 lx | Dist min: 819.00 cm[0m
+[0;32mI (178872) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (178882) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (180602) SENSORES_MQTT: MQTT → [mesa1/lux] = 603.55[0m
+[0;32mI (180602) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (180602) SENSORES_MQTT: MQTT → [mesa2/lux] = 583.30[0m
+[0;32mI (180612) SENSORES_MQTT: MQTT → [mesa2/distancia] = 75.00[0m
+[0;32mI (180612) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (180622) SENSORES_MQTT: Mesa1 -> Lux: 603.55 lx | Dist min: 819.00 cm[0m
+[0;32mI (180632) SENSORES_MQTT: Mesa2 -> Lux: 583.30 lx | Dist min: 75.00 cm[0m
+[0;32mI (180632) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (180642) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (182352) SENSORES_MQTT: MQTT → [mesa1/lux] = 603.55[0m
+[0;32mI (182352) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (182352) SENSORES_MQTT: MQTT → [mesa2/lux] = 583.30[0m
+[0;32mI (182362) SENSORES_MQTT: MQTT → [mesa2/distancia] = 76.00[0m
+[0;32mI (182362) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (182372) SENSORES_MQTT: Mesa1 -> Lux: 603.55 lx | Dist min: 819.00 cm[0m
+[0;32mI (182382) SENSORES_MQTT: Mesa2 -> Lux: 583.30 lx | Dist min: 76.00 cm[0m
+[0;32mI (182382) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (182392) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (184112) SENSORES_MQTT: MQTT → [mesa1/lux] = 603.55[0m
+[0;32mI (184112) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (184112) SENSORES_MQTT: MQTT → [mesa2/lux] = 583.30[0m
+[0;32mI (184122) SENSORES_MQTT: MQTT → [mesa2/distancia] = 76.40[0m
+[0;32mI (184122) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (184132) SENSORES_MQTT: Mesa1 -> Lux: 603.55 lx | Dist min: 819.00 cm[0m
+[0;32mI (184142) SENSORES_MQTT: Mesa2 -> Lux: 583.30 lx | Dist min: 76.40 cm[0m
+[0;32mI (184142) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (184152) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (185842) SENSORES_MQTT: MQTT → [mesa1/lux] = 596.60[0m
+[0;32mI (185842) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (185842) SENSORES_MQTT: MQTT → [mesa2/lux] = 576.58[0m
+[0;32mI (185852) SENSORES_MQTT: MQTT → [mesa2/distancia] = 75.40[0m
+[0;32mI (185852) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (185862) SENSORES_MQTT: Mesa1 -> Lux: 596.60 lx | Dist min: 819.00 cm[0m
+[0;32mI (185872) SENSORES_MQTT: Mesa2 -> Lux: 576.58 lx | Dist min: 75.40 cm[0m
+[0;32mI (185872) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (185882) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (187602) SENSORES_MQTT: MQTT → [mesa1/lux] = 597.99[0m
+[0;32mI (187602) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (187602) SENSORES_MQTT: MQTT → [mesa2/lux] = 577.92[0m
+[0;32mI (187612) SENSORES_MQTT: MQTT → [mesa2/distancia] = 73.10[0m
+[0;32mI (187612) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (187622) SENSORES_MQTT: Mesa1 -> Lux: 597.99 lx | Dist min: 819.00 cm[0m
+[0;32mI (187632) SENSORES_MQTT: Mesa2 -> Lux: 577.92 lx | Dist min: 73.10 cm[0m
+[0;32mI (187632) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (187642) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (189362) SENSORES_MQTT: MQTT → [mesa1/lux] = 602.16[0m
+[0;32mI (189362) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (189362) SENSORES_MQTT: MQTT → [mesa2/lux] = 581.95[0m
+[0;32mI (189372) SENSORES_MQTT: MQTT → [mesa2/distancia] = 71.60[0m
+[0;32mI (189372) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (189382) SENSORES_MQTT: Mesa1 -> Lux: 602.16 lx | Dist min: 819.00 cm[0m
+[0;32mI (189392) SENSORES_MQTT: Mesa2 -> Lux: 581.95 lx | Dist min: 71.60 cm[0m
+[0;32mI (189392) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (189402) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (191132) SENSORES_MQTT: MQTT → [mesa1/lux] = 602.16[0m
+[0;32mI (191132) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (191132) SENSORES_MQTT: MQTT → [mesa2/lux] = 581.95[0m
+[0;32mI (191142) SENSORES_MQTT: MQTT → [mesa2/distancia] = 79.40[0m
+[0;32mI (191142) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (191152) SENSORES_MQTT: Mesa1 -> Lux: 602.16 lx | Dist min: 819.00 cm[0m
+[0;32mI (191162) SENSORES_MQTT: Mesa2 -> Lux: 581.95 lx | Dist min: 79.40 cm[0m
+[0;32mI (191162) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (191172) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (192902) SENSORES_MQTT: MQTT → [mesa1/lux] = 597.99[0m
+[0;32mI (192902) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.10[0m
+[0;32mI (192902) SENSORES_MQTT: MQTT → [mesa2/lux] = 577.92[0m
+[0;32mI (192912) SENSORES_MQTT: MQTT → [mesa2/distancia] = 74.30[0m
+[0;32mI (192912) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (192922) SENSORES_MQTT: Mesa1 -> Lux: 597.99 lx | Dist min: 819.10 cm[0m
+[0;32mI (192932) SENSORES_MQTT: Mesa2 -> Lux: 577.92 lx | Dist min: 74.30 cm[0m
+[0;32mI (192932) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (192942) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (194662) SENSORES_MQTT: MQTT → [mesa1/lux] = 596.60[0m
+[0;32mI (194662) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (194662) SENSORES_MQTT: MQTT → [mesa2/lux] = 576.58[0m
+[0;32mI (194672) SENSORES_MQTT: MQTT → [mesa2/distancia] = 74.80[0m
+[0;32mI (194672) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (194682) SENSORES_MQTT: Mesa1 -> Lux: 596.60 lx | Dist min: 819.00 cm[0m
+[0;32mI (194692) SENSORES_MQTT: Mesa2 -> Lux: 576.58 lx | Dist min: 74.80 cm[0m
+[0;32mI (194692) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (194702) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (196422) SENSORES_MQTT: MQTT → [mesa1/lux] = 596.60[0m
+[0;32mI (196422) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (196422) SENSORES_MQTT: MQTT → [mesa2/lux] = 576.58[0m
+[0;32mI (196432) SENSORES_MQTT: MQTT → [mesa2/distancia] = 71.20[0m
+[0;32mI (196432) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (196442) SENSORES_MQTT: Mesa1 -> Lux: 596.60 lx | Dist min: 819.00 cm[0m
+[0;32mI (196452) SENSORES_MQTT: Mesa2 -> Lux: 576.58 lx | Dist min: 71.20 cm[0m
+[0;32mI (196452) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (196462) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (198202) SENSORES_MQTT: MQTT → [mesa1/lux] = 604.94[0m
+[0;32mI (198202) SENSORES_MQTT: MQTT → [mesa1/distancia] = 11.30[0m
+[0;32mI (198202) SENSORES_MQTT: MQTT → [mesa2/lux] = 584.64[0m
+[0;32mI (198212) SENSORES_MQTT: MQTT → [mesa2/distancia] = 56.80[0m
+[0;32mI (198212) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (198222) SENSORES_MQTT: Mesa1 -> Lux: 604.94 lx | Dist min: 11.30 cm[0m
+[0;32mI (198232) SENSORES_MQTT: Mesa2 -> Lux: 584.64 lx | Dist min: 56.80 cm[0m
+[0;32mI (198232) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (198242) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (199962) SENSORES_MQTT: MQTT → [mesa1/lux] = 604.94[0m
+[0;32mI (199962) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (199962) SENSORES_MQTT: MQTT → [mesa2/lux] = 584.64[0m
+[0;32mI (199972) SENSORES_MQTT: MQTT → [mesa2/distancia] = 56.10[0m
+[0;32mI (199972) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (199982) SENSORES_MQTT: Mesa1 -> Lux: 604.94 lx | Dist min: 819.00 cm[0m
+[0;32mI (199992) SENSORES_MQTT: Mesa2 -> Lux: 584.64 lx | Dist min: 56.10 cm[0m
+[0;32mI (199992) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (200002) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (201722) SENSORES_MQTT: MQTT → [mesa1/lux] = 603.55[0m
+[0;32mI (201722) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (201722) SENSORES_MQTT: MQTT → [mesa2/lux] = 583.30[0m
+[0;32mI (201732) SENSORES_MQTT: MQTT → [mesa2/distancia] = 52.20[0m
+[0;32mI (201732) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (201742) SENSORES_MQTT: Mesa1 -> Lux: 603.55 lx | Dist min: 819.00 cm[0m
+[0;32mI (201752) SENSORES_MQTT: Mesa2 -> Lux: 583.30 lx | Dist min: 52.20 cm[0m
+[0;32mI (201752) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (201762) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (203462) SENSORES_MQTT: MQTT → [mesa1/lux] = 599.38[0m
+[0;32mI (203462) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (203462) SENSORES_MQTT: MQTT → [mesa2/lux] = 579.26[0m
+[0;32mI (203472) SENSORES_MQTT: MQTT → [mesa2/distancia] = 54.30[0m
+[0;32mI (203472) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (203482) SENSORES_MQTT: Mesa1 -> Lux: 599.38 lx | Dist min: 819.00 cm[0m
+[0;32mI (203492) SENSORES_MQTT: Mesa2 -> Lux: 579.26 lx | Dist min: 54.30 cm[0m
+[0;32mI (203492) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (203502) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (205212) SENSORES_MQTT: MQTT → [mesa1/lux] = 599.38[0m
+[0;32mI (205212) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (205212) SENSORES_MQTT: MQTT → [mesa2/lux] = 579.26[0m
+[0;32mI (205222) SENSORES_MQTT: MQTT → [mesa2/distancia] = 48.80[0m
+[0;32mI (205222) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (205232) SENSORES_MQTT: Mesa1 -> Lux: 599.38 lx | Dist min: 819.00 cm[0m
+[0;32mI (205242) SENSORES_MQTT: Mesa2 -> Lux: 579.26 lx | Dist min: 48.80 cm[0m
+[0;32mI (205242) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (205252) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (206982) SENSORES_MQTT: MQTT → [mesa1/lux] = 602.16[0m
+[0;32mI (206982) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (206982) SENSORES_MQTT: MQTT → [mesa2/lux] = 581.95[0m
+[0;32mI (206992) SENSORES_MQTT: MQTT → [mesa2/distancia] = 54.20[0m
+[0;32mI (206992) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (207002) SENSORES_MQTT: Mesa1 -> Lux: 602.16 lx | Dist min: 819.00 cm[0m
+[0;32mI (207012) SENSORES_MQTT: Mesa2 -> Lux: 581.95 lx | Dist min: 54.20 cm[0m
+[0;32mI (207012) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (207022) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (208732) SENSORES_MQTT: MQTT → [mesa1/lux] = 600.77[0m
+[0;32mI (208732) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (208732) SENSORES_MQTT: MQTT → [mesa2/lux] = 580.61[0m
+[0;32mI (208742) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (208742) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (208752) SENSORES_MQTT: Mesa1 -> Lux: 600.77 lx | Dist min: 819.00 cm[0m
+[0;32mI (208762) SENSORES_MQTT: Mesa2 -> Lux: 580.61 lx | Dist min: 819.00 cm[0m
+[0;32mI (208762) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (208772) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (210502) SENSORES_MQTT: MQTT → [mesa1/lux] = 610.50[0m
+[0;32mI (210502) SENSORES_MQTT: MQTT → [mesa1/distancia] = 105.10[0m
+[0;32mI (210502) SENSORES_MQTT: MQTT → [mesa2/lux] = 590.02[0m
+[0;32mI (210512) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (210512) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (210522) SENSORES_MQTT: Mesa1 -> Lux: 610.50 lx | Dist min: 105.10 cm[0m
+[0;32mI (210532) SENSORES_MQTT: Mesa2 -> Lux: 590.02 lx | Dist min: 819.00 cm[0m
+[0;32mI (210532) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (210542) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (212242) SENSORES_MQTT: MQTT → [mesa1/lux] = 609.11[0m
+[0;32mI (212242) SENSORES_MQTT: MQTT → [mesa1/distancia] = 118.10[0m
+[0;32mI (212242) SENSORES_MQTT: MQTT → [mesa2/lux] = 588.67[0m
+[0;32mI (212252) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (212252) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (212262) SENSORES_MQTT: Mesa1 -> Lux: 609.11 lx | Dist min: 118.10 cm[0m
+[0;32mI (212272) SENSORES_MQTT: Mesa2 -> Lux: 588.67 lx | Dist min: 819.00 cm[0m
+[0;32mI (212272) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (212282) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (214022) SENSORES_MQTT: MQTT → [mesa1/lux] = 607.72[0m
+[0;32mI (214022) SENSORES_MQTT: MQTT → [mesa1/distancia] = 121.60[0m
+[0;32mI (214022) SENSORES_MQTT: MQTT → [mesa2/lux] = 587.33[0m
+[0;32mI (214032) SENSORES_MQTT: MQTT → [mesa2/distancia] = 59.70[0m
+[0;32mI (214032) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (214042) SENSORES_MQTT: Mesa1 -> Lux: 607.72 lx | Dist min: 121.60 cm[0m
+[0;32mI (214052) SENSORES_MQTT: Mesa2 -> Lux: 587.33 lx | Dist min: 59.70 cm[0m
+[0;32mI (214052) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (214062) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (215782) SENSORES_MQTT: MQTT → [mesa1/lux] = 600.77[0m
+[0;32mI (215782) SENSORES_MQTT: MQTT → [mesa1/distancia] = 124.40[0m
+[0;32mI (215782) SENSORES_MQTT: MQTT → [mesa2/lux] = 580.61[0m
+[0;32mI (215792) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (215792) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (215802) SENSORES_MQTT: Mesa1 -> Lux: 600.77 lx | Dist min: 124.40 cm[0m
+[0;32mI (215812) SENSORES_MQTT: Mesa2 -> Lux: 580.61 lx | Dist min: 819.00 cm[0m
+[0;32mI (215812) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (215822) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (217552) SENSORES_MQTT: MQTT → [mesa1/lux] = 600.77[0m
+[0;32mI (217552) SENSORES_MQTT: MQTT → [mesa1/distancia] = 124.50[0m
+[0;32mI (217552) SENSORES_MQTT: MQTT → [mesa2/lux] = 580.61[0m
+[0;32mI (217562) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (217562) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (217572) SENSORES_MQTT: Mesa1 -> Lux: 600.77 lx | Dist min: 124.50 cm[0m
+[0;32mI (217582) SENSORES_MQTT: Mesa2 -> Lux: 580.61 lx | Dist min: 819.00 cm[0m
+[0;32mI (217582) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (217592) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (219342) SENSORES_MQTT: MQTT → [mesa1/lux] = 599.38[0m
+[0;32mI (219342) SENSORES_MQTT: MQTT → [mesa1/distancia] = 107.30[0m
+[0;32mI (219342) SENSORES_MQTT: MQTT → [mesa2/lux] = 579.26[0m
+[0;32mI (219352) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (219352) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (219362) SENSORES_MQTT: Mesa1 -> Lux: 599.38 lx | Dist min: 107.30 cm[0m
+[0;32mI (219372) SENSORES_MQTT: Mesa2 -> Lux: 579.26 lx | Dist min: 819.00 cm[0m
+[0;32mI (219372) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (219382) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (221082) SENSORES_MQTT: MQTT → [mesa1/lux] = 602.16[0m
+[0;32mI (221082) SENSORES_MQTT: MQTT → [mesa1/distancia] = 114.20[0m
+[0;32mI (221082) SENSORES_MQTT: MQTT → [mesa2/lux] = 581.95[0m
+[0;32mI (221092) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (221092) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (221102) SENSORES_MQTT: Mesa1 -> Lux: 602.16 lx | Dist min: 114.20 cm[0m
+[0;32mI (221112) SENSORES_MQTT: Mesa2 -> Lux: 581.95 lx | Dist min: 819.00 cm[0m
+[0;32mI (221112) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (221122) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (222852) SENSORES_MQTT: MQTT → [mesa1/lux] = 603.55[0m
+[0;32mI (222852) SENSORES_MQTT: MQTT → [mesa1/distancia] = 112.20[0m
+[0;32mI (222852) SENSORES_MQTT: MQTT → [mesa2/lux] = 583.30[0m
+[0;32mI (222862) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (222862) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (222872) SENSORES_MQTT: Mesa1 -> Lux: 603.55 lx | Dist min: 112.20 cm[0m
+[0;32mI (222882) SENSORES_MQTT: Mesa2 -> Lux: 583.30 lx | Dist min: 819.00 cm[0m
+[0;32mI (222882) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (222892) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (224602) SENSORES_MQTT: MQTT → [mesa1/lux] = 600.77[0m
+[0;32mI (224602) SENSORES_MQTT: MQTT → [mesa1/distancia] = 111.90[0m
+[0;32mI (224602) SENSORES_MQTT: MQTT → [mesa2/lux] = 581.95[0m
+[0;32mI (224612) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (224612) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (224622) SENSORES_MQTT: Mesa1 -> Lux: 600.77 lx | Dist min: 111.90 cm[0m
+[0;32mI (224632) SENSORES_MQTT: Mesa2 -> Lux: 581.95 lx | Dist min: 819.00 cm[0m
+[0;32mI (224632) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (224642) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (226332) SENSORES_MQTT: MQTT → [mesa1/lux] = 600.77[0m
+[0;32mI (226332) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (226332) SENSORES_MQTT: MQTT → [mesa2/lux] = 580.61[0m
+[0;32mI (226342) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (226342) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (226352) SENSORES_MQTT: Mesa1 -> Lux: 600.77 lx | Dist min: 819.00 cm[0m
+[0;32mI (226362) SENSORES_MQTT: Mesa2 -> Lux: 580.61 lx | Dist min: 819.00 cm[0m
+[0;32mI (226362) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (226372) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (228072) SENSORES_MQTT: MQTT → [mesa1/lux] = 600.77[0m
+[0;32mI (228072) SENSORES_MQTT: MQTT → [mesa1/distancia] = 113.30[0m
+[0;32mI (228072) SENSORES_MQTT: MQTT → [mesa2/lux] = 580.61[0m
+[0;32mI (228082) SENSORES_MQTT: MQTT → [mesa2/distancia] = 59.20[0m
+[0;32mI (228082) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (228092) SENSORES_MQTT: Mesa1 -> Lux: 600.77 lx | Dist min: 113.30 cm[0m
+[0;32mI (228102) SENSORES_MQTT: Mesa2 -> Lux: 580.61 lx | Dist min: 59.20 cm[0m
+[0;32mI (228102) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (228112) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (229832) SENSORES_MQTT: MQTT → [mesa1/lux] = 600.77[0m
+[0;32mI (229832) SENSORES_MQTT: MQTT → [mesa1/distancia] = 111.40[0m
+[0;32mI (229832) SENSORES_MQTT: MQTT → [mesa2/lux] = 580.61[0m
+[0;32mI (229842) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (229852) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (229852) SENSORES_MQTT: Mesa1 -> Lux: 600.77 lx | Dist min: 111.40 cm[0m
+[0;32mI (229862) SENSORES_MQTT: Mesa2 -> Lux: 580.61 lx | Dist min: 819.00 cm[0m
+[0;32mI (229862) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (229872) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (231582) SENSORES_MQTT: MQTT → [mesa1/lux] = 606.33[0m
+[0;32mI (231582) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (231582) SENSORES_MQTT: MQTT → [mesa2/lux] = 585.98[0m
+[0;32mI (231592) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (231592) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (231602) SENSORES_MQTT: Mesa1 -> Lux: 606.33 lx | Dist min: 819.00 cm[0m
+[0;32mI (231612) SENSORES_MQTT: Mesa2 -> Lux: 585.98 lx | Dist min: 819.00 cm[0m
+[0;32mI (231612) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (231622) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (233332) SENSORES_MQTT: MQTT → [mesa1/lux] = 606.33[0m
+[0;32mI (233332) SENSORES_MQTT: MQTT → [mesa1/distancia] = 102.30[0m
+[0;32mI (233332) SENSORES_MQTT: MQTT → [mesa2/lux] = 585.98[0m
+[0;32mI (233342) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (233342) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (233352) SENSORES_MQTT: Mesa1 -> Lux: 606.33 lx | Dist min: 102.30 cm[0m
+[0;32mI (233362) SENSORES_MQTT: Mesa2 -> Lux: 585.98 lx | Dist min: 819.00 cm[0m
+[0;32mI (233362) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (233372) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (235082) SENSORES_MQTT: MQTT → [mesa1/lux] = 603.55[0m
+[0;32mI (235082) SENSORES_MQTT: MQTT → [mesa1/distancia] = 115.10[0m
+[0;32mI (235082) SENSORES_MQTT: MQTT → [mesa2/lux] = 583.30[0m
+[0;32mI (235092) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (235092) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (235102) SENSORES_MQTT: Mesa1 -> Lux: 603.55 lx | Dist min: 115.10 cm[0m
+[0;32mI (235112) SENSORES_MQTT: Mesa2 -> Lux: 583.30 lx | Dist min: 819.00 cm[0m
+[0;32mI (235112) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (235122) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (236862) SENSORES_MQTT: MQTT → [mesa1/lux] = 603.55[0m
+[0;32mI (236862) SENSORES_MQTT: MQTT → [mesa1/distancia] = 103.50[0m
+[0;32mI (236862) SENSORES_MQTT: MQTT → [mesa2/lux] = 583.30[0m
+[0;32mI (236872) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (236872) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (236882) SENSORES_MQTT: Mesa1 -> Lux: 603.55 lx | Dist min: 103.50 cm[0m
+[0;32mI (236892) SENSORES_MQTT: Mesa2 -> Lux: 583.30 lx | Dist min: 819.00 cm[0m
+[0;32mI (236892) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (236902) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (238622) SENSORES_MQTT: MQTT → [mesa1/lux] = 600.77[0m
+[0;32mI (238622) SENSORES_MQTT: MQTT → [mesa1/distancia] = 118.70[0m
+[0;32mI (238622) SENSORES_MQTT: MQTT → [mesa2/lux] = 580.61[0m
+[0;32mI (238632) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (238632) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (238642) SENSORES_MQTT: Mesa1 -> Lux: 600.77 lx | Dist min: 118.70 cm[0m
+[0;32mI (238652) SENSORES_MQTT: Mesa2 -> Lux: 580.61 lx | Dist min: 819.00 cm[0m
+[0;32mI (238652) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (238662) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (240392) SENSORES_MQTT: MQTT → [mesa1/lux] = 593.81[0m
+[0;32mI (240392) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (240392) SENSORES_MQTT: MQTT → [mesa2/lux] = 573.89[0m
+[0;32mI (240402) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (240402) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (240412) SENSORES_MQTT: Mesa1 -> Lux: 593.81 lx | Dist min: 819.00 cm[0m
+[0;32mI (240422) SENSORES_MQTT: Mesa2 -> Lux: 573.89 lx | Dist min: 819.00 cm[0m
+[0;32mI (240422) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (240432) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (242172) SENSORES_MQTT: MQTT → [mesa1/lux] = 593.81[0m
+[0;32mI (242172) SENSORES_MQTT: MQTT → [mesa1/distancia] = 117.90[0m
+[0;32mI (242172) SENSORES_MQTT: MQTT → [mesa2/lux] = 573.89[0m
+[0;32mI (242182) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (242182) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (242192) SENSORES_MQTT: Mesa1 -> Lux: 593.81 lx | Dist min: 117.90 cm[0m
+[0;32mI (242202) SENSORES_MQTT: Mesa2 -> Lux: 573.89 lx | Dist min: 819.00 cm[0m
+[0;32mI (242202) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (242212) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (243892) SENSORES_MQTT: MQTT → [mesa1/lux] = 593.81[0m
+[0;32mI (243892) SENSORES_MQTT: MQTT → [mesa1/distancia] = 124.00[0m
+[0;32mI (243892) SENSORES_MQTT: MQTT → [mesa2/lux] = 573.89[0m
+[0;32mI (243902) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (243902) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (243912) SENSORES_MQTT: Mesa1 -> Lux: 593.81 lx | Dist min: 124.00 cm[0m
+[0;32mI (243922) SENSORES_MQTT: Mesa2 -> Lux: 573.89 lx | Dist min: 819.00 cm[0m
+[0;32mI (243922) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (243932) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (245672) SENSORES_MQTT: MQTT → [mesa1/lux] = 588.25[0m
+[0;32mI (245672) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (245672) SENSORES_MQTT: MQTT → [mesa2/lux] = 568.51[0m
+[0;32mI (245682) SENSORES_MQTT: MQTT → [mesa2/distancia] = 0.30[0m
+[0;32mI (245682) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (245692) SENSORES_MQTT: Mesa1 -> Lux: 588.25 lx | Dist min: 819.00 cm[0m
+[0;32mI (245702) SENSORES_MQTT: Mesa2 -> Lux: 568.51 lx | Dist min: 0.30 cm[0m
+[0;32mI (245702) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (245712) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (247432) SENSORES_MQTT: MQTT → [mesa1/lux] = 586.86[0m
+[0;32mI (247432) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (247432) SENSORES_MQTT: MQTT → [mesa2/lux] = 567.17[0m
+[0;32mI (247442) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (247442) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (247452) SENSORES_MQTT: Mesa1 -> Lux: 586.86 lx | Dist min: 819.00 cm[0m
+[0;32mI (247462) SENSORES_MQTT: Mesa2 -> Lux: 567.17 lx | Dist min: 819.00 cm[0m
+[0;32mI (247462) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (247472) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (249212) SENSORES_MQTT: MQTT → [mesa1/lux] = 591.03[0m
+[0;32mI (249212) SENSORES_MQTT: MQTT → [mesa1/distancia] = 112.30[0m
+[0;32mI (249212) SENSORES_MQTT: MQTT → [mesa2/lux] = 571.20[0m
+[0;32mI (249222) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (249222) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (249232) SENSORES_MQTT: Mesa1 -> Lux: 591.03 lx | Dist min: 112.30 cm[0m
+[0;32mI (249242) SENSORES_MQTT: Mesa2 -> Lux: 571.20 lx | Dist min: 819.00 cm[0m
+[0;32mI (249242) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (249252) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (250982) SENSORES_MQTT: MQTT → [mesa1/lux] = 589.64[0m
+[0;32mI (250982) SENSORES_MQTT: MQTT → [mesa1/distancia] = 116.90[0m
+[0;32mI (250982) SENSORES_MQTT: MQTT → [mesa2/lux] = 569.86[0m
+[0;32mI (250992) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (250992) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (251002) SENSORES_MQTT: Mesa1 -> Lux: 589.64 lx | Dist min: 116.90 cm[0m
+[0;32mI (251012) SENSORES_MQTT: Mesa2 -> Lux: 569.86 lx | Dist min: 819.00 cm[0m
+[0;32mI (251012) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (251022) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (252742) SENSORES_MQTT: MQTT → [mesa1/lux] = 589.64[0m
+[0;32mI (252742) SENSORES_MQTT: MQTT → [mesa1/distancia] = 120.30[0m
+[0;32mI (252742) SENSORES_MQTT: MQTT → [mesa2/lux] = 569.86[0m
+[0;32mI (252752) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (252752) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (252762) SENSORES_MQTT: Mesa1 -> Lux: 589.64 lx | Dist min: 120.30 cm[0m
+[0;32mI (252772) SENSORES_MQTT: Mesa2 -> Lux: 569.86 lx | Dist min: 819.00 cm[0m
+[0;32mI (252772) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (252782) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (254492) SENSORES_MQTT: MQTT → [mesa1/lux] = 591.03[0m
+[0;32mI (254492) SENSORES_MQTT: MQTT → [mesa1/distancia] = 94.40[0m
+[0;32mI (254492) SENSORES_MQTT: MQTT → [mesa2/lux] = 571.20[0m
+[0;32mI (254502) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (254502) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (254512) SENSORES_MQTT: Mesa1 -> Lux: 591.03 lx | Dist min: 94.40 cm[0m
+[0;32mI (254522) SENSORES_MQTT: Mesa2 -> Lux: 571.20 lx | Dist min: 819.00 cm[0m
+[0;32mI (254522) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (254532) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (256252) SENSORES_MQTT: MQTT → [mesa1/lux] = 591.03[0m
+[0;32mI (256252) SENSORES_MQTT: MQTT → [mesa1/distancia] = 81.50[0m
+[0;32mI (256252) SENSORES_MQTT: MQTT → [mesa2/lux] = 571.20[0m
+[0;32mI (256262) SENSORES_MQTT: MQTT → [mesa2/distancia] = 64.50[0m
+[0;32mI (256262) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (256272) SENSORES_MQTT: Mesa1 -> Lux: 591.03 lx | Dist min: 81.50 cm[0m
+[0;32mI (256282) SENSORES_MQTT: Mesa2 -> Lux: 571.20 lx | Dist min: 64.50 cm[0m
+[0;32mI (256282) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (256292) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (258002) SENSORES_MQTT: MQTT → [mesa1/lux] = 595.21[0m
+[0;32mI (258002) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (258002) SENSORES_MQTT: MQTT → [mesa2/lux] = 575.23[0m
+[0;32mI (258012) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (258012) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (258022) SENSORES_MQTT: Mesa1 -> Lux: 595.21 lx | Dist min: 819.00 cm[0m
+[0;32mI (258032) SENSORES_MQTT: Mesa2 -> Lux: 575.23 lx | Dist min: 819.00 cm[0m
+[0;32mI (258032) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (258042) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (259782) SENSORES_MQTT: MQTT → [mesa1/lux] = 599.38[0m
+[0;32mI (259782) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (259782) SENSORES_MQTT: MQTT → [mesa2/lux] = 579.26[0m
+[0;32mI (259792) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (259792) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (259802) SENSORES_MQTT: Mesa1 -> Lux: 599.38 lx | Dist min: 819.00 cm[0m
+[0;32mI (259812) SENSORES_MQTT: Mesa2 -> Lux: 579.26 lx | Dist min: 819.00 cm[0m
+[0;32mI (259812) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (259822) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (261552) SENSORES_MQTT: MQTT → [mesa1/lux] = 602.16[0m
+[0;32mI (261552) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (261552) SENSORES_MQTT: MQTT → [mesa2/lux] = 581.95[0m
+[0;32mI (261562) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (261562) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (261572) SENSORES_MQTT: Mesa1 -> Lux: 602.16 lx | Dist min: 819.00 cm[0m
+[0;32mI (261582) SENSORES_MQTT: Mesa2 -> Lux: 581.95 lx | Dist min: 819.00 cm[0m
+[0;32mI (261582) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (261592) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (263292) SENSORES_MQTT: MQTT → [mesa1/lux] = 604.94[0m
+[0;32mI (263292) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (263292) SENSORES_MQTT: MQTT → [mesa2/lux] = 584.64[0m
+[0;32mI (263302) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (263302) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (263312) SENSORES_MQTT: Mesa1 -> Lux: 604.94 lx | Dist min: 819.00 cm[0m
+[0;32mI (263322) SENSORES_MQTT: Mesa2 -> Lux: 584.64 lx | Dist min: 819.00 cm[0m
+[0;32mI (263322) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (263332) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (265052) SENSORES_MQTT: MQTT → [mesa1/lux] = 604.94[0m
+[0;32mI (265052) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (265052) SENSORES_MQTT: MQTT → [mesa2/lux] = 584.64[0m
+[0;32mI (265062) SENSORES_MQTT: MQTT → [mesa2/distancia] = 25.80[0m
+[0;32mI (265062) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (265072) SENSORES_MQTT: Mesa1 -> Lux: 604.94 lx | Dist min: 819.00 cm[0m
+[0;32mI (265082) SENSORES_MQTT: Mesa2 -> Lux: 584.64 lx | Dist min: 25.80 cm[0m
+[0;32mI (265082) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (265092) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (266822) SENSORES_MQTT: MQTT → [mesa1/lux] = 610.50[0m
+[0;32mI (266822) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (266822) SENSORES_MQTT: MQTT → [mesa2/lux] = 590.02[0m
+[0;32mI (266832) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (266832) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (266842) SENSORES_MQTT: Mesa1 -> Lux: 610.50 lx | Dist min: 819.00 cm[0m
+[0;32mI (266852) SENSORES_MQTT: Mesa2 -> Lux: 590.02 lx | Dist min: 819.00 cm[0m
+[0;32mI (266852) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (266862) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (268572) SENSORES_MQTT: MQTT → [mesa1/lux] = 607.72[0m
+[0;32mI (268572) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (268572) SENSORES_MQTT: MQTT → [mesa2/lux] = 587.33[0m
+[0;32mI (268582) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (268582) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (268592) SENSORES_MQTT: Mesa1 -> Lux: 607.72 lx | Dist min: 819.00 cm[0m
+[0;32mI (268602) SENSORES_MQTT: Mesa2 -> Lux: 587.33 lx | Dist min: 819.00 cm[0m
+[0;32mI (268602) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (268612) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (270312) SENSORES_MQTT: MQTT → [mesa1/lux] = 611.89[0m
+[0;32mI (270312) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (270312) SENSORES_MQTT: MQTT → [mesa2/lux] = 591.36[0m
+[0;32mI (270322) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (270332) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (270332) SENSORES_MQTT: Mesa1 -> Lux: 611.89 lx | Dist min: 819.00 cm[0m
+[0;32mI (270342) SENSORES_MQTT: Mesa2 -> Lux: 591.36 lx | Dist min: 819.00 cm[0m
+[0;32mI (270342) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (270352) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (272062) SENSORES_MQTT: MQTT → [mesa1/lux] = 607.72[0m
+[0;32mI (272062) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (272062) SENSORES_MQTT: MQTT → [mesa2/lux] = 587.33[0m
+[0;32mI (272072) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (272072) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (272082) SENSORES_MQTT: Mesa1 -> Lux: 607.72 lx | Dist min: 819.00 cm[0m
+[0;32mI (272092) SENSORES_MQTT: Mesa2 -> Lux: 587.33 lx | Dist min: 819.00 cm[0m
+[0;32mI (272092) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (272102) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (273792) SENSORES_MQTT: MQTT → [mesa1/lux] = 611.89[0m
+[0;32mI (273792) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (273792) SENSORES_MQTT: MQTT → [mesa2/lux] = 591.36[0m
+[0;32mI (273802) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (273802) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (273812) SENSORES_MQTT: Mesa1 -> Lux: 611.89 lx | Dist min: 819.00 cm[0m
+[0;32mI (273822) SENSORES_MQTT: Mesa2 -> Lux: 591.36 lx | Dist min: 819.00 cm[0m
+[0;32mI (273822) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (273832) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (275532) SENSORES_MQTT: MQTT → [mesa1/lux] = 606.33[0m
+[0;32mI (275532) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (275532) SENSORES_MQTT: MQTT → [mesa2/lux] = 585.98[0m
+[0;32mI (275542) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (275542) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (275552) SENSORES_MQTT: Mesa1 -> Lux: 606.33 lx | Dist min: 819.00 cm[0m
+[0;32mI (275562) SENSORES_MQTT: Mesa2 -> Lux: 585.98 lx | Dist min: 819.00 cm[0m
+[0;32mI (275562) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (275572) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (277302) SENSORES_MQTT: MQTT → [mesa1/lux] = 607.72[0m
+[0;32mI (277302) SENSORES_MQTT: MQTT → [mesa1/distancia] = 15.20[0m
+[0;32mI (277302) SENSORES_MQTT: MQTT → [mesa2/lux] = 587.33[0m
+[0;32mI (277312) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (277312) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (277322) SENSORES_MQTT: Mesa1 -> Lux: 607.72 lx | Dist min: 15.20 cm[0m
+[0;32mI (277332) SENSORES_MQTT: Mesa2 -> Lux: 587.33 lx | Dist min: 819.00 cm[0m
+[0;32mI (277332) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (277342) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (279052) SENSORES_MQTT: MQTT → [mesa1/lux] = 607.72[0m
+[0;32mI (279052) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (279052) SENSORES_MQTT: MQTT → [mesa2/lux] = 587.33[0m
+[0;32mI (279062) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (279062) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (279072) SENSORES_MQTT: Mesa1 -> Lux: 607.72 lx | Dist min: 819.00 cm[0m
+[0;32mI (279082) SENSORES_MQTT: Mesa2 -> Lux: 587.33 lx | Dist min: 819.00 cm[0m
+[0;32mI (279082) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (279092) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (280802) SENSORES_MQTT: MQTT → [mesa1/lux] = 606.33[0m
+[0;32mI (280802) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (280802) SENSORES_MQTT: MQTT → [mesa2/lux] = 585.98[0m
+[0;32mI (280812) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (280812) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (280822) SENSORES_MQTT: Mesa1 -> Lux: 606.33 lx | Dist min: 819.00 cm[0m
+[0;32mI (280832) SENSORES_MQTT: Mesa2 -> Lux: 585.98 lx | Dist min: 819.00 cm[0m
+[0;32mI (280832) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (280842) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (282562) SENSORES_MQTT: MQTT → [mesa1/lux] = 610.50[0m
+[0;32mI (282562) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (282562) SENSORES_MQTT: MQTT → [mesa2/lux] = 590.02[0m
+[0;32mI (282572) SENSORES_MQTT: MQTT → [mesa2/distancia] = 11.60[0m
+[0;32mI (282572) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (282582) SENSORES_MQTT: Mesa1 -> Lux: 610.50 lx | Dist min: 819.00 cm[0m
+[0;32mI (282592) SENSORES_MQTT: Mesa2 -> Lux: 590.02 lx | Dist min: 11.60 cm[0m
+[0;32mI (282592) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (282602) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (284302) SENSORES_MQTT: MQTT → [mesa1/lux] = 606.33[0m
+[0;32mI (284302) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (284302) SENSORES_MQTT: MQTT → [mesa2/lux] = 585.98[0m
+[0;32mI (284312) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (284312) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (284322) SENSORES_MQTT: Mesa1 -> Lux: 606.33 lx | Dist min: 819.00 cm[0m
+[0;32mI (284332) SENSORES_MQTT: Mesa2 -> Lux: 585.98 lx | Dist min: 819.00 cm[0m
+[0;32mI (284332) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (284342) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (286042) SENSORES_MQTT: MQTT → [mesa1/lux] = 611.89[0m
+[0;32mI (286042) SENSORES_MQTT: MQTT → [mesa1/distancia] = 62.40[0m
+[0;32mI (286042) SENSORES_MQTT: MQTT → [mesa2/lux] = 591.36[0m
+[0;32mI (286052) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (286052) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (286062) SENSORES_MQTT: Mesa1 -> Lux: 611.89 lx | Dist min: 62.40 cm[0m
+[0;32mI (286072) SENSORES_MQTT: Mesa2 -> Lux: 591.36 lx | Dist min: 819.00 cm[0m
+[0;32mI (286072) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (286082) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (287822) SENSORES_MQTT: MQTT → [mesa1/lux] = 609.11[0m
+[0;32mI (287822) SENSORES_MQTT: MQTT → [mesa1/distancia] = 39.90[0m
+[0;32mI (287822) SENSORES_MQTT: MQTT → [mesa2/lux] = 588.67[0m
+[0;32mI (287832) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (287832) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (287842) SENSORES_MQTT: Mesa1 -> Lux: 609.11 lx | Dist min: 39.90 cm[0m
+[0;32mI (287852) SENSORES_MQTT: Mesa2 -> Lux: 588.67 lx | Dist min: 819.00 cm[0m
+[0;32mI (287852) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (287862) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (289582) SENSORES_MQTT: MQTT → [mesa1/lux] = 613.28[0m
+[0;32mI (289582) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (289582) SENSORES_MQTT: MQTT → [mesa2/lux] = 592.70[0m
+[0;32mI (289592) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (289592) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (289602) SENSORES_MQTT: Mesa1 -> Lux: 613.28 lx | Dist min: 819.00 cm[0m
+[0;32mI (289612) SENSORES_MQTT: Mesa2 -> Lux: 592.70 lx | Dist min: 819.00 cm[0m
+[0;32mI (289612) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (289622) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (291332) SENSORES_MQTT: MQTT → [mesa1/lux] = 613.28[0m
+[0;32mI (291332) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (291332) SENSORES_MQTT: MQTT → [mesa2/lux] = 592.70[0m
+[0;32mI (291342) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (291342) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (291352) SENSORES_MQTT: Mesa1 -> Lux: 613.28 lx | Dist min: 819.00 cm[0m
+[0;32mI (291362) SENSORES_MQTT: Mesa2 -> Lux: 592.70 lx | Dist min: 819.00 cm[0m
+[0;32mI (291362) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (291372) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (293062) SENSORES_MQTT: MQTT → [mesa1/lux] = 613.28[0m
+[0;32mI (293062) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (293062) SENSORES_MQTT: MQTT → [mesa2/lux] = 592.70[0m
+[0;32mI (293072) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (293072) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (293082) SENSORES_MQTT: Mesa1 -> Lux: 613.28 lx | Dist min: 819.00 cm[0m
+[0;32mI (293092) SENSORES_MQTT: Mesa2 -> Lux: 592.70 lx | Dist min: 819.00 cm[0m
+[0;32mI (293092) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (293102) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (294792) SENSORES_MQTT: MQTT → [mesa1/lux] = 613.28[0m
+[0;32mI (294792) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (294792) SENSORES_MQTT: MQTT → [mesa2/lux] = 592.70[0m
+[0;32mI (294802) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (294802) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (294812) SENSORES_MQTT: Mesa1 -> Lux: 613.28 lx | Dist min: 819.00 cm[0m
+[0;32mI (294822) SENSORES_MQTT: Mesa2 -> Lux: 592.70 lx | Dist min: 819.00 cm[0m
+[0;32mI (294822) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (294832) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (296542) SENSORES_MQTT: MQTT → [mesa1/lux] = 614.67[0m
+[0;32mI (296542) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (296542) SENSORES_MQTT: MQTT → [mesa2/lux] = 594.05[0m
+[0;32mI (296552) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (296552) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (296562) SENSORES_MQTT: Mesa1 -> Lux: 614.67 lx | Dist min: 819.00 cm[0m
+[0;32mI (296572) SENSORES_MQTT: Mesa2 -> Lux: 594.05 lx | Dist min: 819.00 cm[0m
+[0;32mI (296572) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (296582) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (298312) SENSORES_MQTT: MQTT → [mesa1/lux] = 610.50[0m
+[0;32mI (298312) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (298312) SENSORES_MQTT: MQTT → [mesa2/lux] = 590.02[0m
+[0;32mI (298322) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (298322) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (298332) SENSORES_MQTT: Mesa1 -> Lux: 610.50 lx | Dist min: 819.00 cm[0m
+[0;32mI (298342) SENSORES_MQTT: Mesa2 -> Lux: 590.02 lx | Dist min: 819.00 cm[0m
+[0;32mI (298342) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (298352) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (300052) SENSORES_MQTT: MQTT → [mesa1/lux] = 613.28[0m
+[0;32mI (300052) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (300052) SENSORES_MQTT: MQTT → [mesa2/lux] = 592.70[0m
+[0;32mI (300062) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (300062) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (300072) SENSORES_MQTT: Mesa1 -> Lux: 613.28 lx | Dist min: 819.00 cm[0m
+[0;32mI (300082) SENSORES_MQTT: Mesa2 -> Lux: 592.70 lx | Dist min: 819.00 cm[0m
+[0;32mI (300082) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (300092) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (301802) SENSORES_MQTT: MQTT → [mesa1/lux] = 611.89[0m
+[0;32mI (301802) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (301802) SENSORES_MQTT: MQTT → [mesa2/lux] = 591.36[0m
+[0;32mI (301812) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (301812) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (301822) SENSORES_MQTT: Mesa1 -> Lux: 611.89 lx | Dist min: 819.00 cm[0m
+[0;32mI (301832) SENSORES_MQTT: Mesa2 -> Lux: 591.36 lx | Dist min: 819.00 cm[0m
+[0;32mI (301832) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (301842) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (303582) SENSORES_MQTT: MQTT → [mesa1/lux] = 610.50[0m
+[0;32mI (303582) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (303582) SENSORES_MQTT: MQTT → [mesa2/lux] = 590.02[0m
+[0;32mI (303592) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (303592) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (303602) SENSORES_MQTT: Mesa1 -> Lux: 610.50 lx | Dist min: 819.00 cm[0m
+[0;32mI (303612) SENSORES_MQTT: Mesa2 -> Lux: 590.02 lx | Dist min: 819.00 cm[0m
+[0;32mI (303612) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (303622) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (305332) SENSORES_MQTT: MQTT → [mesa1/lux] = 617.46[0m
+[0;32mI (305332) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (305332) SENSORES_MQTT: MQTT → [mesa2/lux] = 596.74[0m
+[0;32mI (305342) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (305342) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (305352) SENSORES_MQTT: Mesa1 -> Lux: 617.46 lx | Dist min: 819.00 cm[0m
+[0;32mI (305362) SENSORES_MQTT: Mesa2 -> Lux: 596.74 lx | Dist min: 819.00 cm[0m
+[0;32mI (305362) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (305372) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (307092) SENSORES_MQTT: MQTT → [mesa1/lux] = 617.46[0m
+[0;32mI (307092) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (307092) SENSORES_MQTT: MQTT → [mesa2/lux] = 596.74[0m
+[0;32mI (307102) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (307102) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (307112) SENSORES_MQTT: Mesa1 -> Lux: 617.46 lx | Dist min: 819.00 cm[0m
+[0;32mI (307122) SENSORES_MQTT: Mesa2 -> Lux: 596.74 lx | Dist min: 819.00 cm[0m
+[0;32mI (307122) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (307132) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (308862) SENSORES_MQTT: MQTT → [mesa1/lux] = 611.89[0m
+[0;32mI (308862) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (308862) SENSORES_MQTT: MQTT → [mesa2/lux] = 591.36[0m
+[0;32mI (308872) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (308872) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (308882) SENSORES_MQTT: Mesa1 -> Lux: 611.89 lx | Dist min: 819.00 cm[0m
+[0;32mI (308892) SENSORES_MQTT: Mesa2 -> Lux: 591.36 lx | Dist min: 819.00 cm[0m
+[0;32mI (308892) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (308902) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (310622) SENSORES_MQTT: MQTT → [mesa1/lux] = 620.24[0m
+[0;32mI (310622) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (310622) SENSORES_MQTT: MQTT → [mesa2/lux] = 599.42[0m
+[0;32mI (310632) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (310632) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (310642) SENSORES_MQTT: Mesa1 -> Lux: 620.24 lx | Dist min: 819.00 cm[0m
+[0;32mI (310652) SENSORES_MQTT: Mesa2 -> Lux: 599.42 lx | Dist min: 819.00 cm[0m
+[0;32mI (310652) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (310662) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (312372) SENSORES_MQTT: MQTT → [mesa1/lux] = 621.63[0m
+[0;32mI (312372) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (312372) SENSORES_MQTT: MQTT → [mesa2/lux] = 600.77[0m
+[0;32mI (312382) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (312382) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (312392) SENSORES_MQTT: Mesa1 -> Lux: 621.63 lx | Dist min: 819.00 cm[0m
+[0;32mI (312402) SENSORES_MQTT: Mesa2 -> Lux: 600.77 lx | Dist min: 819.00 cm[0m
+[0;32mI (312402) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (312412) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (314132) SENSORES_MQTT: MQTT → [mesa1/lux] = 616.07[0m
+[0;32mI (314132) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (314132) SENSORES_MQTT: MQTT → [mesa2/lux] = 595.39[0m
+[0;32mI (314142) SENSORES_MQTT: MQTT → [mesa2/distancia] = 13.70[0m
+[0;32mI (314142) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (314152) SENSORES_MQTT: Mesa1 -> Lux: 616.07 lx | Dist min: 819.00 cm[0m
+[0;32mI (314162) SENSORES_MQTT: Mesa2 -> Lux: 595.39 lx | Dist min: 13.70 cm[0m
+[0;32mI (314162) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (314172) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (315912) SENSORES_MQTT: MQTT → [mesa1/lux] = 616.07[0m
+[0;32mI (315912) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (315912) SENSORES_MQTT: MQTT → [mesa2/lux] = 595.39[0m
+[0;32mI (315922) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (315922) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (315932) SENSORES_MQTT: Mesa1 -> Lux: 616.07 lx | Dist min: 819.00 cm[0m
+[0;32mI (315942) SENSORES_MQTT: Mesa2 -> Lux: 595.39 lx | Dist min: 819.00 cm[0m
+[0;32mI (315942) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (315952) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (317672) SENSORES_MQTT: MQTT → [mesa1/lux] = 621.63[0m
+[0;32mI (317672) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (317672) SENSORES_MQTT: MQTT → [mesa2/lux] = 600.77[0m
+[0;32mI (317682) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (317682) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (317692) SENSORES_MQTT: Mesa1 -> Lux: 621.63 lx | Dist min: 819.00 cm[0m
+[0;32mI (317702) SENSORES_MQTT: Mesa2 -> Lux: 600.77 lx | Dist min: 819.00 cm[0m
+[0;32mI (317702) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (317712) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (319382) SENSORES_MQTT: MQTT → [mesa1/lux] = 620.24[0m
+[0;32mI (319382) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (319382) SENSORES_MQTT: MQTT → [mesa2/lux] = 599.42[0m
+[0;32mI (319392) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (319392) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (319402) SENSORES_MQTT: Mesa1 -> Lux: 620.24 lx | Dist min: 819.00 cm[0m
+[0;32mI (319412) SENSORES_MQTT: Mesa2 -> Lux: 599.42 lx | Dist min: 819.00 cm[0m
+[0;32mI (319412) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (319422) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (321132) SENSORES_MQTT: MQTT → [mesa1/lux] = 618.85[0m
+[0;32mI (321132) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (321132) SENSORES_MQTT: MQTT → [mesa2/lux] = 598.08[0m
+[0;32mI (321142) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (321142) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (321152) SENSORES_MQTT: Mesa1 -> Lux: 618.85 lx | Dist min: 819.00 cm[0m
+[0;32mI (321162) SENSORES_MQTT: Mesa2 -> Lux: 598.08 lx | Dist min: 819.00 cm[0m
+[0;32mI (321162) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (321172) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (322902) SENSORES_MQTT: MQTT → [mesa1/lux] = 617.46[0m
+[0;32mI (322902) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (322902) SENSORES_MQTT: MQTT → [mesa2/lux] = 596.74[0m
+[0;32mI (322912) SENSORES_MQTT: MQTT → [mesa2/distancia] = 44.50[0m
+[0;32mI (322912) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (322922) SENSORES_MQTT: Mesa1 -> Lux: 617.46 lx | Dist min: 819.00 cm[0m
+[0;32mI (322932) SENSORES_MQTT: Mesa2 -> Lux: 596.74 lx | Dist min: 44.50 cm[0m
+[0;32mI (322932) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (322942) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (324642) SENSORES_MQTT: MQTT → [mesa1/lux] = 618.85[0m
+[0;32mI (324642) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (324642) SENSORES_MQTT: MQTT → [mesa2/lux] = 598.08[0m
+[0;32mI (324652) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (324652) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (324662) SENSORES_MQTT: Mesa1 -> Lux: 618.85 lx | Dist min: 819.00 cm[0m
+[0;32mI (324672) SENSORES_MQTT: Mesa2 -> Lux: 598.08 lx | Dist min: 819.00 cm[0m
+[0;32mI (324672) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (324682) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (326382) SENSORES_MQTT: MQTT → [mesa1/lux] = 621.63[0m
+[0;32mI (326382) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (326382) SENSORES_MQTT: MQTT → [mesa2/lux] = 600.77[0m
+[0;32mI (326392) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (326392) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (326402) SENSORES_MQTT: Mesa1 -> Lux: 621.63 lx | Dist min: 819.00 cm[0m
+[0;32mI (326412) SENSORES_MQTT: Mesa2 -> Lux: 600.77 lx | Dist min: 819.00 cm[0m
+[0;32mI (326412) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (326422) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (328132) SENSORES_MQTT: MQTT → [mesa1/lux] = 624.41[0m
+[0;32mI (328132) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (328132) SENSORES_MQTT: MQTT → [mesa2/lux] = 603.46[0m
+[0;32mI (328142) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (328142) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (328152) SENSORES_MQTT: Mesa1 -> Lux: 624.41 lx | Dist min: 819.00 cm[0m
+[0;32mI (328162) SENSORES_MQTT: Mesa2 -> Lux: 603.46 lx | Dist min: 819.00 cm[0m
+[0;32mI (328162) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (328172) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (329902) SENSORES_MQTT: MQTT → [mesa1/lux] = 618.85[0m
+[0;32mI (329902) SENSORES_MQTT: MQTT → [mesa1/distancia] = 42.20[0m
+[0;32mI (329902) SENSORES_MQTT: MQTT → [mesa2/lux] = 598.08[0m
+[0;32mI (329912) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (329912) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (329922) SENSORES_MQTT: Mesa1 -> Lux: 618.85 lx | Dist min: 42.20 cm[0m
+[0;32mI (329932) SENSORES_MQTT: Mesa2 -> Lux: 598.08 lx | Dist min: 819.00 cm[0m
+[0;32mI (329932) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (329942) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (331652) SENSORES_MQTT: MQTT → [mesa1/lux] = 618.85[0m
+[0;32mI (331652) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (331652) SENSORES_MQTT: MQTT → [mesa2/lux] = 598.08[0m
+[0;32mI (331662) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (331662) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (331672) SENSORES_MQTT: Mesa1 -> Lux: 618.85 lx | Dist min: 819.00 cm[0m
+[0;32mI (331682) SENSORES_MQTT: Mesa2 -> Lux: 598.08 lx | Dist min: 819.00 cm[0m
+[0;32mI (331682) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (331692) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (333442) SENSORES_MQTT: MQTT → [mesa1/lux] = 621.63[0m
+[0;32mI (333442) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.10[0m
+[0;32mI (333442) SENSORES_MQTT: MQTT → [mesa2/lux] = 600.77[0m
+[0;32mI (333452) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (333452) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (333462) SENSORES_MQTT: Mesa1 -> Lux: 621.63 lx | Dist min: 819.10 cm[0m
+[0;32mI (333472) SENSORES_MQTT: Mesa2 -> Lux: 600.77 lx | Dist min: 819.00 cm[0m
+[0;32mI (333472) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (333482) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (335202) SENSORES_MQTT: MQTT → [mesa1/lux] = 621.63[0m
+[0;32mI (335202) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (335202) SENSORES_MQTT: MQTT → [mesa2/lux] = 600.77[0m
+[0;32mI (335212) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (335212) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (335222) SENSORES_MQTT: Mesa1 -> Lux: 621.63 lx | Dist min: 819.00 cm[0m
+[0;32mI (335232) SENSORES_MQTT: Mesa2 -> Lux: 600.77 lx | Dist min: 819.00 cm[0m
+[0;32mI (335232) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (335242) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (336912) SENSORES_MQTT: MQTT → [mesa1/lux] = 618.85[0m
+[0;32mI (336912) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (336912) SENSORES_MQTT: MQTT → [mesa2/lux] = 598.08[0m
+[0;32mI (336922) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (336922) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (336932) SENSORES_MQTT: Mesa1 -> Lux: 618.85 lx | Dist min: 819.00 cm[0m
+[0;32mI (336942) SENSORES_MQTT: Mesa2 -> Lux: 598.08 lx | Dist min: 819.00 cm[0m
+[0;32mI (336942) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (336952) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (338672) SENSORES_MQTT: MQTT → [mesa1/lux] = 618.85[0m
+[0;32mI (338672) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (338672) SENSORES_MQTT: MQTT → [mesa2/lux] = 598.08[0m
+[0;32mI (338682) SENSORES_MQTT: MQTT → [mesa2/distancia] = 12.80[0m
+[0;32mI (338682) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (338692) SENSORES_MQTT: Mesa1 -> Lux: 618.85 lx | Dist min: 819.00 cm[0m
+[0;32mI (338702) SENSORES_MQTT: Mesa2 -> Lux: 598.08 lx | Dist min: 12.80 cm[0m
+[0;32mI (338702) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (338712) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (340442) SENSORES_MQTT: MQTT → [mesa1/lux] = 617.46[0m
+[0;32mI (340442) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (340442) SENSORES_MQTT: MQTT → [mesa2/lux] = 596.74[0m
+[0;32mI (340452) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (340452) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (340462) SENSORES_MQTT: Mesa1 -> Lux: 617.46 lx | Dist min: 819.00 cm[0m
+[0;32mI (340472) SENSORES_MQTT: Mesa2 -> Lux: 596.74 lx | Dist min: 819.00 cm[0m
+[0;32mI (340472) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (340482) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (342172) SENSORES_MQTT: MQTT → [mesa1/lux] = 620.24[0m
+[0;32mI (342172) SENSORES_MQTT: MQTT → [mesa1/distancia] = 68.30[0m
+[0;32mI (342172) SENSORES_MQTT: MQTT → [mesa2/lux] = 599.42[0m
+[0;32mI (342182) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (342182) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (342192) SENSORES_MQTT: Mesa1 -> Lux: 620.24 lx | Dist min: 68.30 cm[0m
+[0;32mI (342202) SENSORES_MQTT: Mesa2 -> Lux: 599.42 lx | Dist min: 819.00 cm[0m
+[0;32mI (342202) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (342212) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (343962) SENSORES_MQTT: MQTT → [mesa1/lux] = 620.24[0m
+[0;32mI (343962) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (343962) SENSORES_MQTT: MQTT → [mesa2/lux] = 599.42[0m
+[0;32mI (343972) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (343972) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (343982) SENSORES_MQTT: Mesa1 -> Lux: 620.24 lx | Dist min: 819.00 cm[0m
+[0;32mI (343992) SENSORES_MQTT: Mesa2 -> Lux: 599.42 lx | Dist min: 819.00 cm[0m
+[0;32mI (343992) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (344002) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (345732) SENSORES_MQTT: MQTT → [mesa1/lux] = 617.46[0m
+[0;32mI (345732) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (345732) SENSORES_MQTT: MQTT → [mesa2/lux] = 596.74[0m
+[0;32mI (345742) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (345742) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (345752) SENSORES_MQTT: Mesa1 -> Lux: 617.46 lx | Dist min: 819.00 cm[0m
+[0;32mI (345762) SENSORES_MQTT: Mesa2 -> Lux: 596.74 lx | Dist min: 819.00 cm[0m
+[0;32mI (345762) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (345772) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (347522) SENSORES_MQTT: MQTT → [mesa1/lux] = 617.46[0m
+[0;32mI (347522) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (347522) SENSORES_MQTT: MQTT → [mesa2/lux] = 596.74[0m
+[0;32mI (347532) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (347532) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (347542) SENSORES_MQTT: Mesa1 -> Lux: 617.46 lx | Dist min: 819.00 cm[0m
+[0;32mI (347552) SENSORES_MQTT: Mesa2 -> Lux: 596.74 lx | Dist min: 819.00 cm[0m
+[0;32mI (347552) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (347562) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (349242) SENSORES_MQTT: MQTT → [mesa1/lux] = 618.85[0m
+[0;32mI (349242) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (349242) SENSORES_MQTT: MQTT → [mesa2/lux] = 598.08[0m
+[0;32mI (349252) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (349252) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (349262) SENSORES_MQTT: Mesa1 -> Lux: 618.85 lx | Dist min: 819.00 cm[0m
+[0;32mI (349272) SENSORES_MQTT: Mesa2 -> Lux: 598.08 lx | Dist min: 819.00 cm[0m
+[0;32mI (349272) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (349282) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (351002) SENSORES_MQTT: MQTT → [mesa1/lux] = 620.24[0m
+[0;32mI (351002) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (351002) SENSORES_MQTT: MQTT → [mesa2/lux] = 599.42[0m
+[0;32mI (351012) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (351012) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (351022) SENSORES_MQTT: Mesa1 -> Lux: 620.24 lx | Dist min: 819.00 cm[0m
+[0;32mI (351032) SENSORES_MQTT: Mesa2 -> Lux: 599.42 lx | Dist min: 819.00 cm[0m
+[0;32mI (351032) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (351042) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (352752) SENSORES_MQTT: MQTT → [mesa1/lux] = 620.24[0m
+[0;32mI (352752) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (352752) SENSORES_MQTT: MQTT → [mesa2/lux] = 599.42[0m
+[0;32mI (352762) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (352762) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (352772) SENSORES_MQTT: Mesa1 -> Lux: 620.24 lx | Dist min: 819.00 cm[0m
+[0;32mI (352782) SENSORES_MQTT: Mesa2 -> Lux: 599.42 lx | Dist min: 819.00 cm[0m
+[0;32mI (352782) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (352792) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (354532) SENSORES_MQTT: MQTT → [mesa1/lux] = 618.85[0m
+[0;32mI (354532) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (354532) SENSORES_MQTT: MQTT → [mesa2/lux] = 598.08[0m
+[0;32mI (354542) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (354552) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (354552) SENSORES_MQTT: Mesa1 -> Lux: 618.85 lx | Dist min: 819.00 cm[0m
+[0;32mI (354562) SENSORES_MQTT: Mesa2 -> Lux: 598.08 lx | Dist min: 819.00 cm[0m
+[0;32mI (354562) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (354572) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (356302) SENSORES_MQTT: MQTT → [mesa1/lux] = 617.46[0m
+[0;32mI (356302) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (356302) SENSORES_MQTT: MQTT → [mesa2/lux] = 596.74[0m
+[0;32mI (356312) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (356312) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (356322) SENSORES_MQTT: Mesa1 -> Lux: 617.46 lx | Dist min: 819.00 cm[0m
+[0;32mI (356332) SENSORES_MQTT: Mesa2 -> Lux: 596.74 lx | Dist min: 819.00 cm[0m
+[0;32mI (356332) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (356342) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (358072) SENSORES_MQTT: MQTT → [mesa1/lux] = 620.24[0m
+[0;32mI (358072) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (358072) SENSORES_MQTT: MQTT → [mesa2/lux] = 599.42[0m
+[0;32mI (358082) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.10[0m
+[0;32mI (358082) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (358092) SENSORES_MQTT: Mesa1 -> Lux: 620.24 lx | Dist min: 819.00 cm[0m
+[0;32mI (358102) SENSORES_MQTT: Mesa2 -> Lux: 599.42 lx | Dist min: 819.10 cm[0m
+[0;32mI (358102) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (358112) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (359802) SENSORES_MQTT: MQTT → [mesa1/lux] = 616.07[0m
+[0;32mI (359802) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (359802) SENSORES_MQTT: MQTT → [mesa2/lux] = 595.39[0m
+[0;32mI (359812) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (359812) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (359822) SENSORES_MQTT: Mesa1 -> Lux: 616.07 lx | Dist min: 819.00 cm[0m
+[0;32mI (359832) SENSORES_MQTT: Mesa2 -> Lux: 595.39 lx | Dist min: 819.00 cm[0m
+[0;32mI (359832) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (359842) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (361562) SENSORES_MQTT: MQTT → [mesa1/lux] = 620.24[0m
+[0;32mI (361562) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (361562) SENSORES_MQTT: MQTT → [mesa2/lux] = 599.42[0m
+[0;32mI (361572) SENSORES_MQTT: MQTT → [mesa2/distancia] = 111.70[0m
+[0;32mI (361572) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (361582) SENSORES_MQTT: Mesa1 -> Lux: 620.24 lx | Dist min: 819.00 cm[0m
+[0;32mI (361592) SENSORES_MQTT: Mesa2 -> Lux: 599.42 lx | Dist min: 111.70 cm[0m
+[0;32mI (361592) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (361602) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (363342) SENSORES_MQTT: MQTT → [mesa1/lux] = 621.63[0m
+[0;32mI (363342) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (363342) SENSORES_MQTT: MQTT → [mesa2/lux] = 600.77[0m
+[0;32mI (363352) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (363352) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (363362) SENSORES_MQTT: Mesa1 -> Lux: 621.63 lx | Dist min: 819.00 cm[0m
+[0;32mI (363372) SENSORES_MQTT: Mesa2 -> Lux: 600.77 lx | Dist min: 819.00 cm[0m
+[0;32mI (363372) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (363382) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (365092) SENSORES_MQTT: MQTT → [mesa1/lux] = 621.63[0m
+[0;32mI (365092) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (365092) SENSORES_MQTT: MQTT → [mesa2/lux] = 600.77[0m
+[0;32mI (365102) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (365102) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (365112) SENSORES_MQTT: Mesa1 -> Lux: 621.63 lx | Dist min: 819.00 cm[0m
+[0;32mI (365122) SENSORES_MQTT: Mesa2 -> Lux: 600.77 lx | Dist min: 819.00 cm[0m
+[0;32mI (365122) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (365132) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (366862) SENSORES_MQTT: MQTT → [mesa1/lux] = 621.63[0m
+[0;32mI (366862) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (366862) SENSORES_MQTT: MQTT → [mesa2/lux] = 600.77[0m
+[0;32mI (366872) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (366882) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (366882) SENSORES_MQTT: Mesa1 -> Lux: 621.63 lx | Dist min: 819.00 cm[0m
+[0;32mI (366892) SENSORES_MQTT: Mesa2 -> Lux: 600.77 lx | Dist min: 819.00 cm[0m
+[0;32mI (366892) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (366902) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (368642) SENSORES_MQTT: MQTT → [mesa1/lux] = 625.80[0m
+[0;32mI (368642) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (368642) SENSORES_MQTT: MQTT → [mesa2/lux] = 604.80[0m
+[0;32mI (368652) SENSORES_MQTT: MQTT → [mesa2/distancia] = 21.00[0m
+[0;32mI (368652) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (368662) SENSORES_MQTT: Mesa1 -> Lux: 625.80 lx | Dist min: 819.00 cm[0m
+[0;32mI (368672) SENSORES_MQTT: Mesa2 -> Lux: 604.80 lx | Dist min: 21.00 cm[0m
+[0;32mI (368672) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (368682) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (370362) SENSORES_MQTT: MQTT → [mesa1/lux] = 625.80[0m
+[0;32mI (370362) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (370362) SENSORES_MQTT: MQTT → [mesa2/lux] = 604.80[0m
+[0;32mI (370372) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (370372) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (370382) SENSORES_MQTT: Mesa1 -> Lux: 625.80 lx | Dist min: 819.00 cm[0m
+[0;32mI (370392) SENSORES_MQTT: Mesa2 -> Lux: 604.80 lx | Dist min: 819.00 cm[0m
+[0;32mI (370392) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (370402) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (372132) SENSORES_MQTT: MQTT → [mesa1/lux] = 621.63[0m
+[0;32mI (372132) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (372132) SENSORES_MQTT: MQTT → [mesa2/lux] = 600.77[0m
+[0;32mI (372142) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (372142) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (372152) SENSORES_MQTT: Mesa1 -> Lux: 621.63 lx | Dist min: 819.00 cm[0m
+[0;32mI (372162) SENSORES_MQTT: Mesa2 -> Lux: 600.77 lx | Dist min: 819.00 cm[0m
+[0;32mI (372162) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (372172) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (373872) SENSORES_MQTT: MQTT → [mesa1/lux] = 624.41[0m
+[0;32mI (373872) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (373872) SENSORES_MQTT: MQTT → [mesa2/lux] = 603.46[0m
+[0;32mI (373882) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (373882) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (373892) SENSORES_MQTT: Mesa1 -> Lux: 624.41 lx | Dist min: 819.00 cm[0m
+[0;32mI (373902) SENSORES_MQTT: Mesa2 -> Lux: 603.46 lx | Dist min: 819.00 cm[0m
+[0;32mI (373902) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (373912) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (375632) SENSORES_MQTT: MQTT → [mesa1/lux] = 625.80[0m
+[0;32mI (375632) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (375632) SENSORES_MQTT: MQTT → [mesa2/lux] = 604.80[0m
+[0;32mI (375642) SENSORES_MQTT: MQTT → [mesa2/distancia] = 21.00[0m
+[0;32mI (375642) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (375652) SENSORES_MQTT: Mesa1 -> Lux: 625.80 lx | Dist min: 819.00 cm[0m
+[0;32mI (375662) SENSORES_MQTT: Mesa2 -> Lux: 604.80 lx | Dist min: 21.00 cm[0m
+[0;32mI (375662) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (375672) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (377382) SENSORES_MQTT: MQTT → [mesa1/lux] = 620.24[0m
+[0;32mI (377382) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (377382) SENSORES_MQTT: MQTT → [mesa2/lux] = 599.42[0m
+[0;32mI (377392) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (377392) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (377402) SENSORES_MQTT: Mesa1 -> Lux: 620.24 lx | Dist min: 819.00 cm[0m
+[0;32mI (377412) SENSORES_MQTT: Mesa2 -> Lux: 599.42 lx | Dist min: 819.00 cm[0m
+[0;32mI (377412) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (377422) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (379142) SENSORES_MQTT: MQTT → [mesa1/lux] = 623.02[0m
+[0;32mI (379142) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.10[0m
+[0;32mI (379142) SENSORES_MQTT: MQTT → [mesa2/lux] = 602.11[0m
+[0;32mI (379152) SENSORES_MQTT: MQTT → [mesa2/distancia] = 4.20[0m
+[0;32mI (379152) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (379162) SENSORES_MQTT: Mesa1 -> Lux: 623.02 lx | Dist min: 819.10 cm[0m
+[0;32mI (379172) SENSORES_MQTT: Mesa2 -> Lux: 602.11 lx | Dist min: 4.20 cm[0m
+[0;32mI (379172) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (379182) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (380882) SENSORES_MQTT: MQTT → [mesa1/lux] = 624.41[0m
+[0;32mI (380882) SENSORES_MQTT: MQTT → [mesa1/distancia] = 76.90[0m
+[0;32mI (380882) SENSORES_MQTT: MQTT → [mesa2/lux] = 603.46[0m
+[0;32mI (380892) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (380892) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (380902) SENSORES_MQTT: Mesa1 -> Lux: 624.41 lx | Dist min: 76.90 cm[0m
+[0;32mI (380912) SENSORES_MQTT: Mesa2 -> Lux: 603.46 lx | Dist min: 819.00 cm[0m
+[0;32mI (380912) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (380922) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (382632) SENSORES_MQTT: MQTT → [mesa1/lux] = 621.63[0m
+[0;32mI (382632) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (382632) SENSORES_MQTT: MQTT → [mesa2/lux] = 600.77[0m
+[0;32mI (382642) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (382642) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (382652) SENSORES_MQTT: Mesa1 -> Lux: 621.63 lx | Dist min: 819.00 cm[0m
+[0;32mI (382662) SENSORES_MQTT: Mesa2 -> Lux: 600.77 lx | Dist min: 819.00 cm[0m
+[0;32mI (382662) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (382672) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (384372) SENSORES_MQTT: MQTT → [mesa1/lux] = 621.63[0m
+[0;32mI (384372) SENSORES_MQTT: MQTT → [mesa1/distancia] = 79.30[0m
+[0;32mI (384372) SENSORES_MQTT: MQTT → [mesa2/lux] = 600.77[0m
+[0;32mI (384382) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (384382) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (384392) SENSORES_MQTT: Mesa1 -> Lux: 621.63 lx | Dist min: 79.30 cm[0m
+[0;32mI (384402) SENSORES_MQTT: Mesa2 -> Lux: 600.77 lx | Dist min: 819.00 cm[0m
+[0;32mI (384402) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (384412) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (386122) SENSORES_MQTT: MQTT → [mesa1/lux] = 627.19[0m
+[0;32mI (386122) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (386122) SENSORES_MQTT: MQTT → [mesa2/lux] = 606.14[0m
+[0;32mI (386132) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (386132) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (386142) SENSORES_MQTT: Mesa1 -> Lux: 627.19 lx | Dist min: 819.00 cm[0m
+[0;32mI (386152) SENSORES_MQTT: Mesa2 -> Lux: 606.14 lx | Dist min: 819.00 cm[0m
+[0;32mI (386152) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (386162) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (387902) SENSORES_MQTT: MQTT → [mesa1/lux] = 627.19[0m
+[0;32mI (387902) SENSORES_MQTT: MQTT → [mesa1/distancia] = 18.30[0m
+[0;32mI (387902) SENSORES_MQTT: MQTT → [mesa2/lux] = 606.14[0m
+[0;32mI (387912) SENSORES_MQTT: MQTT → [mesa2/distancia] = 21.20[0m
+[0;32mI (387912) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (387922) SENSORES_MQTT: Mesa1 -> Lux: 627.19 lx | Dist min: 18.30 cm[0m
+[0;32mI (387932) SENSORES_MQTT: Mesa2 -> Lux: 606.14 lx | Dist min: 21.20 cm[0m
+[0;32mI (387932) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (387942) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (389652) SENSORES_MQTT: MQTT → [mesa1/lux] = 621.63[0m
+[0;32mI (389652) SENSORES_MQTT: MQTT → [mesa1/distancia] = 74.50[0m
+[0;32mI (389652) SENSORES_MQTT: MQTT → [mesa2/lux] = 600.77[0m
+[0;32mI (389662) SENSORES_MQTT: MQTT → [mesa2/distancia] = 38.40[0m
+[0;32mI (389662) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (389672) SENSORES_MQTT: Mesa1 -> Lux: 621.63 lx | Dist min: 74.50 cm[0m
+[0;32mI (389682) SENSORES_MQTT: Mesa2 -> Lux: 600.77 lx | Dist min: 38.40 cm[0m
+[0;32mI (389682) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (389692) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (391402) SENSORES_MQTT: MQTT → [mesa1/lux] = 624.41[0m
+[0;32mI (391402) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (391402) SENSORES_MQTT: MQTT → [mesa2/lux] = 603.46[0m
+[0;32mI (391412) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (391412) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (391422) SENSORES_MQTT: Mesa1 -> Lux: 624.41 lx | Dist min: 819.00 cm[0m
+[0;32mI (391432) SENSORES_MQTT: Mesa2 -> Lux: 603.46 lx | Dist min: 819.00 cm[0m
+[0;32mI (391442) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (391442) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (393182) SENSORES_MQTT: MQTT → [mesa1/lux] = 623.02[0m
+[0;32mI (393182) SENSORES_MQTT: MQTT → [mesa1/distancia] = 50.10[0m
+[0;32mI (393182) SENSORES_MQTT: MQTT → [mesa2/lux] = 602.11[0m
+[0;32mI (393192) SENSORES_MQTT: MQTT → [mesa2/distancia] = 33.10[0m
+[0;32mI (393192) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (393202) SENSORES_MQTT: Mesa1 -> Lux: 623.02 lx | Dist min: 50.10 cm[0m
+[0;32mI (393212) SENSORES_MQTT: Mesa2 -> Lux: 602.11 lx | Dist min: 33.10 cm[0m
+[0;32mI (393212) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (393222) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (394962) SENSORES_MQTT: MQTT → [mesa1/lux] = 624.41[0m
+[0;32mI (394962) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (394962) SENSORES_MQTT: MQTT → [mesa2/lux] = 603.46[0m
+[0;32mI (394972) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (394972) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (394982) SENSORES_MQTT: Mesa1 -> Lux: 624.41 lx | Dist min: 819.00 cm[0m
+[0;32mI (394982) SENSORES_MQTT: Mesa2 -> Lux: 603.46 lx | Dist min: 819.00 cm[0m
+[0;32mI (394992) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (395002) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (396732) SENSORES_MQTT: MQTT → [mesa1/lux] = 625.80[0m
+[0;32mI (396732) SENSORES_MQTT: MQTT → [mesa1/distancia] = 70.60[0m
+[0;32mI (396732) SENSORES_MQTT: MQTT → [mesa2/lux] = 604.80[0m
+[0;32mI (396742) SENSORES_MQTT: MQTT → [mesa2/distancia] = 34.10[0m
+[0;32mI (396742) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (396752) SENSORES_MQTT: Mesa1 -> Lux: 625.80 lx | Dist min: 70.60 cm[0m
+[0;32mI (396762) SENSORES_MQTT: Mesa2 -> Lux: 604.80 lx | Dist min: 34.10 cm[0m
+[0;32mI (396762) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (396772) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (398472) SENSORES_MQTT: MQTT → [mesa1/lux] = 628.58[0m
+[0;32mI (398472) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (398472) SENSORES_MQTT: MQTT → [mesa2/lux] = 607.49[0m
+[0;32mI (398482) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (398482) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (398492) SENSORES_MQTT: Mesa1 -> Lux: 628.58 lx | Dist min: 819.00 cm[0m
+[0;32mI (398502) SENSORES_MQTT: Mesa2 -> Lux: 607.49 lx | Dist min: 819.00 cm[0m
+[0;32mI (398502) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (398512) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (400192) SENSORES_MQTT: MQTT → [mesa1/lux] = 624.41[0m
+[0;32mI (400192) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (400192) SENSORES_MQTT: MQTT → [mesa2/lux] = 603.46[0m
+[0;32mI (400202) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (400202) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (400212) SENSORES_MQTT: Mesa1 -> Lux: 624.41 lx | Dist min: 819.00 cm[0m
+[0;32mI (400222) SENSORES_MQTT: Mesa2 -> Lux: 603.46 lx | Dist min: 819.00 cm[0m
+[0;32mI (400222) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (400232) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (401972) SENSORES_MQTT: MQTT → [mesa1/lux] = 623.02[0m
+[0;32mI (401972) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (401972) SENSORES_MQTT: MQTT → [mesa2/lux] = 602.11[0m
+[0;32mI (401982) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (401982) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (401992) SENSORES_MQTT: Mesa1 -> Lux: 623.02 lx | Dist min: 819.00 cm[0m
+[0;32mI (402002) SENSORES_MQTT: Mesa2 -> Lux: 602.11 lx | Dist min: 819.00 cm[0m
+[0;32mI (402002) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (402012) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (403732) SENSORES_MQTT: MQTT → [mesa1/lux] = 624.41[0m
+[0;32mI (403732) SENSORES_MQTT: MQTT → [mesa1/distancia] = 56.70[0m
+[0;32mI (403732) SENSORES_MQTT: MQTT → [mesa2/lux] = 603.46[0m
+[0;32mI (403742) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (403742) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (403752) SENSORES_MQTT: Mesa1 -> Lux: 624.41 lx | Dist min: 56.70 cm[0m
+[0;32mI (403762) SENSORES_MQTT: Mesa2 -> Lux: 603.46 lx | Dist min: 819.00 cm[0m
+[0;32mI (403762) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (403772) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (405492) SENSORES_MQTT: MQTT → [mesa1/lux] = 624.41[0m
+[0;32mI (405492) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.10[0m
+[0;32mI (405492) SENSORES_MQTT: MQTT → [mesa2/lux] = 603.46[0m
+[0;32mI (405502) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (405502) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (405512) SENSORES_MQTT: Mesa1 -> Lux: 624.41 lx | Dist min: 819.10 cm[0m
+[0;32mI (405522) SENSORES_MQTT: Mesa2 -> Lux: 603.46 lx | Dist min: 819.00 cm[0m
+[0;32mI (405522) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (405532) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (407252) SENSORES_MQTT: MQTT → [mesa1/lux] = 623.02[0m
+[0;32mI (407252) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (407252) SENSORES_MQTT: MQTT → [mesa2/lux] = 602.11[0m
+[0;32mI (407262) SENSORES_MQTT: MQTT → [mesa2/distancia] = 28.20[0m
+[0;32mI (407262) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (407272) SENSORES_MQTT: Mesa1 -> Lux: 623.02 lx | Dist min: 819.00 cm[0m
+[0;32mI (407282) SENSORES_MQTT: Mesa2 -> Lux: 602.11 lx | Dist min: 28.20 cm[0m
+[0;32mI (407282) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (407292) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (409002) SENSORES_MQTT: MQTT → [mesa1/lux] = 624.41[0m
+[0;32mI (409002) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (409002) SENSORES_MQTT: MQTT → [mesa2/lux] = 603.46[0m
+[0;32mI (409012) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (409012) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (409022) SENSORES_MQTT: Mesa1 -> Lux: 624.41 lx | Dist min: 819.00 cm[0m
+[0;32mI (409032) SENSORES_MQTT: Mesa2 -> Lux: 603.46 lx | Dist min: 819.00 cm[0m
+[0;32mI (409032) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (409042) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (410742) SENSORES_MQTT: MQTT → [mesa1/lux] = 623.02[0m
+[0;32mI (410742) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (410742) SENSORES_MQTT: MQTT → [mesa2/lux] = 602.11[0m
+[0;32mI (410752) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (410752) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (410762) SENSORES_MQTT: Mesa1 -> Lux: 623.02 lx | Dist min: 819.00 cm[0m
+[0;32mI (410772) SENSORES_MQTT: Mesa2 -> Lux: 602.11 lx | Dist min: 819.00 cm[0m
+[0;32mI (410772) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (410782) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (412512) SENSORES_MQTT: MQTT → [mesa1/lux] = 623.02[0m
+[0;32mI (412512) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (412512) SENSORES_MQTT: MQTT → [mesa2/lux] = 602.11[0m
+[0;32mI (412522) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (412522) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (412532) SENSORES_MQTT: Mesa1 -> Lux: 623.02 lx | Dist min: 819.00 cm[0m
+[0;32mI (412542) SENSORES_MQTT: Mesa2 -> Lux: 602.11 lx | Dist min: 819.00 cm[0m
+[0;32mI (412542) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (412552) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (414262) SENSORES_MQTT: MQTT → [mesa1/lux] = 625.80[0m
+[0;32mI (414262) SENSORES_MQTT: MQTT → [mesa1/distancia] = 52.60[0m
+[0;32mI (414262) SENSORES_MQTT: MQTT → [mesa2/lux] = 604.80[0m
+[0;32mI (414272) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (414272) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (414282) SENSORES_MQTT: Mesa1 -> Lux: 625.80 lx | Dist min: 52.60 cm[0m
+[0;32mI (414292) SENSORES_MQTT: Mesa2 -> Lux: 604.80 lx | Dist min: 819.00 cm[0m
+[0;32mI (414292) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (414302) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (416002) SENSORES_MQTT: MQTT → [mesa1/lux] = 624.41[0m
+[0;32mI (416002) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (416002) SENSORES_MQTT: MQTT → [mesa2/lux] = 603.46[0m
+[0;32mI (416012) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (416012) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (416022) SENSORES_MQTT: Mesa1 -> Lux: 624.41 lx | Dist min: 819.00 cm[0m
+[0;32mI (416032) SENSORES_MQTT: Mesa2 -> Lux: 603.46 lx | Dist min: 819.00 cm[0m
+[0;32mI (416032) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (416042) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (417752) SENSORES_MQTT: MQTT → [mesa1/lux] = 625.80[0m
+[0;32mI (417752) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (417752) SENSORES_MQTT: MQTT → [mesa2/lux] = 604.80[0m
+[0;32mI (417762) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (417762) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (417772) SENSORES_MQTT: Mesa1 -> Lux: 625.80 lx | Dist min: 819.00 cm[0m
+[0;32mI (417782) SENSORES_MQTT: Mesa2 -> Lux: 604.80 lx | Dist min: 819.00 cm[0m
+[0;32mI (417782) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (417792) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (419502) SENSORES_MQTT: MQTT → [mesa1/lux] = 624.41[0m
+[0;32mI (419502) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (419502) SENSORES_MQTT: MQTT → [mesa2/lux] = 603.46[0m
+[0;32mI (419512) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (419512) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (419522) SENSORES_MQTT: Mesa1 -> Lux: 624.41 lx | Dist min: 819.00 cm[0m
+[0;32mI (419532) SENSORES_MQTT: Mesa2 -> Lux: 603.46 lx | Dist min: 819.00 cm[0m
+[0;32mI (419532) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (419542) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (421292) SENSORES_MQTT: MQTT → [mesa1/lux] = 627.19[0m
+[0;32mI (421292) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (421292) SENSORES_MQTT: MQTT → [mesa2/lux] = 606.14[0m
+[0;32mI (421302) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (421302) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (421312) SENSORES_MQTT: Mesa1 -> Lux: 627.19 lx | Dist min: 819.00 cm[0m
+[0;32mI (421322) SENSORES_MQTT: Mesa2 -> Lux: 606.14 lx | Dist min: 819.00 cm[0m
+[0;32mI (421322) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (421332) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (423032) SENSORES_MQTT: MQTT → [mesa1/lux] = 631.36[0m
+[0;32mI (423032) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (423032) SENSORES_MQTT: MQTT → [mesa2/lux] = 610.18[0m
+[0;32mI (423042) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (423042) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (423052) SENSORES_MQTT: Mesa1 -> Lux: 631.36 lx | Dist min: 819.00 cm[0m
+[0;32mI (423062) SENSORES_MQTT: Mesa2 -> Lux: 610.18 lx | Dist min: 819.00 cm[0m
+[0;32mI (423062) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (423072) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (424812) SENSORES_MQTT: MQTT → [mesa1/lux] = 631.36[0m
+[0;32mI (424812) SENSORES_MQTT: MQTT → [mesa1/distancia] = 42.40[0m
+[0;32mI (424812) SENSORES_MQTT: MQTT → [mesa2/lux] = 610.18[0m
+[0;32mI (424822) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (424822) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (424832) SENSORES_MQTT: Mesa1 -> Lux: 631.36 lx | Dist min: 42.40 cm[0m
+[0;32mI (424842) SENSORES_MQTT: Mesa2 -> Lux: 610.18 lx | Dist min: 819.00 cm[0m
+[0;32mI (424842) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (424852) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (426562) SENSORES_MQTT: MQTT → [mesa1/lux] = 627.19[0m
+[0;32mI (426562) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (426562) SENSORES_MQTT: MQTT → [mesa2/lux] = 606.14[0m
+[0;32mI (426572) SENSORES_MQTT: MQTT → [mesa2/distancia] = 113.70[0m
+[0;32mI (426572) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (426582) SENSORES_MQTT: Mesa1 -> Lux: 627.19 lx | Dist min: 819.00 cm[0m
+[0;32mI (426592) SENSORES_MQTT: Mesa2 -> Lux: 606.14 lx | Dist min: 113.70 cm[0m
+[0;32mI (426592) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (426602) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (428322) SENSORES_MQTT: MQTT → [mesa1/lux] = 631.36[0m
+[0;32mI (428322) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (428322) SENSORES_MQTT: MQTT → [mesa2/lux] = 610.18[0m
+[0;32mI (428332) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (428332) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (428342) SENSORES_MQTT: Mesa1 -> Lux: 631.36 lx | Dist min: 819.00 cm[0m
+[0;32mI (428352) SENSORES_MQTT: Mesa2 -> Lux: 610.18 lx | Dist min: 819.00 cm[0m
+[0;32mI (428352) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (428362) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (430082) SENSORES_MQTT: MQTT → [mesa1/lux] = 617.46[0m
+[0;32mI (430082) SENSORES_MQTT: MQTT → [mesa1/distancia] = 73.30[0m
+[0;32mI (430082) SENSORES_MQTT: MQTT → [mesa2/lux] = 596.74[0m
+[0;32mI (430092) SENSORES_MQTT: MQTT → [mesa2/distancia] = 819.00[0m
+[0;32mI (430092) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (430102) SENSORES_MQTT: Mesa1 -> Lux: 617.46 lx | Dist min: 73.30 cm[0m
+[0;32mI (430112) SENSORES_MQTT: Mesa2 -> Lux: 596.74 lx | Dist min: 819.00 cm[0m
+[0;32mI (430112) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (430122) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (431812) SENSORES_MQTT: MQTT → [mesa1/lux] = 621.63[0m
+[0;32mI (431812) SENSORES_MQTT: MQTT → [mesa1/distancia] = 71.90[0m
+[0;32mI (431812) SENSORES_MQTT: MQTT → [mesa2/lux] = 600.77[0m
+[0;32mI (431822) SENSORES_MQTT: MQTT → [mesa2/distancia] = 49.20[0m
+[0;32mI (431822) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (431832) SENSORES_MQTT: Mesa1 -> Lux: 621.63 lx | Dist min: 71.90 cm[0m
+[0;32mI (431842) SENSORES_MQTT: Mesa2 -> Lux: 600.77 lx | Dist min: 49.20 cm[0m
+[0;32mI (431842) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (431852) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (433582) SENSORES_MQTT: MQTT → [mesa1/lux] = 572.95[0m
+[0;32mI (433582) SENSORES_MQTT: MQTT → [mesa1/distancia] = 28.10[0m
+[0;32mI (433582) SENSORES_MQTT: MQTT → [mesa2/lux] = 553.73[0m
+[0;32mI (433592) SENSORES_MQTT: MQTT → [mesa2/distancia] = 26.00[0m
+[0;32mI (433592) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (433602) SENSORES_MQTT: Mesa1 -> Lux: 572.95 lx | Dist min: 28.10 cm[0m
+[0;32mI (433612) SENSORES_MQTT: Mesa2 -> Lux: 553.73 lx | Dist min: 26.00 cm[0m
+[0;32mI (433612) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (433622) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (435342) SENSORES_MQTT: MQTT → [mesa1/lux] = 574.35[0m
+[0;32mI (435342) SENSORES_MQTT: MQTT → [mesa1/distancia] = 26.80[0m
+[0;32mI (435342) SENSORES_MQTT: MQTT → [mesa2/lux] = 555.07[0m
+[0;32mI (435352) SENSORES_MQTT: MQTT → [mesa2/distancia] = 26.80[0m
+[0;32mI (435352) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (435362) SENSORES_MQTT: Mesa1 -> Lux: 574.35 lx | Dist min: 26.80 cm[0m
+[0;32mI (435372) SENSORES_MQTT: Mesa2 -> Lux: 555.07 lx | Dist min: 26.80 cm[0m
+[0;32mI (435372) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (435382) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (437112) SENSORES_MQTT: MQTT → [mesa1/lux] = 575.74[0m
+[0;32mI (437112) SENSORES_MQTT: MQTT → [mesa1/distancia] = 27.00[0m
+[0;32mI (437112) SENSORES_MQTT: MQTT → [mesa2/lux] = 556.42[0m
+[0;32mI (437122) SENSORES_MQTT: MQTT → [mesa2/distancia] = 26.60[0m
+[0;32mI (437122) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (437132) SENSORES_MQTT: Mesa1 -> Lux: 575.74 lx | Dist min: 27.00 cm[0m
+[0;32mI (437142) SENSORES_MQTT: Mesa2 -> Lux: 556.42 lx | Dist min: 26.60 cm[0m
+[0;32mI (437142) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (437152) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (438862) SENSORES_MQTT: MQTT → [mesa1/lux] = 574.35[0m
+[0;32mI (438862) SENSORES_MQTT: MQTT → [mesa1/distancia] = 22.10[0m
+[0;32mI (438862) SENSORES_MQTT: MQTT → [mesa2/lux] = 555.07[0m
+[0;32mI (438872) SENSORES_MQTT: MQTT → [mesa2/distancia] = 22.00[0m
+[0;32mI (438872) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (438882) SENSORES_MQTT: Mesa1 -> Lux: 574.35 lx | Dist min: 22.10 cm[0m
+[0;32mI (438892) SENSORES_MQTT: Mesa2 -> Lux: 555.07 lx | Dist min: 22.00 cm[0m
+[0;32mI (438892) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (438902) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (440602) SENSORES_MQTT: MQTT → [mesa1/lux] = 575.74[0m
+[0;32mI (440602) SENSORES_MQTT: MQTT → [mesa1/distancia] = 23.70[0m
+[0;32mI (440602) SENSORES_MQTT: MQTT → [mesa2/lux] = 556.42[0m
+[0;32mI (440612) SENSORES_MQTT: MQTT → [mesa2/distancia] = 24.20[0m
+[0;32mI (440612) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (440622) SENSORES_MQTT: Mesa1 -> Lux: 575.74 lx | Dist min: 23.70 cm[0m
+[0;32mI (440632) SENSORES_MQTT: Mesa2 -> Lux: 556.42 lx | Dist min: 24.20 cm[0m
+[0;32mI (440632) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (440642) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (442352) SENSORES_MQTT: MQTT → [mesa1/lux] = 571.56[0m
+[0;32mI (442352) SENSORES_MQTT: MQTT → [mesa1/distancia] = 23.90[0m
+[0;32mI (442352) SENSORES_MQTT: MQTT → [mesa2/lux] = 552.38[0m
+[0;32mI (442362) SENSORES_MQTT: MQTT → [mesa2/distancia] = 23.50[0m
+[0;32mI (442362) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (442372) SENSORES_MQTT: Mesa1 -> Lux: 571.56 lx | Dist min: 23.90 cm[0m
+[0;32mI (442382) SENSORES_MQTT: Mesa2 -> Lux: 552.38 lx | Dist min: 23.50 cm[0m
+[0;32mI (442382) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (442392) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (444102) SENSORES_MQTT: MQTT → [mesa1/lux] = 578.52[0m
+[0;32mI (444102) SENSORES_MQTT: MQTT → [mesa1/distancia] = 27.10[0m
+[0;32mI (444102) SENSORES_MQTT: MQTT → [mesa2/lux] = 559.10[0m
+[0;32mI (444112) SENSORES_MQTT: MQTT → [mesa2/distancia] = 26.40[0m
+[0;32mI (444112) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (444122) SENSORES_MQTT: Mesa1 -> Lux: 578.52 lx | Dist min: 27.10 cm[0m
+[0;32mI (444132) SENSORES_MQTT: Mesa2 -> Lux: 559.10 lx | Dist min: 26.40 cm[0m
+[0;32mI (444132) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (444142) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (446722) SENSORES_MQTT: MQTT → [mesa1/lux] = 571.56[0m
+[0;32mI (446722) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (446722) SENSORES_MQTT: MQTT → [mesa2/lux] = 552.38[0m
+[0;32mI (446732) SENSORES_MQTT: MQTT → [mesa2/distancia] = 0.00[0m
+[0;32mI (446732) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (446742) SENSORES_MQTT: Mesa1 -> Lux: 571.56 lx | Dist min: 819.00 cm[0m
+[0;32mI (446752) SENSORES_MQTT: Mesa2 -> Lux: 552.38 lx | Dist min: 0.00 cm[0m
+[0;32mI (446752) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (446762) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (449162) SENSORES_MQTT: MQTT → [mesa1/lux] = 578.52[0m
+[0;32mI (449162) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (449162) SENSORES_MQTT: MQTT → [mesa2/lux] = 559.10[0m
+[0;32mI (449162) SENSORES_MQTT: MQTT → [mesa2/distancia] = 0.00[0m
+[0;32mI (449172) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (449182) SENSORES_MQTT: Mesa1 -> Lux: 578.52 lx | Dist min: 819.00 cm[0m
+[0;32mI (449182) SENSORES_MQTT: Mesa2 -> Lux: 559.10 lx | Dist min: 0.00 cm[0m
+[0;32mI (449192) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (449202) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (451582) SENSORES_MQTT: MQTT → [mesa1/lux] = 596.60[0m
+[0;32mI (451582) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (451582) SENSORES_MQTT: MQTT → [mesa2/lux] = 576.58[0m
+[0;32mI (451582) SENSORES_MQTT: MQTT → [mesa2/distancia] = 0.00[0m
+[0;32mI (451592) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (451602) SENSORES_MQTT: Mesa1 -> Lux: 596.60 lx | Dist min: 819.00 cm[0m
+[0;32mI (451602) SENSORES_MQTT: Mesa2 -> Lux: 576.58 lx | Dist min: 0.00 cm[0m
+[0;32mI (451612) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (451622) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (454012) SENSORES_MQTT: MQTT → [mesa1/lux] = 621.63[0m
+[0;32mI (454012) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (454012) SENSORES_MQTT: MQTT → [mesa2/lux] = 600.77[0m
+[0;32mI (454012) SENSORES_MQTT: MQTT → [mesa2/distancia] = 0.00[0m
+[0;32mI (454022) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (454032) SENSORES_MQTT: Mesa1 -> Lux: 621.63 lx | Dist min: 819.00 cm[0m
+[0;32mI (454032) SENSORES_MQTT: Mesa2 -> Lux: 600.77 lx | Dist min: 0.00 cm[0m
+[0;32mI (454042) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (454052) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (456452) SENSORES_MQTT: MQTT → [mesa1/lux] = 623.02[0m
+[0;32mI (456452) SENSORES_MQTT: MQTT → [mesa1/distancia] = 85.70[0m
+[0;32mI (456452) SENSORES_MQTT: MQTT → [mesa2/lux] = 602.11[0m
+[0;32mI (456462) SENSORES_MQTT: MQTT → [mesa2/distancia] = 0.00[0m
+[0;32mI (456462) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (456472) SENSORES_MQTT: Mesa1 -> Lux: 623.02 lx | Dist min: 85.70 cm[0m
+[0;32mI (456472) SENSORES_MQTT: Mesa2 -> Lux: 602.11 lx | Dist min: 0.00 cm[0m
+[0;32mI (456482) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (456492) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (458882) SENSORES_MQTT: MQTT → [mesa1/lux] = 624.41[0m
+[0;32mI (458882) SENSORES_MQTT: MQTT → [mesa1/distancia] = 86.70[0m
+[0;32mI (458882) SENSORES_MQTT: MQTT → [mesa2/lux] = 603.46[0m
+[0;32mI (458882) SENSORES_MQTT: MQTT → [mesa2/distancia] = 0.00[0m
+[0;32mI (458892) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (458902) SENSORES_MQTT: Mesa1 -> Lux: 624.41 lx | Dist min: 86.70 cm[0m
+[0;32mI (458902) SENSORES_MQTT: Mesa2 -> Lux: 603.46 lx | Dist min: 0.00 cm[0m
+[0;32mI (458912) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (458922) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (461292) SENSORES_MQTT: MQTT → [mesa1/lux] = 624.41[0m
+[0;32mI (461292) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (461292) SENSORES_MQTT: MQTT → [mesa2/lux] = 603.46[0m
+[0;32mI (461292) SENSORES_MQTT: MQTT → [mesa2/distancia] = 0.00[0m
+[0;32mI (461302) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (461312) SENSORES_MQTT: Mesa1 -> Lux: 624.41 lx | Dist min: 819.00 cm[0m
+[0;32mI (461312) SENSORES_MQTT: Mesa2 -> Lux: 603.46 lx | Dist min: 0.00 cm[0m
+[0;32mI (461322) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (461332) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (463712) SENSORES_MQTT: MQTT → [mesa1/lux] = 625.80[0m
+[0;32mI (463712) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (463712) SENSORES_MQTT: MQTT → [mesa2/lux] = 604.80[0m
+[0;32mI (463712) SENSORES_MQTT: MQTT → [mesa2/distancia] = 0.00[0m
+[0;32mI (463722) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (463732) SENSORES_MQTT: Mesa1 -> Lux: 625.80 lx | Dist min: 819.00 cm[0m
+[0;32mI (463732) SENSORES_MQTT: Mesa2 -> Lux: 604.80 lx | Dist min: 0.00 cm[0m
+[0;32mI (463742) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (463752) SENSORES_MQTT: ------------------------------------------------------[0m
+[0;32mI (466142) SENSORES_MQTT: MQTT → [mesa1/lux] = 625.80[0m
+[0;32mI (466142) SENSORES_MQTT: MQTT → [mesa1/distancia] = 819.00[0m
+[0;32mI (466142) SENSORES_MQTT: MQTT → [mesa2/lux] = 604.80[0m
+[0;32mI (466142) SENSORES_MQTT: MQTT → [mesa2/distancia] = 0.00[0m
+[0;32mI (466152) SENSORES_MQTT: MQTT → [ambiente/movimento] = 1[0m
+[0;32mI (466162) SENSORES_MQTT: Mesa1 -> Lux: 625.80 lx | Dist min: 819.00 cm[0m
+[0;32mI (466162) SENSORES_MQTT: Mesa2 -> Lux: 604.80 lx | Dist min: 0.00 cm[0m
+[0;32mI (466172) SENSORES_MQTT: Ambiente -> Movimento: 1[0m
+[0;32mI (466182) SENSORES_MQTT: ------------------------------------------------------[0m

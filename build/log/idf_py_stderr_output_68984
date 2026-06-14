@@ -1,0 +1,963 @@
+[0;33m--- Warning: GDB cannot open serial ports accessed as COMx[0m
+[0;33m--- Using \\.\COM5 instead...[0m
+[0;33m--- esp-idf-monitor 1.8.0 on \\.\COM5 115200[0m
+[0;33m--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H[0m
+[0;33m--- Warning: Checksum mismatch between flashed and built applications. Checksum of built application is bffcbb255656c05efbf1dc6a4dc2475baef351c782c83315ec46ccc66d727fc3[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4207be78: [0;33mlwip_connect[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/api/sockets.c[0m[0m:[1;31m845[0m
+[0m--- 0x4207be3a: [0;33mlwip_connect[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/api/sockets.c[0m[0m:[1;31m824[0m
+[0m--- 0x40022494: [0;33mmulti_heap_internal_unlock[0m[0m in [0;32mROM[0m
+[0m--- 0x420924c8: [0;33mlwip_fcntl_r_wrapper[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/port/esp32xx/vfs_lwip.c[0m[0m:[1;31m65[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008410: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m587[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008436: [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008428: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008436: [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x40020886: [0;33msystimer_hal_get_counter_value[0m[0m in [0;32mROM[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x420940a8: [0;33mpcb_new[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/api/api_msg.c[0m[0m:[1;31m672[0m
+[0m--- 0x420940a0: [0;33mpcb_new[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/api/api_msg.c[0m[0m:[1;31m670[0m
+[0m--- 0x40030dca: [0;33mmemset[0m[0m in [0;32mROM[0m
+[0m--- 0x40030de6: [0;33mmemset[0m[0m in [0;32mROM[0m
+[0m--- 0x42094c34: [0;33mlwip_netconn_do_newconn[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/api/api_msg.c[0m[0m:[1;31m708[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008428: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008436: [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42070ea0: [0;33mppCheckTxIdle[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x42070e66: [0;33mppCheckTxIdle[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40022494: [0;33mmulti_heap_internal_unlock[0m[0m in [0;32mROM[0m
+[0m--- 0x4206e596: [0;33mpm_start[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008428: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008410: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m587[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008428: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x42008436: [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008436: [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008436: [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4002087e: [0;33msystimer_hal_get_counter_value[0m[0m in [0;32mROM[0m
+[0m--- 0x40802078: [0;33mesp_timer_impl_get_time[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_timer/src/esp_timer_impl_systimer.c[0m[0m:[1;31m72[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x40807120: [0;33msystimer_ticks_to_us[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_hw_support/port/esp32c6/systimer.c[0m[0m:[1;31m16[0m
+[0m--- 0x4200a37c: [0;33musb_serial_jtag_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_usb_serial_jtag/src/usb_serial_jtag_vfs.c[0m[0m:[1;31m132[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008428: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009576: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m219[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008428: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x42008410: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m587[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4003c102: [0;33m_vfprintf_r[0m[0m in [0;32mROM[0m
+[0m--- 0x4003dc38: [0;33m_vfprintf_r[0m[0m in [0;32mROM[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x40809cda: [0;33mvPortYield[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c[0m[0m:[1;31m654[0m
+[0m--- 0x40809cd0: [0;33mvPortYield[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c[0m[0m:[1;31m654[0m
+[0m--- 0x40022494: [0;33mmulti_heap_internal_unlock[0m[0m in [0;32mROM[0m
+[0m--- 0x408096a8: [0;33mxQueueReceive[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/queue.c[0m[0m:[1;31m1659[0m
+[0m--- 0x42008436: [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4080207a: [0;33mesp_timer_impl_get_time[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_timer/src/esp_timer_impl_systimer.c[0m[0m:[1;31m73[0m
+[0m--- 0x4080207a: [0;33mesp_timer_impl_get_time[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_timer/src/esp_timer_impl_systimer.c[0m[0m:[1;31m73[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x40807120: [0;33msystimer_ticks_to_us[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_hw_support/port/esp32c6/systimer.c[0m[0m:[1;31m16[0m
+[0m--- 0x4200a37c: [0;33musb_serial_jtag_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_usb_serial_jtag/src/usb_serial_jtag_vfs.c[0m[0m:[1;31m132[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008436: [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008410: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m587[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008436: [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008410: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m587[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008436: [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008436: [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x40020874: [0;33msystimer_hal_get_counter_value[0m[0m in [0;32mROM[0m
+[0m--- 0x40802078: [0;33mesp_timer_impl_get_time[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_timer/src/esp_timer_impl_systimer.c[0m[0m:[1;31m72[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x40807120: [0;33msystimer_ticks_to_us[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_hw_support/port/esp32c6/systimer.c[0m[0m:[1;31m16[0m
+[0m--- 0x4200a37c: [0;33musb_serial_jtag_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_usb_serial_jtag/src/usb_serial_jtag_vfs.c[0m[0m:[1;31m132[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x42008436: [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009576: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m219[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008428: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x42008428: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42010044: [0;33mmqtt_get_id[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/mqtt/esp-mqtt/lib/mqtt_msg.c[0m[0m:[1;31m280[0m
+[0m--- 0x4200d3ba: [0;33mesp_mqtt_dispatch_event_with_msgid[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/mqtt/esp-mqtt/mqtt_client.c[0m[0m:[1;31m1008[0m
+[0m--- 0x40028192: [0;33m__retarget_lock_release_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x4200d408: [0;33mesp_mqtt_client_dispatch_transport_error[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/mqtt/esp-mqtt/mqtt_client.c[0m[0m:[1;31m2255[0m
+[0m--- 0x4207a394: [0;33mget_socket[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/api/sockets.c[0m[0m:[1;31m484[0m
+[0m--- 0x4207c8a2: [0;33mlwip_setsockopt[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/api/sockets.c[0m[0m:[1;31m3242[0m
+[0m--- 0x40022494: [0;33mmulti_heap_internal_unlock[0m[0m in [0;32mROM[0m
+[0m--- 0x4207980e: [0;33mlwip_freeaddrinfo[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/api/netdb.c[0m[0m:[1;31m242[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008436: [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008436: [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x40020878: [0;33msystimer_hal_get_counter_value[0m[0m in [0;32mROM[0m
+[0m--- 0x40802078: [0;33mesp_timer_impl_get_time[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_timer/src/esp_timer_impl_systimer.c[0m[0m:[1;31m72[0m
+[0m--- 0x42008428: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008428: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008410: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m587[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008428: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200e8a8: [0;33mmqtt_client_enqueue_publish[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/mqtt/esp-mqtt/mqtt_client.c[0m[0m:[1;31m2025[0m
+[0m--- 0x4200fbb6: [0;33mesp_mqtt_client_publish[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/mqtt/esp-mqtt/mqtt_client.c[0m[0m:[1;31m2092[0m
+[0m--- 0x40028192: [0;33m__retarget_lock_release_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x42008436: [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008436: [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008428: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008428: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008436: [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008436: [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008428: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x40809c34: [0;33mvPortClearInterruptMaskFromISR[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c[0m[0m:[1;31m528[0m
+[0m--- 0x40809c9c: [0;33mvPortExitCritical[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c[0m[0m:[1;31m632[0m
+[0m--- 0x40022494: [0;33mmulti_heap_internal_unlock[0m[0m in [0;32mROM[0m
+[0m--- 0x408090c4: [0;33mxQueueGenericSend[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/queue.c[0m[0m:[1;31m1057[0m
+[0m--- 0x42008436: [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x40802074: [0;33mesp_timer_impl_get_time[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_timer/src/esp_timer_impl_systimer.c[0m[0m:[1;31m72[0m
+[0m--- 0x40000070: [0;33m__call_uartAttach[0m[0m in [0;32mROM[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x40807120: [0;33msystimer_ticks_to_us[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_hw_support/port/esp32c6/systimer.c[0m[0m:[1;31m16[0m
+[0m--- 0x4200a37c: [0;33musb_serial_jtag_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_usb_serial_jtag/src/usb_serial_jtag_vfs.c[0m[0m:[1;31m132[0m
+[0m--- 0x408096ae: [0;33mxQueueSemaphoreTake[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/queue.c[0m[0m:[1;31m1699[0m
+[0m--- 0x42091dea: [0;33msys_mutex_lock[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/port/freertos/sys_arch.c[0m[0m:[1;31m65[0m
+[0m--- 0x40022494: [0;33mmulti_heap_internal_unlock[0m[0m in [0;32mROM[0m
+[0m--- 0x420922fa: [0;33msys_arch_protect[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/port/freertos/sys_arch.c[0m[0m:[1;31m472[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008436: [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x42008410: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m587[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008436: [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008428: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x40020878: [0;33msystimer_hal_get_counter_value[0m[0m in [0;32mROM[0m
+[0m--- 0x40802078: [0;33mesp_timer_impl_get_time[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_timer/src/esp_timer_impl_systimer.c[0m[0m:[1;31m72[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x40807120: [0;33msystimer_ticks_to_us[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_hw_support/port/esp32c6/systimer.c[0m[0m:[1;31m16[0m
+[0m--- 0x4200a37c: [0;33musb_serial_jtag_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_usb_serial_jtag/src/usb_serial_jtag_vfs.c[0m[0m:[1;31m132[0m
+[0m--- 0x40809c8a: [0;33mvPortExitCritical[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c[0m[0m:[1;31m632[0m
+[0m--- 0x40809c9c: [0;33mvPortExitCritical[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c[0m[0m:[1;31m632[0m
+[0m--- 0x40022494: [0;33mmulti_heap_internal_unlock[0m[0m in [0;32mROM[0m
+[0m--- 0x420924c8: [0;33mlwip_fcntl_r_wrapper[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/port/esp32xx/vfs_lwip.c[0m[0m:[1;31m65[0m
+[0m--- 0x40809748: [0;33mxQueueSemaphoreTake[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/queue.c[0m[0m:[1;31m1778[0m
+[0m--- 0x42008410: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m587[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008428: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008428: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x40020878: [0;33msystimer_hal_get_counter_value[0m[0m in [0;32mROM[0m
+[0m--- 0x40801d84: [0;33m_lock_acquire[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/newlib/locks.c[0m[0m:[1;31m156[0m
+[0m--- 0x4207957a: [0;33mphy_track_pll_timer_callback[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_phy/src/phy_common.c[0m[0m:[1;31m100[0m
+[0m--- 0x400208f0: [0;33msystimer_hal_set_alarm_target[0m[0m in [0;32mROM[0m
+[0m--- 0x42079566: [0;33mphy_track_pll_timer_callback[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_phy/src/phy_common.c[0m[0m:[1;31m97[0m
+[0m--- 0x42008428: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008428: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008428: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008436: [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008436: [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008436: [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008436: [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008410: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m587[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x40020890: [0;33msystimer_hal_get_counter_value[0m[0m in [0;32mROM[0m
+[0m--- 0x40802078: [0;33mesp_timer_impl_get_time[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_timer/src/esp_timer_impl_systimer.c[0m[0m:[1;31m72[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x40807120: [0;33msystimer_ticks_to_us[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_hw_support/port/esp32c6/systimer.c[0m[0m:[1;31m16[0m
+[0m--- 0x4200a37c: [0;33musb_serial_jtag_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_usb_serial_jtag/src/usb_serial_jtag_vfs.c[0m[0m:[1;31m132[0m
+[0m--- 0x40809c34: [0;33mvPortClearInterruptMaskFromISR[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c[0m[0m:[1;31m528[0m
+[0m--- 0x40809c9c: [0;33mvPortExitCritical[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c[0m[0m:[1;31m632[0m
+[0m--- 0x40022494: [0;33mmulti_heap_internal_unlock[0m[0m in [0;32mROM[0m
+[0m--- 0x40022494: [0;33mmulti_heap_internal_unlock[0m[0m in [0;32mROM[0m
+[0m--- 0x4080dd74: [0;33m_multi_heap_unlock[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/heap/multi_heap.c[0m[0m:[1;31m98[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008428: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008410: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m587[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009576: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m219[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008410: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m587[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008410: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m587[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008428: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008436: [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008410: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m587[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008428: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008428: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x42008428: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008428: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008436: [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4003f4fa: [0;33m__sfvwrite_r[0m[0m in [0;32mROM[0m
+[0m--- 0x42008410: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m587[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008410: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m587[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008410: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m587[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4002088e: [0;33msystimer_hal_get_counter_value[0m[0m in [0;32mROM[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008436: [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x42008428: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x420935f4: [0;33mnetconn_new_with_proto_and_callback[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/api/api_lib.c[0m[0m:[1;31m155[0m
+[0m--- 0x4207c35c: [0;33mlwip_socket[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/api/sockets.c[0m[0m:[1;31m1720[0m
+[0m--- 0x40022494: [0;33mmulti_heap_internal_unlock[0m[0m in [0;32mROM[0m
+[0m--- 0x4207aea2: [0;33mevent_callback[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/api/sockets.c[0m[0m:[1;31m2491[0m
+[0m--- 0x4207aea2: [0;33mevent_callback[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/lwip/lwip/src/api/sockets.c[0m[0m:[1;31m2491[0m
+[0m--- 0x40022498: [0;33mmulti_heap_internal_unlock[0m[0m in [0;32mROM[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008428: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008428: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008410: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m587[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x42008428: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x4200841a: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m--- 0x42008428: [0;33muart_ll_get_txfifo_len[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32c6/include/hal/uart_ll.h[0m[0m:[1;31m588[0m
+[0m--- (inlined by) [0;33muart_tx_char[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m170[0m
+[0m--- 0x42009542: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m215[0m
+[0m--- 0x40028140: [0;33m__retarget_lock_acquire_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x420094ce: [0;33muart_write[0m[0m at [0;32mF:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m207[0m
+[0m
